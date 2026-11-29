@@ -1,5 +1,5 @@
 {
- "version": 1795913719664,
+ "version": 1795939075866,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -39896,11 +39896,135 @@
     "#464748"
    ],
    "t": 1795913714276
+  },
+  "starter-champagne-sequin-mini-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 302,
+    "w": 630,
+    "h": 1264
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c5ab97",
+    "name": "Beige"
+   },
+   "colors": [
+    "#c5ab97",
+    "#a98665",
+    "#fcfbf6",
+    "#86573b"
+   ],
+   "t": 1795939055157
+  },
+  "starter-black-sequin-mini-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 226,
+    "y": 324,
+    "w": 440,
+    "h": 714
+   },
+   "v": 5,
+   "color": {
+    "hex": "#060607",
+    "name": "Black"
+   },
+   "colors": [
+    "#060607",
+    "#373738"
+   ],
+   "t": 1795939058254
+  },
+  "starter-brown-shearling-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 90,
+    "y": 236,
+    "w": 696,
+    "h": 1470
+   },
+   "v": 5,
+   "color": {
+    "hex": "#784729",
+    "name": "Brown"
+   },
+   "colors": [
+    "#784729",
+    "#4a2a14",
+    "#180a04",
+    "#a67955"
+   ],
+   "t": 1795939061442
+  },
+  "starter-cream-flat-slides": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 1618,
+    "w": 462,
+    "h": 128
+   },
+   "v": 5,
+   "color": {
+    "hex": "#dadac9",
+    "name": "Cream"
+   },
+   "colors": [
+    "#dadac9",
+    "#a67965",
+    "#a8a899",
+    "#777d7c"
+   ],
+   "t": 1795939065469
+  },
+  "starter-nude-kitten-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 218,
+    "y": 1534,
+    "w": 458,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b6866a",
+    "name": "Tan"
+   },
+   "colors": [
+    "#b6866a",
+    "#c7b29d",
+    "#795745"
+   ],
+   "t": 1795939068583
+  },
+  "starter-white-kitten-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 236,
+    "y": 1548,
+    "w": 428,
+    "h": 200
+   },
+   "v": 5,
+   "color": {
+    "hex": "#eae9e5",
+    "name": "White"
+   },
+   "colors": [
+    "#eae9e5",
+    "#cb9476",
+    "#b8b7b6",
+    "#9a694a"
+   ],
+   "t": 1795939071149
   }
  },
  "failed": {
   "starter-beige-quilted-crossbody": [
    "skin-coloured areas (a person or a body form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-straw-beach-tote": [
@@ -39941,8 +40065,7 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-envelope-clutch": [
-   "skin-coloured areas (a person or a body form?)",
-   "a light piece on a form: the form could not be removed automatically"
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-beige-chain-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
@@ -39972,7 +40095,7 @@
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-oatmeal-long-sleeve-workout-top": [
-   "it added shorts or trousers to the top"
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (aafd2be0-f13c-41e3-afc2-63807f0b4ef3)"
   ],
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
@@ -39995,9 +40118,6 @@
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-cream-flat-slides": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (ce9eae4f-3d24-403a-b60a-f1d620358b58)"
-  ],
   "starter-silver-kitten-heels": [
    "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (71c3451c-7a20-4030-a87b-7ba2a4b930b2)"
   ],
@@ -40019,12 +40139,6 @@
   "starter-tan-saddle-bag": [
    "colour doesn’t look tan"
   ],
-  "starter-nude-kitten-heels": [
-   "only the toe caps came out"
-  ],
-  "starter-white-kitten-heels": [
-   "only the toe caps came out"
-  ],
   "starter-red-kitten-heels": [
    "only the toe caps came out"
   ],
@@ -40045,9 +40159,6 @@
   ],
   "starter-gold-layered-necklace": [
    "the necklace came out as white shapes"
-  ],
-  "starter-brown-shearling-coat": [
-   "a person in boots shows inside the open coat"
   ],
   "starter-leopard-cardigan": [
    "bare skin shows inside the open cardigan"
