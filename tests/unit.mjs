@@ -302,6 +302,14 @@ test('a tucked top follows the bottoms\' waistband when their outline is known (
   assert.match(svg, /<clipPath id="tuckclip-\d+"[^>]*><path clip-rule="evenodd" d="M0 0H896V1776H0Z M\d+ \d+L/);
 });
 
+test('a belt is drawn as a strap with a buckle: a trouser belt at the waistband, a waist belt at her natural waist', () => {
+  const svgOf = (name) => dollSVG({ pack, items: { acc: mkItem(name, 'accessories', { acc: 'belt', color: { hex: '#3b2a20' } }) }, urls: new Map() });
+  const trouser = svgOf('Black skinny belt'), waist = svgOf('Tan waist belt');
+  assert.match(trouser, /stroke="#3b2a20"/, 'in its colour');
+  assert.match(trouser, new RegExp(`M${pack.points.waistbandL[0] - 6} ${pack.points.waistbandL[1]}Q`), 'from the waistband');
+  assert.match(waist, new RegExp(`M${pack.points.waistL[0] - 6} ${pack.points.waistL[1]}Q`), 'a waist belt sits higher, at her waist');
+  assert.ok(!/<image/.test(trouser.split('class="gar acc')[1] || ''), 'not the coiled photo');
+});
 test('several accessories are drawn together, each on its own body point', () => {
   const u = new Map([['e', 'blob:e'], ['w', 'blob:w'], ['s', 'blob:s']]), meta = new Map([['e', { iw: 200, ih: 100 }], ['w', { iw: 100, ih: 100 }], ['s', { iw: 300, ih: 100 }]]);
   const svg = dollSVG({ pack, items: { 'acc:earrings': mkItem('e', 'accessories', { acc: 'earrings', name: 'Gold hoops' }), 'acc:watch': mkItem('w', 'accessories', { acc: 'watch' }), 'acc:sunglasses': mkItem('s', 'accessories', { acc: 'sunglasses' }) }, urls: u, meta });

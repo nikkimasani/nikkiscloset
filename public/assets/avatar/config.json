@@ -861,10 +861,28 @@
     },
     "belt": {
       "at": "belt",
+      "draw": "strap",
+      "from": [
+        "waistbandL",
+        "waistbandR"
+      ],
+      "t": 16,
+      "sag": 10,
       "w": 337,
       "anchor": [
         0.5,
         0.5
+      ],
+      "variants": [
+        {
+          "match": "waist|wide|corset|obi|cinch",
+          "from": [
+            "waistL",
+            "waistR"
+          ],
+          "t": 30,
+          "sag": 6
+        }
       ]
     },
     "scarf": {
