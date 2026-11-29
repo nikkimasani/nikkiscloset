@@ -1,6 +1,6 @@
 import { all, get, put, del, uid } from './db.js';
 import { lookCard, shareOrDownload } from './sharecard.js';
-import { OCCASIONS, OCCASION_EMOJI, SEASONS, TYPES, SLOTS, SLOT_LABEL, slotOf, wornSlot, slotLabel, slotKeys, wear } from './data.js';
+import { OCCASIONS, OCCASION_EMOJI, SEASONS, TYPES, SLOTS, SLOT_LABEL, slotOf, wornSlot, slotLabel, slotKeys, wear, takeOff, takeOffAccessories, outfitOf } from './data.js';
 import { SECTIONS, HOTSPOTS, sectionOf, layoutSection, artBox, trackLayout, bindCloset } from './closet.js';
 import { loadImage, toCanvas, removeBackground, canvasToBlob, trimTransparent } from './cutout.js';
 import { palette, colorName } from './color.js';
@@ -293,9 +293,8 @@ async function analyseAll() {
 
 /** slot -> item objects for a {slot: id} map or an id list. */
 function outfitItems(src) {
-  const ids = Array.isArray(src) ? src : Object.values(src);
-  const out = {};
-  ids.map(itemById).filter(Boolean).forEach((i) => { out[wornSlot(i)] = i; queueFit(i); });
+  const map = Array.isArray(src) ? outfitOf(src.map(itemById)) : src, out = {};
+  for (const [k, id] of Object.entries(map)) { const i = itemById(id); if (i) { out[k] = i; queueFit(i); } }
   return out;
 }
 
@@ -1442,7 +1441,7 @@ function finderHTML() {
   const nf = (FIND.color !== 'all') + (FIND.occ !== 'all'), any = FIND.q || FIND.type !== 'all' || nf;
   const tile = (i) => `<div class="tile"><button class="pick ${on.has(i.id) ? 'on' : ''}" aria-pressed="${on.has(i.id)}" data-act="wear" data-id="${i.id}"><img src="${url(i.id)}" alt="" loading="lazy" draggable="false"><span>${esc(i.name)}</span></button>${on.has(i.id) ? `<button class="tile-x" data-act="unwear" data-id="${i.id}" aria-label="Take ${esc(i.name)} off"><span aria-hidden="true">✕</span></button>` : ''}</div>`;
   // one carousel per kind of piece (swipe sideways through tops, then the next row is bottoms...)
-  const rows = Object.entries(TYPES).map(([k, t]) => { const l = list.filter((i) => i.type === k); return l.length ? `<section class="car" aria-label="${t.label}"><h3 class="car-h"><span aria-hidden="true">${t.emoji}</span> ${t.label} <small>${l.length}</small><span class="car-nav"><button class="car-btn car-grid" data-act="cargrid" data-v="${k}" aria-label="See all ${t.label} on one page">${GRID_ICON}</button><button class="car-btn" data-act="carl" aria-label="Back through ${t.label}">‹</button><button class="car-btn" data-act="carr" aria-label="More ${t.label}">›</button></span></h3><div class="car-row" data-type="${k}">${l.map(tile).join('')}</div></section>` : ''; }).join('');
+  const rows = Object.entries(TYPES).map(([k, t]) => { const l = list.filter((i) => i.type === k); return l.length ? `<section class="car" aria-label="${t.label}"><h3 class="car-h"><span aria-hidden="true">${t.emoji}</span> ${t.label} <small>${l.length}</small>${t.slot === 'acc' ? accOffHTML() : ''}<span class="car-nav"><button class="car-btn car-grid" data-act="cargrid" data-v="${k}" aria-label="See all ${t.label} on one page">${GRID_ICON}</button><button class="car-btn" data-act="carl" aria-label="Back through ${t.label}">‹</button><button class="car-btn" data-act="carr" aria-label="More ${t.label}">›</button></span></h3><div class="car-row" data-type="${k}">${l.map(tile).join('')}</div></section>` : ''; }).join('');
   return `<section class="finder" aria-label="Your wardrobe">
     <div class="findbar"><input type="search" id="fq" aria-label="Search your wardrobe" placeholder="Search: satin, black, work, linen…" value="${esc(FIND.q)}" autocomplete="off">
       <button class="ghost ${S.fOpen ? 'on' : ''}" data-act="ftoggle" aria-expanded="${!!S.fOpen}" aria-controls="ffilters">Filters${nf ? ` · ${nf}` : ''}</button>${any ? '<button class="ghost" data-act="fclear">Clear</button>' : ''}</div>
@@ -1455,11 +1454,16 @@ function finderHTML() {
     ${S.items.length ? `${rows}${list.length ? '' : '<p class="muted">Nothing matches. Try fewer filters.</p>'}` : emptyCloset()}
   </section>`;
 }
+/** On the accessories row: how many are on her, and a button that takes them all off at once (tap pieces to put several on). */
+function accOffHTML() {
+  const n = Object.keys(S.outfit).filter((k) => k.startsWith('acc') && S.outfit[k]).length;
+  return n ? `<button class="chip accoff" data-act="accoff" aria-label="Take all ${n} accessories off">${n} on · <span aria-hidden="true">✕</span> All off</button>` : '';
+}
 const GRID_ICON = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z"/></svg>';
 /** One kind of piece (tops, dresses…) as a grid filling the page: everything that matches the finder, tap one to put it on. */
 function gridHTML(type) {
   const t = TYPES[type], list = findPieces().filter((i) => i.type === type), on = new Set(Object.values(S.outfit));
-  return `<div class="pgrid-head"><p class="muted">${list.length} piece${list.length === 1 ? '' : 's'}${FIND.q || FIND.color !== 'all' || FIND.occ !== 'all' ? ' matching your search' : ''} · tap one to put it on</p><button class="ghost" data-act="gridclose">Done</button></div>
+  return `<div class="pgrid-head"><p class="muted">${list.length} piece${list.length === 1 ? '' : 's'}${FIND.q || FIND.color !== 'all' || FIND.occ !== 'all' ? ' matching your search' : ''} · tap one to put it on${t.slot === 'acc' ? ', or several' : ''}</p>${t.slot === 'acc' ? accOffHTML() : ''}<button class="ghost" data-act="gridclose">Done</button></div>
     <div class="pgrid">${list.map((i) => `<div class="tile"><button class="pick ${on.has(i.id) ? 'on' : ''}" aria-pressed="${on.has(i.id)}" data-act="gridwear" data-id="${i.id}"><img src="${url(i.id)}" alt="" loading="lazy" draggable="false"><span>${esc(i.name)}</span></button>${on.has(i.id) ? `<button class="tile-x" data-act="gridoff" data-id="${i.id}" aria-label="Take ${esc(i.name)} off"><span aria-hidden="true">✕</span></button>` : ''}</div>`).join('') || '<p class="muted">Nothing here yet.</p>'}</div>`;
 }
 function openGrid(type) {
@@ -1966,13 +1970,16 @@ async function handleClick(e) {
     case 'display': if (S.profile) { S.profile.display = v; await put('profile', S.profile); } return renderTryon();
     case 'setup': return openModelModal();
     case 'clear': S.outfit = {}; return renderTryon();
+    case 'accoff': { // every accessory off at once (the grid, if open, stays open)
+      S.outfit = takeOffAccessories(S.outfit); if (S.adjust && !Object.values(S.outfit).includes(S.adjust)) S.adjust = Object.values(S.outfit).at(-1) || null;
+      if (S.grid) paintSheet(gridHTML(S.grid), $('#mtitle').innerHTML); return renderTryon(); }
     case 'fcolor': S.filter.color = v; return renderCloset();
     case 'foccas': S.filter.occ = v; return renderCloset();
     case 'ftyp': FIND.type = v; FIND.more = 0; return refreshFinder();
     case 'fcol': FIND.color = v; FIND.more = 0; return refreshFinder();
     case 'focc': FIND.occ = v; FIND.more = 0; return refreshFinder();
     case 'unwear': { // the ✕ on a piece you're wearing takes it off the model (it stays in your wardrobe)
-      for (const k of Object.keys(S.outfit)) if (S.outfit[k] === id) delete S.outfit[k];
+      S.outfit = takeOff(S.outfit, id);
       if (S.adjust === id) S.adjust = Object.values(S.outfit).at(-1) || null;
       return renderTryon();
     }

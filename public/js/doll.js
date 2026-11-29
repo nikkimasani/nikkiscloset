@@ -258,6 +258,7 @@ export function dollSVG({ pack, items, urls, hair = null, meta = null, fits = nu
     return slot === 'top' && clipTop ? `<g clip-path="url(#tuckclip-${n})">${g}</g>` + (arms ? ((sleeves = `<g clip-path="url(#sleeveclip-${n})" aria-hidden="true"><g clip-path="url(#hipout-${n})">${sleeveCopy(g)}</g></g>`), '') : '') : g;
   };
   const accPiece = (it, r, f, sel, slot) => {
+    r = layered(r, +(String(slot).split('~')[1] || 1) - 1);
     const m = meta?.get(it.id), iw = m?.iw || 1, ih = m?.ih || 1, off = r.off || [0, 0], pts = [].concat(r.at).map((k) => pack.points[k]).filter(Boolean).map(([x, y]) => [x + off[0], y + off[1]]), pair = pts.length === 2;
     // (a bracelet or watch seen from the front is a band round the wrist: its photo, taken from above, is squashed to an ellipse)
     const cw = pair ? iw / 2 : iw, w = r.w ?? (r.h * cw) / ih, h = r.squash ? w * r.squash : r.h ?? (r.w * ih) / cw, href = urls.get(it.id) || '';
@@ -283,6 +284,15 @@ export function dollSVG({ pack, items, urls, hair = null, meta = null, fits = nu
     const pic = cuff || belt || (hb ? band : pts.map(([px, py], k) => `<svg x="${num(px - r.anchor[0] * w)}" y="${num(py - r.anchor[1] * h)}" width="${num(w)}" height="${num(h)}" viewBox="${pair ? num(k * cw) : 0} 0 ${num(cw)} ${ih}" preserveAspectRatio="none" overflow="hidden"><image href="${href}" width="${iw}" height="${ih}"/></svg>`).join(''));
     const [cx, cy] = cuff ? r.c : belt ? [(strapPts[0][0] + strapPts[1][0]) / 2, (strapPts[0][1] + strapPts[1][1]) / 2] : pts[0];
     return `<g class="gar acc${sel ? ' sel' : ''}" data-id="${it.id}" data-slot="${slot}"${cuff || belt ? '' : ` filter="url(#gfx-${n})"`} transform="translate(${num(f.dx)} ${num(f.dy)}) rotate(${num(f.rot)} ${num(cx)} ${num(cy)}) translate(${num(cx)} ${num(cy)}) scale(${num(f.scale * 1000) / 1000}) translate(${-num(cx)} ${-num(cy)})">${pic}</g>`;
+  };
+  // A 2nd or 3rd layer of a kind worn several at once: a necklace hangs lower and a little wider than the one above it, a bracelet sits
+  // further up her forearm, a second ring goes on her other hand.
+  const layered = (r, k) => {
+    if (!k) return r;
+    if (r.draw === 'cuff' && r.c) { const a = ((r.angle || 0) * Math.PI) / 180, s = ((r.t || 6) + 5) * k; return { ...r, c: [r.c[0] + Math.sin(a) * s, r.c[1] - Math.cos(a) * s], w: r.w * (1 + 0.06 * k) }; }
+    if (r.at === 'necklace') return { ...r, off: [(r.off || [0, 0])[0], (r.off || [0, 0])[1] + 24 * k], ...(r.w ? { w: r.w * (1 + 0.06 * k) } : {}) };
+    if (r.at === 'handR' && pack.points.handL) return { ...r, at: 'handL' };
+    return r;
   };
   // A bag: its own body (no strap or handles from the photo, see bagBody) at a real bag's size, held in her hand or hung from her shoulder by a
   // strap drawn in the bag's colour. Its nudge moves the bag; the strap stays on her shoulder.

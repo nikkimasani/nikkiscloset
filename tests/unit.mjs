@@ -7,7 +7,7 @@ import { styleMe, suitsWeather } from '../public/js/stylist.js';
 import { planWeek, packingList } from '../public/js/planner.js';
 import { outfitMeters } from '../public/js/meters.js';
 import { colorName, hexDist, toLab, unhex } from '../public/js/color.js';
-import { wear, wornSlot, slotKeys } from '../public/js/data.js';
+import { wear, wornSlot, slotKeys, takeOff, takeOffAccessories, outfitOf } from '../public/js/data.js';
 
 const it = (id, type, extra = {}) => ({ id, name: id, type, occasions: ['Work / Office'], color: { hex: '#222222' }, createdAt: 0, ...extra });
 const closet = [
@@ -121,11 +121,25 @@ test('several accessories are worn at once, one of each kind; a second pair of e
   for (const a of [acc('hoops', 'earrings'), acc('chain', 'necklace'), acc('watch', 'watch'), acc('cuff', 'bracelet'), acc('shades', 'sunglasses'), acc('hat', 'hat')]) o = wear(o, a);
   assert.deepEqual(o, { top: 't', 'acc:earrings': 'hoops', 'acc:neck': 'chain', 'acc:watch': 'watch', 'acc:bracelet': 'cuff', 'acc:sunglasses': 'shades', 'acc:head': 'hat' });
   o = wear(o, acc('pearls', 'earrings')); assert.equal(o['acc:earrings'], 'pearls');
-  o = wear(o, acc('scarf', 'scarf')); assert.equal(o['acc:neck'], 'scarf', 'a scarf takes the necklace’s place');
+  o = wear(o, acc('scarf', 'scarf')); assert.equal(o['acc:neck'], 'chain'); assert.equal(o['acc:neck~2'], 'scarf', 'a scarf goes on with the necklace');
   o = wear(o, acc('watch', 'watch')); assert.ok(!('acc:watch' in o), 'tapping one again takes just that one off');
   assert.equal(wear({ acc: 'old' }, { id: 'old', type: 'accessories', acc: 'rings' }).acc, undefined, 'an outfit saved before still takes its accessory off');
   assert.equal(wornSlot({ type: 'accessories' }), 'acc:other');
   assert.deepEqual(slotKeys({ 'acc:watch': 1, shoes: 1, top: 1, bag: 1 }), ['top', 'shoes', 'bag', 'acc:watch']);
+});
+
+test('necklaces, bracelets and rings layer; taking one off moves the rest up; all accessories come off at once', () => {
+  const acc = (id, kind) => ({ id, type: 'accessories', acc: kind });
+  let o = { top: 't', bag: 'g' };
+  for (const id of ['n1', 'n2', 'n3']) o = wear(o, acc(id, 'necklace'));
+  assert.deepEqual([o['acc:neck'], o['acc:neck~2'], o['acc:neck~3']], ['n1', 'n2', 'n3']);
+  o = wear(o, acc('n4', 'necklace')); assert.equal(o['acc:neck~3'], 'n4', 'a fourth replaces the top layer');
+  o = wear(o, acc('r1', 'rings')); o = wear(o, acc('r2', 'rings')); assert.equal(o['acc:rings~2'], 'r2', 'a ring on each hand');
+  o = wear(o, acc('n1', 'necklace')); assert.deepEqual([o['acc:neck'], o['acc:neck~2'], o['acc:neck~3']], ['n2', 'n4', undefined], 'tapping one off moves the rest up');
+  assert.deepEqual(takeOff(o, 'n2')['acc:neck'], 'n4');
+  assert.deepEqual(slotKeys({ 'acc:neck~2': 1, 'acc:neck': 1, top: 1 }), ['top', 'acc:neck', 'acc:neck~2']);
+  assert.deepEqual(takeOffAccessories(o), { top: 't', bag: 'g' }, 'All off keeps the clothes and the bag');
+  assert.deepEqual(outfitOf([acc('a', 'bracelet'), acc('b', 'bracelet'), { id: 't', type: 'tops' }, null]), { 'acc:bracelet': 'a', 'acc:bracelet~2': 'b', top: 't' }, 'a saved look with two bracelets keeps both');
 });
 
 test('wear counts', () => assert.deepEqual(wearCountMap([{ itemIds: ['a', 'b'] }, { itemIds: ['a'] }]), { a: 2, b: 1 }));
@@ -309,6 +323,15 @@ test('a belt is drawn as a strap with a buckle: a trouser belt at the waistband,
   assert.match(trouser, new RegExp(`M${pack.points.waistbandL[0] - 6} ${pack.points.waistbandL[1]}Q`), 'from the waistband');
   assert.match(waist, new RegExp(`M${pack.points.waistL[0] - 6} ${pack.points.waistL[1]}Q`), 'a waist belt sits higher, at her waist');
   assert.ok(!/<image/.test(trouser.split('class="gar acc')[1] || ''), 'not the coiled photo');
+});
+test('a 2nd necklace hangs lower, a 2nd bracelet sits up the forearm, a 2nd ring goes on the other hand', () => {
+  const u = new Map([['a', 'blob:a'], ['b', 'blob:b']]), meta = new Map([['a', { iw: 100, ih: 100 }], ['b', { iw: 100, ih: 100 }]]);
+  const ys = (kind) => { const svg = dollSVG({ pack, items: { 'acc:neck': mkItem('a', 'accessories', { acc: kind }), 'acc:neck~2': mkItem('b', 'accessories', { acc: kind }) }, urls: u, meta }); return ['a', 'b'].map((id) => +svg.slice(svg.indexOf(`data-id="${id}"`)).match(/<svg x="[-\d.]+" y="([-\d.]+)"/)[1]); };
+  const [y1, y2] = ys('necklace'); assert.ok(y2 > y1 + 20, `lower (${y1} → ${y2})`);
+  const cuffs = dollSVG({ pack, items: { 'acc:bracelet': mkItem('a', 'accessories', { acc: 'bracelet' }), 'acc:bracelet~2': mkItem('b', 'accessories', { acc: 'bracelet' }) }, urls: u, meta });
+  const cy = [...cuffs.matchAll(/<g transform="translate\(([\d.]+) ([\d.]+)\) rotate/g)].map((m) => +m[2]); assert.equal(cy.length, 2); assert.ok(cy[1] < cy[0] - 5, 'further up her arm');
+  const rings = dollSVG({ pack, items: { 'acc:rings': mkItem('a', 'accessories', { acc: 'rings' }), 'acc:rings~2': mkItem('b', 'accessories', { acc: 'rings' }) }, urls: u, meta });
+  const rx = ['a', 'b'].map((id) => +rings.slice(rings.indexOf(`data-id="${id}"`)).match(/<svg x="([-\d.]+)"/)[1]); assert.ok(rx[1] < rx[0] - 300, 'the other hand');
 });
 test('several accessories are drawn together, each on its own body point', () => {
   const u = new Map([['e', 'blob:e'], ['w', 'blob:w'], ['s', 'blob:s']]), meta = new Map([['e', { iw: 200, ih: 100 }], ['w', { iw: 100, ih: 100 }], ['s', { iw: 300, ih: 100 }]]);
