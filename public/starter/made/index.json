@@ -39176,25 +39176,6 @@
    ],
    "t": 1795827228670
   },
-  "starter-oatmeal-corset-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 208,
-    "y": 316,
-    "w": 514,
-    "h": 1386
-   },
-   "v": 5,
-   "color": {
-    "hex": "#9a836b",
-    "name": "Tan"
-   },
-   "colors": [
-    "#9a836b",
-    "#765a47"
-   ],
-   "t": 1795854403323
-  },
   "starter-cream-tube-maxi-dress": {
    "kind": "worn",
    "box": {
@@ -39212,28 +39193,6 @@
     "#ede5d7"
    ],
    "t": 1795854407054
-  },
-  "starter-camel-teddy-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 94,
-    "y": 236,
-    "w": 700,
-    "h": 1324
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a85828",
-    "name": "Rust"
-   },
-   "colors": [
-    "#a85828",
-    "#d89557",
-    "#a8875b",
-    "#270a03",
-    "#7b4427"
-   ],
-   "t": 1795854410810
   },
   "starter-navy-leather-sneakers": {
    "kind": "worn",
@@ -39253,45 +39212,6 @@
     "#d8c8d6"
    ],
    "t": 1795854413919
-  },
-  "starter-cream-slingback-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 1666,
-    "w": 444,
-    "h": 80
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f3eac6",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f3eac6",
-    "#c4bc9a"
-   ],
-   "t": 1795854417641
-  },
-  "starter-red-slingback-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 230,
-    "y": 1534,
-    "w": 436,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a80113",
-    "name": "Red"
-   },
-   "colors": [
-    "#a80113",
-    "#78010b",
-    "#48050a"
-   ],
-   "t": 1795854424182
   },
   "starter-beige-tube-maxi-dress": {
    "kind": "worn",
@@ -39467,65 +39387,6 @@
    ],
    "t": 1795913342509
   },
-  "starter-brown-shearling-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 102,
-    "y": 274,
-    "w": 684,
-    "h": 1232
-   },
-   "v": 5,
-   "color": {
-    "hex": "#582a1a",
-    "name": "Brown"
-   },
-   "colors": [
-    "#582a1a",
-    "#060606",
-    "#854a33",
-    "#2a1307"
-   ],
-   "t": 1795913348946
-  },
-  "starter-nude-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 224,
-    "y": 1536,
-    "w": 452,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#bb9585",
-    "name": "Camel"
-   },
-   "colors": [
-    "#bb9585",
-    "#876769"
-   ],
-   "t": 1795913360750
-  },
-  "starter-white-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 224,
-    "y": 1564,
-    "w": 450,
-    "h": 184
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e9e9e6",
-    "name": "White"
-   },
-   "colors": [
-    "#e9e9e6",
-    "#bab9b6"
-   ],
-   "t": 1795913365070
-  },
   "starter-ivory-satin-pajama-shirt": {
    "kind": "worn",
    "box": {
@@ -39625,45 +39486,6 @@
    ],
    "t": 1795913415323
   },
-  "starter-red-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 226,
-    "y": 1554,
-    "w": 444,
-    "h": 192
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a60007",
-    "name": "Red"
-   },
-   "colors": [
-    "#a60007",
-    "#5b0103"
-   ],
-   "t": 1795913418739
-  },
-  "starter-champagne-satin-pajama-shirt": {
-   "kind": "worn",
-   "box": {
-    "x": 120,
-    "y": 254,
-    "w": 660,
-    "h": 702
-   },
-   "v": 5,
-   "color": {
-    "hex": "#fcfaf6",
-    "name": "White"
-   },
-   "colors": [
-    "#fcfaf6",
-    "#d7baa7",
-    "#a77758"
-   ],
-   "t": 1795913478323
-  },
   "starter-red-tube-maxi-dress": {
    "kind": "worn",
    "box": {
@@ -39722,47 +39544,6 @@
    ],
    "t": 1795913487920
   },
-  "starter-gold-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 222,
-    "y": 1608,
-    "w": 444,
-    "h": 138
-   },
-   "v": 5,
-   "color": {
-    "hex": "#886648",
-    "name": "Brown"
-   },
-   "colors": [
-    "#886648",
-    "#584849",
-    "#64461a",
-    "#96783a",
-    "#b89779"
-   ],
-   "t": 1795913492136
-  },
-  "starter-burgundy-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 230,
-    "y": 1534,
-    "w": 428,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#480018",
-    "name": "Burgundy"
-   },
-   "colors": [
-    "#480018",
-    "#976646"
-   ],
-   "t": 1795913495053
-  },
   "starter-pearl-beaded-clutch": {
    "kind": "photo",
    "color": {
@@ -39776,18 +39557,6 @@
     "#bbb3a8"
    ],
    "t": 1795913510101
-  },
-  "starter-brown-logo-buckle-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#381908",
-    "name": "Black"
-   },
-   "colors": [
-    "#381908",
-    "#160d03"
-   ],
-   "t": 1795913515141
   },
   "starter-stone-tube-maxi-dress": {
    "kind": "worn",
@@ -39845,25 +39614,6 @@
    ],
    "t": 1795913546940
   },
-  "starter-stone-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 234,
-    "y": 1542,
-    "w": 436,
-    "h": 206
-   },
-   "v": 5,
-   "color": {
-    "hex": "#99948a",
-    "name": "Grey"
-   },
-   "colors": [
-    "#99948a",
-    "#6a665a"
-   ],
-   "t": 1795913550648
-  },
   "starter-chocolate-brown-mary-janes": {
    "kind": "worn",
    "box": {
@@ -39905,19 +39655,6 @@
     "#bd8a65"
    ],
    "t": 1795913561303
-  },
-  "starter-cream-canvas-tote": {
-   "kind": "photo",
-   "color": {
-    "hex": "#faf7e8",
-    "name": "White"
-   },
-   "colors": [
-    "#faf7e8",
-    "#b4a68b",
-    "#873815"
-   ],
-   "t": 1795913571533
   },
   "starter-pearl-drop-earrings": {
    "kind": "photo",
@@ -40027,28 +39764,6 @@
    ],
    "t": 1795913630007
   },
-  "starter-silver-mary-janes": {
-   "kind": "worn",
-   "box": {
-    "x": 220,
-    "y": 1618,
-    "w": 452,
-    "h": 128
-   },
-   "v": 5,
-   "color": {
-    "hex": "#969ba4",
-    "name": "Grey"
-   },
-   "colors": [
-    "#969ba4",
-    "#697484",
-    "#f8fafa",
-    "#b38366",
-    "#4a4647"
-   ],
-   "t": 1795913633145
-  },
   "starter-black-saddle-bag": {
    "kind": "photo",
    "color": {
@@ -40060,18 +39775,6 @@
     "#686868"
    ],
    "t": 1795913643777
-  },
-  "starter-diamond-stud-earrings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#76777b",
-    "name": "Grey"
-   },
-   "colors": [
-    "#76777b",
-    "#46474a"
-   ],
-   "t": 1795913648013
   },
   "starter-silver-drop-earrings": {
    "kind": "photo",
@@ -40123,28 +39826,6 @@
     "#c6c5ca"
    ],
    "t": 1795913683272
-  },
-  "starter-leopard-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 98,
-    "y": 264,
-    "w": 700,
-    "h": 720
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c8a588",
-    "name": "Camel"
-   },
-   "colors": [
-    "#c8a588",
-    "#775947",
-    "#a67a59",
-    "#281916",
-    "#db976c"
-   ],
-   "t": 1795913688306
   },
   "starter-espresso-mary-janes": {
    "kind": "worn",
@@ -40215,18 +39896,6 @@
     "#464748"
    ],
    "t": 1795913714276
-  },
-  "starter-gold-layered-necklace": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fbfaf9",
-    "name": "White"
-   },
-   "colors": [
-    "#fbfaf9",
-    "#f4e9c9"
-   ],
-   "t": 1795913719664
   }
  },
  "failed": {
@@ -40349,6 +40018,42 @@
   ],
   "starter-tan-saddle-bag": [
    "colour doesn’t look tan"
+  ],
+  "starter-nude-kitten-heels": [
+   "only the toe caps came out"
+  ],
+  "starter-white-kitten-heels": [
+   "only the toe caps came out"
+  ],
+  "starter-red-kitten-heels": [
+   "only the toe caps came out"
+  ],
+  "starter-gold-kitten-heels": [
+   "only the toe caps came out"
+  ],
+  "starter-burgundy-kitten-heels": [
+   "only the toe caps came out"
+  ],
+  "starter-stone-kitten-heels": [
+   "only the toe caps came out"
+  ],
+  "starter-silver-mary-janes": [
+   "only fragments of the shoes came out"
+  ],
+  "starter-diamond-stud-earrings": [
+   "the earrings came out as smears"
+  ],
+  "starter-gold-layered-necklace": [
+   "the necklace came out as white shapes"
+  ],
+  "starter-brown-shearling-coat": [
+   "a person in boots shows inside the open coat"
+  ],
+  "starter-leopard-cardigan": [
+   "bare skin shows inside the open cardigan"
+  ],
+  "starter-champagne-satin-pajama-shirt": [
+   "skin patches came out at the collar"
   ]
  },
  "blocked": {
@@ -40790,6 +40495,12 @@
   "starter-gold-pointed-pumps": "only the toe caps came out (failed before too)",
   "starter-white-strappy-heeled-sandals": "only fragments of the straps came out (failed before too)",
   "starter-silver-bracelet": "a grey shadow came out with the bracelet (failed before too)",
-  "starter-brown-crossbody-chain-bag": "the bag came out as smears (failed before too)"
+  "starter-brown-crossbody-chain-bag": "the bag came out as smears (failed before too)",
+  "starter-oatmeal-corset-midi-dress": "bare arms and legs came out with the dress (failed before too)",
+  "starter-camel-teddy-coat": "a person shows inside the open coat, with legs below (failed before too)",
+  "starter-cream-slingback-heels": "only the toe caps came out (failed before too)",
+  "starter-red-slingback-heels": "only the toe caps came out (failed before too)",
+  "starter-brown-logo-buckle-belt": "the belt came out broken (failed before too)",
+  "starter-cream-canvas-tote": "grey backdrop left and the bag cut ragged (failed before too)"
  }
 }
