@@ -293,9 +293,17 @@ async function analyseAll() {
 
 /** slot -> item objects for a {slot: id} map or an id list. */
 function outfitItems(src) {
-  const map = Array.isArray(src) ? outfitOf(src.map(itemById)) : src, out = {};
-  for (const [k, id] of Object.entries(map)) { const i = itemById(id); if (i) { out[k] = i; queueFit(i); } }
+  const out = {};
+  for (const [k, id] of Object.entries(reslot(src))) { const i = itemById(id); if (i) { out[k] = i; queueFit(i); } }
   return out;
+}
+/** A {key: id} map with each piece under the key its category gives now (a piece moved from Bottoms to Tops is worn as a top);
+ * accessory layers keep their order. An id list is put on piece by piece. */
+function reslot(src) {
+  if (Array.isArray(src)) return outfitOf(src.map(itemById));
+  const keep = {}, moved = [];
+  for (const [k, id] of Object.entries(src)) { const i = itemById(id); if (!i) continue; if (k.split('~')[0] === wornSlot(i)) keep[k] = id; else moved.push(i); }
+  return moved.reduce((o, i) => (Object.values(o).includes(i.id) ? o : wear(o, i)), keep);
 }
 
 /** The base picture to show under these items: base.png, or (under a short skirt or dress) base.png with the shorts below the hem hidden. */
