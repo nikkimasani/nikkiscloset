@@ -1,7 +1,7 @@
 // The Today tab: Vesti, your stylist, hands you a few looks for the day from your own wardrobe,
 // for the weather and what's on (an event you added in Plan, or what you tell her in "Dressing for…").
 // Love or pass on a look and she learns; swap any piece; try it on the model; or wear it (logged in the Diary).
-import { OCCASIONS, SLOT_LABEL, slotOf, wornSlot } from './data.js';
+import { OCCASIONS, SLOT_LABEL, slotOf, outfitOf } from './data.js';
 import { BANDS, toF } from './weather.js';
 import { dailyLooks, learn, parseAsk, pinLooks, swapPiece, tuckFor } from './stylist.js';
 import { PINS } from './pins.js';
@@ -152,12 +152,12 @@ export const todayActs = {
     if (fresh) { t.looks[i] = fresh; t.pins[i] = p ? p.pin : null; t.tucks[i] = p ? p.tuck : tuckFor(fresh); t.missing[i] = p ? p.missing || [] : []; } else { t.looks.splice(i, 1); t.pins.splice(i, 1); t.tucks.splice(i, 1); t.missing.splice(i, 1); }
     save(c); renderToday(c);
   },
-  async todaytry(c, el) { const o = look(c, el); await tuckAsLook(c, el); c.S.outfit = Object.fromEntries(Object.values(o).map((p) => [wornSlot(p), p.id])); c.S.pop = true; c.go('tryon'); },
+  async todaytry(c, el) { const o = look(c, el); await tuckAsLook(c, el); c.S.outfit = outfitOf(Object.values(o)); c.S.pop = true; c.go('tryon'); },
   async todaywear(c, el) {
     const o = look(c, el), ids = idsOf(o);
     await tuckAsLook(c, el);
     await c.wearIds(c.iso(new Date()), ids); savePrefs(c, learn(prefsOf(c), ids, true));
-    c.S.outfit = Object.fromEntries(Object.values(o).map((p) => [wornSlot(p), p.id]));
+    c.S.outfit = outfitOf(Object.values(o));
     c.toast('Logged in your Diary');
   },
   todaywx(c) { c.S.planTab = 'week'; c.go('plan'); setTimeout(() => c.$('#locq')?.focus(), 50); },
