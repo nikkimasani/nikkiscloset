@@ -1,5 +1,5 @@
 {
- "version": 1795939075866,
+ "version": 1796000029804,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -40019,12 +40019,776 @@
     "#9a694a"
    ],
    "t": 1795939071149
+  },
+  "starter-black-waist-belt": {
+   "kind": "photo",
+   "color": {
+    "hex": "#e8e6e4",
+    "name": "White"
+   },
+   "colors": [
+    "#e8e6e4",
+    "#1c1c1b"
+   ],
+   "t": 1795999631759
+  },
+  "starter-chocolate-brown-waist-belt": {
+   "kind": "photo",
+   "color": {
+    "hex": "#4a2319",
+    "name": "Brown"
+   },
+   "colors": [
+    "#4a2319",
+    "#170601"
+   ],
+   "t": 1795999637892
+  },
+  "starter-black-skinny-belt": {
+   "kind": "photo",
+   "color": {
+    "hex": "#292929",
+    "name": "Black"
+   },
+   "colors": [
+    "#292929",
+    "#575758"
+   ],
+   "t": 1795999652785
+  },
+  "starter-rose-gold-sequin-mini-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 312,
+    "w": 544,
+    "h": 732
+   },
+   "v": 5,
+   "color": {
+    "hex": "#794657",
+    "name": "Burgundy"
+   },
+   "colors": [
+    "#794657",
+    "#e6baa7",
+    "#fdf9fc",
+    "#aa7586",
+    "#471b27"
+   ],
+   "t": 1795999674800
+  },
+  "starter-ivory-lace-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 226,
+    "y": 304,
+    "w": 448,
+    "h": 1138
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f4ebd9",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f4ebd9",
+    "#c8baa7"
+   ],
+   "t": 1795999678338
+  },
+  "starter-leopard-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 102,
+    "y": 252,
+    "w": 682,
+    "h": 678
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c99975",
+    "name": "Camel"
+   },
+   "colors": [
+    "#c99975",
+    "#472818",
+    "#976849",
+    "#190b05",
+    "#e5c4a7"
+   ],
+   "t": 1795999681746
+  },
+  "starter-red-kitten-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 230,
+    "y": 1534,
+    "w": 482,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#860005",
+    "name": "Red"
+   },
+   "colors": [
+    "#860005",
+    "#470104"
+   ],
+   "t": 1795999685260
+  },
+  "starter-silver-kitten-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 220,
+    "y": 1542,
+    "w": 452,
+    "h": 204
+   },
+   "v": 5,
+   "color": {
+    "hex": "#787978",
+    "name": "Grey"
+   },
+   "colors": [
+    "#787978",
+    "#a6a9a9",
+    "#676d86",
+    "#d4d7d9"
+   ],
+   "t": 1795999693794
+  },
+  "starter-gold-kitten-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 178,
+    "y": 1594,
+    "w": 484,
+    "h": 154
+   },
+   "v": 5,
+   "color": {
+    "hex": "#78562a",
+    "name": "Brown"
+   },
+   "colors": [
+    "#78562a",
+    "#a7854b",
+    "#5b4537",
+    "#d6b87b",
+    "#f5e5a9"
+   ],
+   "t": 1795999696991
+  },
+  "starter-gold-pendant-necklace": {
+   "kind": "photo",
+   "color": {
+    "hex": "#eeeeed",
+    "name": "White"
+   },
+   "colors": [
+    "#eeeeed"
+   ],
+   "t": 1795999712230
+  },
+  "starter-champagne-lace-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 316,
+    "w": 450,
+    "h": 1254
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f5dbc5",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f5dbc5",
+    "#b8a4b8",
+    "#c9a995",
+    "#b97958"
+   ],
+   "t": 1795999737953
+  },
+  "starter-chocolate-brown-lace-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 136,
+    "y": 300,
+    "w": 626,
+    "h": 1270
+   },
+   "v": 5,
+   "color": {
+    "hex": "#4a2324",
+    "name": "Burgundy"
+   },
+   "colors": [
+    "#4a2324",
+    "#190606"
+   ],
+   "t": 1795999741419
+  },
+  "starter-black-sheer-kimono": {
+   "kind": "worn",
+   "box": {
+    "x": 98,
+    "y": 278,
+    "w": 702,
+    "h": 706
+   },
+   "v": 5,
+   "color": {
+    "hex": "#191918",
+    "name": "Black"
+   },
+   "colors": [
+    "#191918",
+    "#483b33"
+   ],
+   "t": 1795999744476
+  },
+  "starter-burgundy-kitten-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 220,
+    "y": 1546,
+    "w": 436,
+    "h": 202
+   },
+   "v": 5,
+   "color": {
+    "hex": "#3a010a",
+    "name": "Burgundy"
+   },
+   "colors": [
+    "#3a010a"
+   ],
+   "t": 1795999747021
+  },
+  "starter-espresso-kitten-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 214,
+    "y": 1542,
+    "w": 448,
+    "h": 206
+   },
+   "v": 5,
+   "color": {
+    "hex": "#482515",
+    "name": "Brown"
+   },
+   "colors": [
+    "#482515",
+    "#372426"
+   ],
+   "t": 1795999749982
+  },
+  "starter-stone-kitten-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 1550,
+    "w": 450,
+    "h": 198
+   },
+   "v": 5,
+   "color": {
+    "hex": "#7a7a76",
+    "name": "Grey"
+   },
+   "colors": [
+    "#7a7a76",
+    "#474848"
+   ],
+   "t": 1795999754160
+  },
+  "starter-burgundy-lace-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 184,
+    "y": 306,
+    "w": 516,
+    "h": 1034
+   },
+   "v": 5,
+   "color": {
+    "hex": "#590c24",
+    "name": "Burgundy"
+   },
+   "colors": [
+    "#590c24",
+    "#29030a"
+   ],
+   "t": 1795999788189
+  },
+  "starter-black-wrap-maxi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 142,
+    "y": 298,
+    "w": 612,
+    "h": 1408
+   },
+   "v": 5,
+   "color": {
+    "hex": "#0a0a09",
+    "name": "Black"
+   },
+   "colors": [
+    "#0a0a09"
+   ],
+   "t": 1795999792970
+  },
+  "starter-black-v-neck-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 138,
+    "y": 292,
+    "w": 622,
+    "h": 594
+   },
+   "v": 5,
+   "color": {
+    "hex": "#0c0c0c",
+    "name": "Black"
+   },
+   "colors": [
+    "#0c0c0c"
+   ],
+   "t": 1795999795908
+  },
+  "starter-silver-mary-janes": {
+   "kind": "worn",
+   "box": {
+    "x": 206,
+    "y": 1588,
+    "w": 472,
+    "h": 158
+   },
+   "v": 5,
+   "color": {
+    "hex": "#95989a",
+    "name": "Grey"
+   },
+   "colors": [
+    "#95989a",
+    "#666969",
+    "#f9f9fa",
+    "#c5c7c9",
+    "#373a3b"
+   ],
+   "t": 1795999800335
+  },
+  "starter-chocolate-brown-ballet-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 206,
+    "y": 1600,
+    "w": 472,
+    "h": 146
+   },
+   "v": 5,
+   "color": {
+    "hex": "#482418",
+    "name": "Brown"
+   },
+   "colors": [
+    "#482418",
+    "#291918",
+    "#a58867"
+   ],
+   "t": 1795999803790
+  },
+  "starter-red-ballet-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1596,
+    "w": 482,
+    "h": 150
+   },
+   "v": 5,
+   "color": {
+    "hex": "#88020a",
+    "name": "Red"
+   },
+   "colors": [
+    "#88020a",
+    "#560618",
+    "#090208",
+    "#360a16"
+   ],
+   "t": 1795999807220
+  },
+  "starter-cream-wrap-maxi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 134,
+    "y": 306,
+    "w": 614,
+    "h": 1400
+   },
+   "v": 5,
+   "color": {
+    "hex": "#eae4da",
+    "name": "Cream"
+   },
+   "colors": [
+    "#eae4da",
+    "#b8aca4"
+   ],
+   "t": 1795999878833
+  },
+  "starter-chocolate-brown-wrap-maxi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 130,
+    "y": 300,
+    "w": 618,
+    "h": 1406
+   },
+   "v": 5,
+   "color": {
+    "hex": "#472a26",
+    "name": "Brown"
+   },
+   "colors": [
+    "#472a26",
+    "#190806"
+   ],
+   "t": 1795999883029
+  },
+  "starter-white-v-neck-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 128,
+    "y": 296,
+    "w": 652,
+    "h": 590
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f7f7f7",
+    "name": "White"
+   },
+   "colors": [
+    "#f7f7f7"
+   ],
+   "t": 1795999886095
+  },
+  "starter-gold-ballet-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 210,
+    "y": 1600,
+    "w": 472,
+    "h": 146
+   },
+   "v": 5,
+   "color": {
+    "hex": "#664917",
+    "name": "Brown"
+   },
+   "colors": [
+    "#664917",
+    "#88770a",
+    "#3a2b19",
+    "#caa946",
+    "#976a27"
+   ],
+   "t": 1795999892612
+  },
+  "starter-blush-pink-ballet-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 184,
+    "y": 1612,
+    "w": 506,
+    "h": 134
+   },
+   "v": 5,
+   "color": {
+    "hex": "#d4859a",
+    "name": "Pink"
+   },
+   "colors": [
+    "#d4859a",
+    "#97556b",
+    "#a2896b"
+   ],
+   "t": 1795999895968
+  },
+  "starter-brown-leather-bucket-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#d97947",
+    "name": "Orange"
+   },
+   "colors": [
+    "#d97947",
+    "#a84519"
+   ],
+   "t": 1795999918369
+  },
+  "starter-sage-green-wrap-maxi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 128,
+    "y": 300,
+    "w": 630,
+    "h": 1406
+   },
+   "v": 5,
+   "color": {
+    "hex": "#96a789",
+    "name": "Sage"
+   },
+   "colors": [
+    "#96a789",
+    "#6a7867"
+   ],
+   "t": 1795999951900
+  },
+  "starter-burgundy-wrap-maxi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 304,
+    "w": 648,
+    "h": 1402
+   },
+   "v": 5,
+   "color": {
+    "hex": "#570018",
+    "name": "Burgundy"
+   },
+   "colors": [
+    "#570018",
+    "#290004"
+   ],
+   "t": 1795999956038
+  },
+  "starter-cream-v-neck-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 288,
+    "w": 638,
+    "h": 598
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f4ebd9",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f4ebd9",
+    "#cab9a7"
+   ],
+   "t": 1795999961252
+  },
+  "starter-espresso-ballet-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 214,
+    "y": 1534,
+    "w": 472,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#281409",
+    "name": "Black"
+   },
+   "colors": [
+    "#281409",
+    "#ab7357",
+    "#3a3438",
+    "#585966",
+    "#cb9c84"
+   ],
+   "t": 1795999965653
+  },
+  "starter-stone-ballet-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 206,
+    "y": 1534,
+    "w": 484,
+    "h": 210
+   },
+   "v": 5,
+   "color": {
+    "hex": "#6b6964",
+    "name": "Charcoal"
+   },
+   "colors": [
+    "#6b6964",
+    "#a56b4a",
+    "#c39778",
+    "#959389"
+   ],
+   "t": 1795999969521
+  },
+  "starter-black-block-heel-sandals": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 1534,
+    "w": 474,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#060504",
+    "name": "Black"
+   },
+   "colors": [
+    "#060504",
+    "#aa7459"
+   ],
+   "t": 1795999972375
+  },
+  "starter-gold-layered-necklace": {
+   "kind": "photo",
+   "color": {
+    "hex": "#f6f5f5",
+    "name": "White"
+   },
+   "colors": [
+    "#f6f5f5"
+   ],
+   "t": 1795999996284
+  },
+  "starter-navy-satin-pajama-shirt": {
+   "kind": "worn",
+   "box": {
+    "x": 114,
+    "y": 266,
+    "w": 656,
+    "h": 636
+   },
+   "v": 5,
+   "color": {
+    "hex": "#020007",
+    "name": "Black"
+   },
+   "colors": [
+    "#020007",
+    "#060a27",
+    "#263769",
+    "#546aa7"
+   ],
+   "t": 1796000007997
+  },
+  "starter-emerald-green-wrap-maxi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 132,
+    "y": 306,
+    "w": 634,
+    "h": 1400
+   },
+   "v": 5,
+   "color": {
+    "hex": "#01582a",
+    "name": "Green"
+   },
+   "colors": [
+    "#01582a"
+   ],
+   "t": 1796000011178
+  },
+  "starter-navy-wrap-maxi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 134,
+    "y": 300,
+    "w": 626,
+    "h": 1406
+   },
+   "v": 5,
+   "color": {
+    "hex": "#1c2458",
+    "name": "Navy"
+   },
+   "colors": [
+    "#1c2458",
+    "#070928",
+    "#010007"
+   ],
+   "t": 1796000015939
+  },
+  "starter-beige-v-neck-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 136,
+    "y": 292,
+    "w": 632,
+    "h": 594
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c8b49b",
+    "name": "Beige"
+   },
+   "colors": [
+    "#c8b49b",
+    "#99836b",
+    "#d39668"
+   ],
+   "t": 1796000020239
+  },
+  "starter-white-block-heel-sandals": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1596,
+    "w": 492,
+    "h": 150
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f7f6f9",
+    "name": "White"
+   },
+   "colors": [
+    "#f7f6f9",
+    "#8b97a9",
+    "#c5cad5"
+   ],
+   "t": 1796000025742
+  },
+  "starter-chocolate-brown-block-heel-sandals": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1534,
+    "w": 510,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#472a26",
+    "name": "Brown"
+   },
+   "colors": [
+    "#472a26",
+    "#a77957",
+    "#0b0504",
+    "#7a5945"
+   ],
+   "t": 1796000029804
   }
  },
  "failed": {
   "starter-beige-quilted-crossbody": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-straw-beach-tote": [
@@ -40032,14 +40796,12 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-structured-tote": [
+   "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-gold-pendant-necklace": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
   "starter-tortoiseshell-sunglasses": [
-   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-gold-sequin-cami": [
@@ -40065,25 +40827,30 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-envelope-clutch": [
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "skin-coloured areas (a person or a body form?)",
+   "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-chain-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-dainty-gold-necklace": [
-   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-gold-chain-necklace": [
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-tan-straw-top-handle-bag": [
-   "colour doesn’t look straw"
+   "colour doesn’t look straw",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-silver-link-watch": [
-   "a white or grey body shape (a dress form?)"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-clear-pointed-heels": [
    "the piece barely shows (it may not have dressed her)"
@@ -40095,34 +40862,27 @@
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-oatmeal-long-sleeve-workout-top": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (aafd2be0-f13c-41e3-afc2-63807f0b4ef3)"
+   "it added shorts or trousers to the top"
   ],
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-tan-wide-belt": [
-   "skin-coloured areas (a person or a body form?)"
+   "skin-coloured areas (a person or a body form?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-brown-cat-eye-sunglasses": [
-   "colour doesn’t look brown"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-beige-silk-scarf": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-brown-leather-bucket-bag": [
-   "a white or grey body shape (a dress form?)"
-  ],
   "starter-silver-mini-chain-bag": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-silver-kitten-heels": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (71c3451c-7a20-4030-a87b-7ba2a4b930b2)"
-  ],
-  "starter-espresso-kitten-heels": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (0d8498ca-de87-4b34-9e86-421dcbf9ae92)"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-black-satin-pajama-shirt": [
    "it added shorts or trousers to the top"
@@ -40139,32 +40899,25 @@
   "starter-tan-saddle-bag": [
    "colour doesn’t look tan"
   ],
-  "starter-red-kitten-heels": [
-   "only the toe caps came out"
-  ],
-  "starter-gold-kitten-heels": [
-   "only the toe caps came out"
-  ],
-  "starter-burgundy-kitten-heels": [
-   "only the toe caps came out"
-  ],
-  "starter-stone-kitten-heels": [
-   "only the toe caps came out"
-  ],
-  "starter-silver-mary-janes": [
-   "only fragments of the shoes came out"
-  ],
   "starter-diamond-stud-earrings": [
-   "the earrings came out as smears"
-  ],
-  "starter-gold-layered-necklace": [
-   "the necklace came out as white shapes"
-  ],
-  "starter-leopard-cardigan": [
-   "bare skin shows inside the open cardigan"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-champagne-satin-pajama-shirt": [
-   "skin patches came out at the collar"
+   "it added shorts or trousers to the top"
+  ],
+  "starter-tan-waist-belt": [
+   "skin-coloured areas (a person or a body form?)"
+  ],
+  "starter-cream-waist-belt": [
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
+  ],
+  "starter-tan-skinny-belt": [
+   "skin-coloured areas (a person or a body form?)"
+  ],
+  "starter-silver-ballet-flats": [
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (be83ecee-cf7e-4505-b74b-453dcb4f690f)"
   ]
  },
  "blocked": {
