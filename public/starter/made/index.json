@@ -1,5 +1,5 @@
 {
- "version": 1796000029804,
+ "version": 1796029228663,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -40623,7 +40623,7 @@
   ],
   "starter-cream-waist-belt": [
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-skinny-belt": [
    "skin-coloured areas (a person or a body form?)"
@@ -40635,7 +40635,9 @@
    "a person in it (bare arms and legs)"
   ],
   "starter-chocolate-brown-waist-belt": [
-   "broken cut-out (ragged, holes)"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-rose-gold-sequin-mini-dress": [
    "bare arm in the picture"
