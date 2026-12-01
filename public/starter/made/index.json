@@ -40497,27 +40497,6 @@
    ],
    "t": 1796000029804
   },
-  "starter-champagne-sequin-mini-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 128,
-    "y": 268,
-    "w": 626,
-    "h": 1438
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c7aa98",
-    "name": "Beige"
-   },
-   "colors": [
-    "#c7aa98",
-    "#ba8768",
-    "#875b45",
-    "#fbf9f6"
-   ],
-   "t": 1796086087888
-  },
   "starter-rose-gold-sequin-mini-dress": {
    "kind": "worn",
    "box": {
@@ -40538,46 +40517,6 @@
     "#d9c5c9"
    ],
    "t": 1796086091744
-  },
-  "starter-black-sheer-kimono": {
-   "kind": "worn",
-   "box": {
-    "x": 98,
-    "y": 280,
-    "w": 710,
-    "h": 704
-   },
-   "v": 5,
-   "color": {
-    "hex": "#161619",
-    "name": "Black"
-   },
-   "colors": [
-    "#161619",
-    "#493426"
-   ],
-   "t": 1796086094832
-  },
-  "starter-silver-ballet-flats": {
-   "kind": "worn",
-   "box": {
-    "x": 208,
-    "y": 1608,
-    "w": 470,
-    "h": 138
-   },
-   "v": 5,
-   "color": {
-    "hex": "#85898a",
-    "name": "Grey"
-   },
-   "colors": [
-    "#85898a",
-    "#575959",
-    "#fafafb",
-    "#b6b9bb"
-   ],
-   "t": 1796086098265
   },
   "starter-espresso-block-heel-sandals": {
    "kind": "worn",
@@ -40614,28 +40553,6 @@
    ],
    "t": 1796086122839
   },
-  "starter-champagne-lace-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 132,
-    "y": 300,
-    "w": 626,
-    "h": 1270
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d8bca4",
-    "name": "Beige"
-   },
-   "colors": [
-    "#d8bca4",
-    "#f6e9d6",
-    "#d79a76",
-    "#a96849",
-    "#a98a76"
-   ],
-   "t": 1796086146312
-  },
   "starter-oatmeal-wrap-maxi-dress": {
    "kind": "worn",
    "box": {
@@ -40655,25 +40572,6 @@
     "#644939"
    ],
    "t": 1796086153088
-  },
-  "starter-beige-v-neck-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 114,
-    "y": 292,
-    "w": 670,
-    "h": 594
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e9d4c9",
-    "name": "Blush"
-   },
-   "colors": [
-    "#e9d4c9",
-    "#b69989"
-   ],
-   "t": 1796086158454
   },
   "starter-stone-block-heel-sandals": {
    "kind": "worn",
@@ -41000,24 +40898,6 @@
    ],
    "t": 1796086343639
   },
-  "starter-chocolate-brown-v-neck-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 130,
-    "y": 296,
-    "w": 638,
-    "h": 688
-   },
-   "v": 5,
-   "color": {
-    "hex": "#3a2723",
-    "name": "Black"
-   },
-   "colors": [
-    "#3a2723"
-   ],
-   "t": 1796086347624
-  },
   "starter-chocolate-brown-mules": {
    "kind": "worn",
    "box": {
@@ -41081,21 +40961,6 @@
     "#cabaa6"
    ],
    "t": 1796086372769
-  },
-  "starter-gold-coin-necklace": {
-   "kind": "photo",
-   "color": {
-    "hex": "#89837a",
-    "name": "Grey"
-   },
-   "colors": [
-    "#89837a",
-    "#aa7427",
-    "#d79936",
-    "#c7b8a7",
-    "#36240b"
-   ],
-   "t": 1796086378392
   },
   "starter-cream-polo-midi-dress": {
    "kind": "worn",
@@ -41171,79 +41036,29 @@
    ],
    "t": 1796086419975
   },
-  "starter-black-thong-sandals": {
-   "kind": "worn",
-   "box": {
-    "x": 174,
-    "y": 1620,
-    "w": 530,
-    "h": 126
-   },
-   "v": 5,
-   "color": {
-    "hex": "#161817",
-    "name": "Black"
-   },
-   "colors": [
-    "#161817",
-    "#987966",
-    "#675856"
-   ],
-   "t": 1796086423268
-  },
-  "starter-black-belt-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#161617",
-    "name": "Black"
-   },
-   "colors": [
-    "#161617",
-    "#464747"
-   ],
-   "t": 1796086428568
-  },
   "starter-gold-choker-necklace": {
    "kind": "photo",
    "color": {
-    "hex": "#fefefe",
-    "name": "White"
+    "hex": "#e5c17a",
+    "name": "Camel"
    },
    "colors": [
-    "#fefefe"
+    "#e5c17a",
+    "#c88f37"
    ],
    "t": 1796086437343
   },
   "starter-pearl-choker-necklace": {
    "kind": "photo",
    "color": {
-    "hex": "#979796",
-    "name": "Grey"
+    "hex": "#dedbcd",
+    "name": "Cream"
    },
    "colors": [
-    "#979796",
-    "#dad6c8"
+    "#dedbcd",
+    "#d3d0bf"
    ],
    "t": 1796086440449
-  },
-  "starter-camel-polo-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 130,
-    "y": 236,
-    "w": 624,
-    "h": 1468
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b98459",
-    "name": "Tan"
-   },
-   "colors": [
-    "#b98459",
-    "#88593a"
-   ],
-   "t": 1796086444355
   },
   "starter-chocolate-brown-polo-midi-dress": {
    "kind": "worn",
@@ -41405,6 +41220,21 @@
   "starter-woven-straw-tote": [
    "item is missing or tiny",
    "a light piece on a white background (it can’t be cut out cleanly)"
+  ],
+  "starter-chocolate-brown-v-neck-cardigan": [
+   "a person in it (skin at the neckline)"
+  ],
+  "starter-gold-coin-necklace": [
+   "broken cut-out (only fragments)"
+  ],
+  "starter-black-thong-sandals": [
+   "broken cut-out (jagged, mostly toes)"
+  ],
+  "starter-black-belt-bag": [
+   "a person wearing it"
+  ],
+  "starter-camel-polo-midi-dress": [
+   "broken arms and legs below the hem"
   ]
  },
  "blocked": {
@@ -41882,6 +41712,21 @@
   ],
   "starter-brown-leather-bucket-bag": [
    "broken cut-out (glitchy)"
+  ],
+  "starter-champagne-sequin-mini-dress": [
+   "a person in it (bare arms and legs)"
+  ],
+  "starter-black-sheer-kimono": [
+   "broken cut-out (pieces missing)"
+  ],
+  "starter-silver-ballet-flats": [
+   "only the toe caps"
+  ],
+  "starter-champagne-lace-midi-dress": [
+   "a person in it (bare shoulders, arms and legs)"
+  ],
+  "starter-beige-v-neck-cardigan": [
+   "a person in it (skin at the neckline)"
   ]
  }
 }
