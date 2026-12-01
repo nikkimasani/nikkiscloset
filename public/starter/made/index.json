@@ -1,5 +1,5 @@
 {
- "version": 1796086447826,
+ "version": 1796143144702,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -41066,6 +41066,32 @@
     "#99654b"
    ],
    "t": 1796086447826
+  },
+  "starter-chocolate-brown-waist-belt": {
+   "kind": "photo",
+   "color": {
+    "hex": "#492c27",
+    "name": "Brown"
+   },
+   "colors": [
+    "#492c27"
+   ],
+   "t": 1796143130821
+  },
+  "starter-tan-waist-belt": {
+   "kind": "photo",
+   "color": {
+    "hex": "#e98836",
+    "name": "Orange"
+   },
+   "colors": [
+    "#e98836",
+    "#b95813",
+    "#f7b568",
+    "#873a06",
+    "#b87a46"
+   ],
+   "t": 1796143137995
   }
  },
  "failed": {
@@ -41100,12 +41126,10 @@
    "taken out on review: pale arms kept with the piece, twice"
   ],
   "starter-taupe-quilted-chain-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-envelope-clutch": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-chain-shoulder-bag": [
@@ -41174,18 +41198,11 @@
   "starter-champagne-satin-pajama-shirt": [
    "it added shorts or trousers to the top"
   ],
-  "starter-tan-waist-belt": [
-   "skin-coloured areas (a person or a body form?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
   "starter-cream-waist-belt": [
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-skinny-belt": [
    "skin-coloured areas (a person or a body form?)"
-  ],
-  "starter-chocolate-brown-waist-belt": [
-   "a white or grey body shape (a dress form?)"
   ],
   "starter-gold-block-heel-sandals": [
    "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (be45fb88-47c4-4321-9d33-317095b708f7)"
