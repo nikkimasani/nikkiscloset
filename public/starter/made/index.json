@@ -41048,18 +41048,6 @@
    ],
    "t": 1796086437343
   },
-  "starter-pearl-choker-necklace": {
-   "kind": "photo",
-   "color": {
-    "hex": "#dedbcd",
-    "name": "Cream"
-   },
-   "colors": [
-    "#dedbcd",
-    "#d3d0bf"
-   ],
-   "t": 1796086440449
-  },
   "starter-chocolate-brown-polo-midi-dress": {
    "kind": "worn",
    "box": {
@@ -41235,6 +41223,9 @@
   ],
   "starter-camel-polo-midi-dress": [
    "broken arms and legs below the hem"
+  ],
+  "starter-pearl-choker-necklace": [
+   "incomplete cut-out (only half the necklace)"
   ]
  },
  "blocked": {
