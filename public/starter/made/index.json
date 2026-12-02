@@ -1,5 +1,5 @@
 {
- "version": 1796172888018,
+ "version": 1796248939875,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -41819,7 +41819,6 @@
    "it added shorts or trousers to the top"
   ],
   "starter-cream-waist-belt": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
@@ -41866,6 +41865,9 @@
   ],
   "starter-black-mini-shift-dress": [
    "hands at the sides"
+  ],
+  "starter-tan-waist-belt": [
+   "skin-coloured areas (a person or a body form?)"
   ]
  },
  "blocked": {
