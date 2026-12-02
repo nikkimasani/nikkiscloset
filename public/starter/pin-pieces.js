@@ -56,7 +56,6 @@ export const PIN_FIRST = [
  "starter-tan-leather-mini-skirt",
  "starter-tan-strappy-heeled-sandals",
  "starter-tan-woven-tote",
- "starter-taupe-quilted-chain-bag",
  "starter-white-flat-sandals",
  "starter-white-mini-bag",
  "starter-white-quilted-chain-bag"
