@@ -41078,25 +41078,6 @@
    ],
    "t": 1796143130821
   },
-  "starter-camel-polo-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 132,
-    "y": 236,
-    "w": 624,
-    "h": 1470
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a56a4a",
-    "name": "Tan"
-   },
-   "colors": [
-    "#a56a4a",
-    "#774c37"
-   ],
-   "t": 1796172536346
-  },
   "starter-grey-polo-midi-dress": {
    "kind": "worn",
    "box": {
@@ -42386,6 +42367,9 @@
   ],
   "starter-nude-mules": [
    "mostly a bare foot"
+  ],
+  "starter-camel-polo-midi-dress": [
+   "bare forearms and neck left in the picture"
   ]
  }
 }
