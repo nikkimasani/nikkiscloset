@@ -41078,21 +41078,6 @@
    ],
    "t": 1796143130821
   },
-  "starter-tan-waist-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e98836",
-    "name": "Orange"
-   },
-   "colors": [
-    "#e98836",
-    "#b95813",
-    "#f7b568",
-    "#873a06",
-    "#b87a46"
-   ],
-   "t": 1796143137995
-  },
   "starter-camel-polo-midi-dress": {
    "kind": "worn",
    "box": {
@@ -41131,24 +41116,6 @@
    ],
    "t": 1796172540103
   },
-  "starter-chocolate-brown-v-neck-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 134,
-    "y": 236,
-    "w": 632,
-    "h": 650
-   },
-   "v": 5,
-   "color": {
-    "hex": "#462a26",
-    "name": "Brown"
-   },
-   "colors": [
-    "#462a26"
-   ],
-   "t": 1796172543393
-  },
   "starter-gold-block-heel-sandals": {
    "kind": "worn",
    "box": {
@@ -41170,25 +41137,6 @@
     "#b69867"
    ],
    "t": 1796172547410
-  },
-  "starter-nude-mules": {
-   "kind": "worn",
-   "box": {
-    "x": 234,
-    "y": 1534,
-    "w": 452,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#97766a",
-    "name": "Grey"
-   },
-   "colors": [
-    "#97766a",
-    "#574946"
-   ],
-   "t": 1796172550990
   },
   "starter-red-mules": {
    "kind": "worn",
@@ -41305,27 +41253,6 @@
    ],
    "t": 1796172616037
   },
-  "starter-oatmeal-polo-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 130,
-    "y": 262,
-    "w": 628,
-    "h": 1442
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a5978a",
-    "name": "Grey"
-   },
-   "colors": [
-    "#a5978a",
-    "#aa7967",
-    "#d6a58a",
-    "#7b6659"
-   ],
-   "t": 1796172657487
-  },
   "starter-stone-polo-midi-dress": {
    "kind": "worn",
    "box": {
@@ -41344,25 +41271,6 @@
     "#373738"
    ],
    "t": 1796172664152
-  },
-  "starter-blush-pink-v-neck-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 106,
-    "y": 296,
-    "w": 676,
-    "h": 688
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f7b5b9",
-    "name": "Pink"
-   },
-   "colors": [
-    "#f7b5b9",
-    "#d6858b"
-   ],
-   "t": 1796172667688
   },
   "starter-chocolate-brown-thong-sandals": {
    "kind": "worn",
@@ -41404,43 +41312,6 @@
     "#b6bcc6"
    ],
    "t": 1796172675352
-  },
-  "starter-espresso-thong-sandals": {
-   "kind": "worn",
-   "box": {
-    "x": 220,
-    "y": 1632,
-    "w": 466,
-    "h": 114
-   },
-   "v": 5,
-   "color": {
-    "hex": "#161613",
-    "name": "Black"
-   },
-   "colors": [
-    "#161613"
-   ],
-   "t": 1796172678993
-  },
-  "starter-espresso-polo-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 214,
-    "y": 266,
-    "w": 470,
-    "h": 1274
-   },
-   "v": 5,
-   "color": {
-    "hex": "#372c22",
-    "name": "Black"
-   },
-   "colors": [
-    "#372c22",
-    "#070401"
-   ],
-   "t": 1796172719220
   },
   "starter-mocha-polo-midi-dress": {
    "kind": "worn",
@@ -41554,12 +41425,12 @@
   "starter-gold-coin-necklace": {
    "kind": "photo",
    "color": {
-    "hex": "#fefefc",
-    "name": "White"
+    "hex": "#f6c96c",
+    "name": "Yellow"
    },
    "colors": [
-    "#fefefc",
-    "#f8c868"
+    "#f6c96c",
+    "#de982a"
    ],
    "t": 1796172762975
   },
@@ -41727,47 +41598,6 @@
    ],
    "t": 1796172830576
   },
-  "starter-dark-wash-denim-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 136,
-    "y": 268,
-    "w": 620,
-    "h": 1172
-   },
-   "v": 5,
-   "color": {
-    "hex": "#272a46",
-    "name": "Navy"
-   },
-   "colors": [
-    "#272a46",
-    "#0b0309"
-   ],
-   "t": 1796172834307
-  },
-  "starter-camel-trench-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 124,
-    "y": 236,
-    "w": 684,
-    "h": 1450
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d59969",
-    "name": "Camel"
-   },
-   "colors": [
-    "#d59969",
-    "#aa7656",
-    "#090807",
-    "#3a332b",
-    "#795645"
-   ],
-   "t": 1796172839629
-  },
   "starter-stone-espadrilles": {
    "kind": "worn",
    "box": {
@@ -41788,25 +41618,6 @@
     "#b7aa95"
    ],
    "t": 1796172842298
-  },
-  "starter-black-over-the-knee-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 226,
-    "y": 1168,
-    "w": 458,
-    "h": 578
-   },
-   "v": 5,
-   "color": {
-    "hex": "#030404",
-    "name": "Black"
-   },
-   "colors": [
-    "#030404",
-    "#37352a"
-   ],
-   "t": 1796172845098
   },
   "starter-chocolate-brown-over-the-knee-boots": {
    "kind": "worn",
@@ -41829,13 +41640,12 @@
   "starter-cream-shoulder-bag": {
    "kind": "photo",
    "color": {
-    "hex": "#bbb9b5",
-    "name": "Silver"
+    "hex": "#efe9d7",
+    "name": "Cream"
    },
    "colors": [
-    "#bbb9b5",
-    "#faf3e5",
-    "#7a7975"
+    "#efe9d7",
+    "#cfc7b3"
    ],
    "t": 1796172853687
   },
@@ -41865,24 +41675,6 @@
     "#a49a79"
    ],
    "t": 1796172872271
-  },
-  "starter-black-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 294,
-    "w": 458,
-    "h": 740
-   },
-   "v": 5,
-   "color": {
-    "hex": "#161414",
-    "name": "Black"
-   },
-   "colors": [
-    "#161414"
-   ],
-   "t": 1796172877126
   },
   "starter-white-mini-shift-dress": {
    "kind": "worn",
@@ -42069,6 +41861,30 @@
   ],
   "starter-beige-shoulder-bag": [
    "more than the item in the picture (text, a hanger or a prop?)"
+  ],
+  "starter-blush-pink-v-neck-cardigan": [
+   "a person in it (skin at the neckline, trousers)"
+  ],
+  "starter-oatmeal-polo-midi-dress": [
+   "bare arms and legs in the picture"
+  ],
+  "starter-espresso-thong-sandals": [
+   "broken cut-out"
+  ],
+  "starter-espresso-polo-midi-dress": [
+   "broken cut-out (ragged hem and arms)"
+  ],
+  "starter-dark-wash-denim-midi-dress": [
+   "ragged side and legs below the hem"
+  ],
+  "starter-camel-trench-coat": [
+   "a person in it (trousers and legs)"
+  ],
+  "starter-black-over-the-knee-boots": [
+   "bare toes showing through"
+  ],
+  "starter-black-mini-shift-dress": [
+   "hands at the sides"
   ]
  },
  "blocked": {
@@ -42561,6 +42377,15 @@
   ],
   "starter-beige-v-neck-cardigan": [
    "a person in it (skin at the neckline)"
+  ],
+  "starter-tan-waist-belt": [
+   "the whole coat around the belt (can not be separated)"
+  ],
+  "starter-chocolate-brown-v-neck-cardigan": [
+   "a person in it (skin at the neckline)"
+  ],
+  "starter-nude-mules": [
+   "mostly a bare foot"
   ]
  }
 }
