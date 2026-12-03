@@ -41713,26 +41713,6 @@
    ],
    "t": 1796172888018
   },
-  "starter-oatmeal-polo-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 130,
-    "y": 270,
-    "w": 626,
-    "h": 1436
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b49a8a",
-    "name": "Grey"
-   },
-   "colors": [
-    "#b49a8a",
-    "#796657",
-    "#b67a5c"
-   ],
-   "t": 1796258827061
-  },
   "starter-espresso-polo-midi-dress": {
    "kind": "worn",
    "box": {
@@ -41750,83 +41730,6 @@
     "#473628"
    ],
    "t": 1796258830581
-  },
-  "starter-blush-pink-v-neck-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 126,
-    "y": 290,
-    "w": 636,
-    "h": 596
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f9aab4",
-    "name": "Pink"
-   },
-   "colors": [
-    "#f9aab4",
-    "#b87977",
-    "#d3986b"
-   ],
-   "t": 1796258834471
-  },
-  "starter-espresso-mules": {
-   "kind": "worn",
-   "box": {
-    "x": 244,
-    "y": 1650,
-    "w": 432,
-    "h": 96
-   },
-   "v": 5,
-   "color": {
-    "hex": "#351c08",
-    "name": "Black"
-   },
-   "colors": [
-    "#351c08"
-   ],
-   "t": 1796258837767
-  },
-  "starter-espresso-thong-sandals": {
-   "kind": "worn",
-   "box": {
-    "x": 212,
-    "y": 1620,
-    "w": 474,
-    "h": 126
-   },
-   "v": 5,
-   "color": {
-    "hex": "#382a26",
-    "name": "Black"
-   },
-   "colors": [
-    "#382a26",
-    "#675756",
-    "#383346"
-   ],
-   "t": 1796258842915
-  },
-  "starter-black-over-the-knee-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 222,
-    "y": 1168,
-    "w": 448,
-    "h": 578
-   },
-   "v": 5,
-   "color": {
-    "hex": "#050509",
-    "name": "Black"
-   },
-   "colors": [
-    "#050509",
-    "#373636"
-   ],
-   "t": 1796258849438
   },
   "starter-dark-wash-denim-midi-dress": {
    "kind": "worn",
@@ -41847,63 +41750,6 @@
    ],
    "t": 1796258902998
   },
-  "starter-black-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 214,
-    "y": 302,
-    "w": 470,
-    "h": 734
-   },
-   "v": 5,
-   "color": {
-    "hex": "#131214",
-    "name": "Black"
-   },
-   "colors": [
-    "#131214"
-   ],
-   "t": 1796258906045
-  },
-  "starter-camel-trench-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 126,
-    "y": 236,
-    "w": 650,
-    "h": 1470
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b87753",
-    "name": "Tan"
-   },
-   "colors": [
-    "#b87753",
-    "#895439",
-    "#593328"
-   ],
-   "t": 1796258909373
-  },
-  "starter-cream-over-the-knee-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 222,
-    "y": 1168,
-    "w": 454,
-    "h": 578
-   },
-   "v": 5,
-   "color": {
-    "hex": "#ddd3b7",
-    "name": "Beige"
-   },
-   "colors": [
-    "#ddd3b7",
-    "#aca388"
-   ],
-   "t": 1796258912522
-  },
   "starter-espresso-over-the-knee-boots": {
    "kind": "worn",
    "box": {
@@ -41922,40 +41768,6 @@
     "#594438"
    ],
    "t": 1796258915581
-  },
-  "starter-stone-over-the-knee-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 206,
-    "y": 1168,
-    "w": 462,
-    "h": 578
-   },
-   "v": 5,
-   "color": {
-    "hex": "#999996",
-    "name": "Grey"
-   },
-   "colors": [
-    "#999996",
-    "#696966",
-    "#383937",
-    "#c6c6c5"
-   ],
-   "t": 1796258918911
-  },
-  "starter-brown-cat-eye-sunglasses": {
-   "kind": "photo",
-   "color": {
-    "hex": "#852b02",
-    "name": "Rust"
-   },
-   "colors": [
-    "#852b02",
-    "#25140c",
-    "#471704"
-   ],
-   "t": 1796258948900
   },
   "starter-cream-mini-shift-dress": {
    "kind": "worn",
@@ -41977,24 +41789,6 @@
    ],
    "t": 1796258962491
   },
-  "starter-beige-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 206,
-    "y": 302,
-    "w": 482,
-    "h": 752
-   },
-   "v": 5,
-   "color": {
-    "hex": "#dbc5a5",
-    "name": "Beige"
-   },
-   "colors": [
-    "#dbc5a5"
-   ],
-   "t": 1796258966377
-  },
   "starter-white-trench-coat": {
    "kind": "worn",
    "box": {
@@ -42013,25 +41807,6 @@
     "#b8b8b7"
    ],
    "t": 1796258969484
-  },
-  "starter-black-cowboy-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 216,
-    "y": 1534,
-    "w": 458,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#060708",
-    "name": "Black"
-   },
-   "colors": [
-    "#060708",
-    "#393835"
-   ],
-   "t": 1796258972803
   },
   "starter-chocolate-brown-cowboy-boots": {
    "kind": "worn",
@@ -42092,45 +41867,6 @@
    ],
    "t": 1796259032163
   },
-  "starter-camel-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 204,
-    "y": 236,
-    "w": 518,
-    "h": 1470
-   },
-   "v": 5,
-   "color": {
-    "hex": "#9b764a",
-    "name": "Tan"
-   },
-   "colors": [
-    "#9b764a",
-    "#865a48",
-    "#59372a"
-   ],
-   "t": 1796259039471
-  },
-  "starter-chocolate-brown-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 210,
-    "y": 298,
-    "w": 482,
-    "h": 1272
-   },
-   "v": 5,
-   "color": {
-    "hex": "#45271d",
-    "name": "Brown"
-   },
-   "colors": [
-    "#45271d",
-    "#986949"
-   ],
-   "t": 1796259043582
-  },
   "starter-chocolate-brown-trench-coat": {
    "kind": "worn",
    "box": {
@@ -42190,25 +41926,6 @@
    ],
    "t": 1796259055105
   },
-  "starter-black-chelsea-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 1534,
-    "w": 444,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#060709",
-    "name": "Black"
-   },
-   "colors": [
-    "#060709",
-    "#383838"
-   ],
-   "t": 1796259059091
-  },
   "starter-silver-chain-necklace": {
    "kind": "photo",
    "color": {
@@ -42241,26 +41958,6 @@
     "#67c9b6"
    ],
    "t": 1796259093640
-  },
-  "starter-grey-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 216,
-    "y": 300,
-    "w": 466,
-    "h": 780
-   },
-   "v": 5,
-   "color": {
-    "hex": "#94979b",
-    "name": "Grey"
-   },
-   "colors": [
-    "#94979b",
-    "#66676a",
-    "#262513"
-   ],
-   "t": 1796259096636
   },
   "starter-navy-mini-shift-dress": {
    "kind": "worn",
@@ -42357,20 +42054,6 @@
     "#0a0a0a"
    ],
    "t": 1796259115739
-  },
-  "starter-tennis-bracelet": {
-   "kind": "photo",
-   "color": {
-    "hex": "#979898",
-    "name": "Grey"
-   },
-   "colors": [
-    "#979898",
-    "#c7c8c8",
-    "#f6f6f6",
-    "#696968"
-   ],
-   "t": 1796259133603
   },
   "starter-olive-mini-shift-dress": {
    "kind": "worn",
@@ -42501,18 +42184,6 @@
    ],
    "t": 1796259183964
   },
-  "starter-gold-signet-ring": {
-   "kind": "photo",
-   "color": {
-    "hex": "#dbb864",
-    "name": "Gold"
-   },
-   "colors": [
-    "#dbb864",
-    "#b48b3a"
-   ],
-   "t": 1796259190641
-  },
   "starter-black-oval-sunglasses": {
    "kind": "photo",
    "color": {
@@ -42562,25 +42233,6 @@
     "#886a46"
    ],
    "t": 1796259203166
-  },
-  "starter-camel-tailored-wool-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 108,
-    "y": 236,
-    "w": 678,
-    "h": 1100
-   },
-   "v": 5,
-   "color": {
-    "hex": "#ba7544",
-    "name": "Tan"
-   },
-   "colors": [
-    "#ba7544",
-    "#884925"
-   ],
-   "t": 1796259205610
   },
   "starter-espresso-platform-loafers": {
    "kind": "worn",
@@ -42812,6 +42464,39 @@
   ],
   "starter-brown-leather-strap-watch": [
    "more than the item in the picture (text, a hanger or a prop?)"
+  ],
+  "starter-cream-over-the-knee-boots": [
+   "bare toes showing"
+  ],
+  "starter-stone-over-the-knee-boots": [
+   "bare toes showing"
+  ],
+  "starter-beige-mini-shift-dress": [
+   "a hand at the side"
+  ],
+  "starter-black-cowboy-boots": [
+   "broken cut-out"
+  ],
+  "starter-camel-mini-shift-dress": [
+   "bare arms and legs"
+  ],
+  "starter-chocolate-brown-mini-shift-dress": [
+   "hands and legs in the picture"
+  ],
+  "starter-black-chelsea-boots": [
+   "broken cut-out"
+  ],
+  "starter-grey-mini-shift-dress": [
+   "hands at the sides and dark bits at the hem"
+  ],
+  "starter-tennis-bracelet": [
+   "a grey tray under the bracelet"
+  ],
+  "starter-gold-signet-ring": [
+   "a gold blob, no ring"
+  ],
+  "starter-camel-tailored-wool-coat": [
+   "a person in it (body and trousers)"
   ]
  },
  "blocked": {
@@ -43316,6 +43001,30 @@
   ],
   "starter-camel-polo-midi-dress": [
    "bare forearms and neck left in the picture"
+  ],
+  "starter-oatmeal-polo-midi-dress": [
+   "legs below the hem and a ragged side"
+  ],
+  "starter-blush-pink-v-neck-cardigan": [
+   "a person in it (skin at the neckline)"
+  ],
+  "starter-espresso-mules": [
+   "only the toe caps"
+  ],
+  "starter-espresso-thong-sandals": [
+   "broken cut-out"
+  ],
+  "starter-black-over-the-knee-boots": [
+   "a hole in one boot"
+  ],
+  "starter-black-mini-shift-dress": [
+   "hands at the sides"
+  ],
+  "starter-camel-trench-coat": [
+   "a person in it (legs)"
+  ],
+  "starter-brown-cat-eye-sunglasses": [
+   "broken lenses"
   ]
  }
 }
