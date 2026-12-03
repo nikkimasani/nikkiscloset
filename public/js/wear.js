@@ -79,6 +79,7 @@ export function coreBoxes(type, P) {
 export function regionFor(type, pack, piece = null) {
   const P = pack.points, top = P.nape[1] - 20, ankle = Math.min(P.ankleL[1], P.ankleR[1]);
   if (type === 'shoes' && /knee|thigh|riding/i.test(`${piece?.name || ''} ${piece?.detail || ''}`)) return { y0: Math.min(P.kneeL[1], P.kneeR[1]) - 40, y1: pack.size[1] }; // (tall boots reach her knee)
+  if (type === 'shoes' && /cowboy|western|mid-calf|calf-high/i.test(`${piece?.name || ''} ${piece?.detail || ''}`)) return { y0: Math.round((Math.min(P.kneeL[1], P.kneeR[1]) + ankle) / 2) - 20, y1: pack.size[1] }; // (cowboy boots reach mid-calf)
   if (type === 'shoes') return { y0: ankle - 50, y1: pack.size[1] }; // (from just above the ankle: no socks or leggings)
   if (type === 'bottoms' || type === 'skirts') return { y0: Math.min(P.waistL[1], P.waistR[1]) - 40, y1: ankle + 110 };
   if (type === 'dresses' || type === 'outerwear') return { y0: top, y1: ankle + 110 };

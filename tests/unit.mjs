@@ -918,3 +918,14 @@ test('the wardrobe list: a clash with main joins both sides instead of throwing 
   assert.deepEqual(result.failed, { b: ['taken out on review'] }, 'failed list joined, minus pieces that are in');
   assert.deepEqual(result.blocked, { x: 'twice' });
 });
+
+test('shoe cut-out regions: ankle shoes start just above the ankle, cowboy boots at mid-calf, knee boots at the knee', async () => {
+  const { regionFor } = await import('../public/js/wear.js');
+  const P = config.points, ankle = Math.min(P.ankleL[1], P.ankleR[1]), knee = Math.min(P.kneeL[1], P.kneeR[1]);
+  const y0 = (name, detail = '') => regionFor('shoes', { points: P, size: config.size }, { name, detail }).y0;
+  assert.equal(y0('Black chelsea boots'), ankle - 50);
+  const cowboy = y0('Cream cowboy boots', 'pointed western cowboy boots');
+  assert.ok(cowboy < ankle - 50 && cowboy > knee, `mid-calf (${knee} < ${cowboy} < ${ankle - 50})`);
+  assert.equal(y0('Tan boots', 'western mid-calf boots'), cowboy);
+  assert.equal(y0('Black over-the-knee boots'), knee - 40);
+});
