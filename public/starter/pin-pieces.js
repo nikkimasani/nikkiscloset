@@ -40,16 +40,13 @@ export const PIN_ROWS = {
 };
 // Catalogue pieces a pin needs that the wardrobe doesn't have yet: made first each night, and remade even if they were left out before.
 export const PIN_FIRST = [
- "starter-beige-envelope-clutch",
  "starter-beige-mini-top-handle-bag",
  "starter-black-ankle-strap-sandals",
  "starter-black-skinny-belt",
  "starter-black-strappy-heeled-sandals",
  "starter-black-waist-belt",
  "starter-burgundy-pointed-pumps",
- "starter-chocolate-brown-waist-belt",
  "starter-cream-strappy-heeled-sandals",
- "starter-cream-waist-belt",
  "starter-pink-blazer",
  "starter-pink-chunky-knit-sweater",
  "starter-pink-pointed-toe-pumps",
@@ -57,11 +54,8 @@ export const PIN_FIRST = [
  "starter-sage-top-handle-bag",
  "starter-tan-block-heel-sandals",
  "starter-tan-leather-mini-skirt",
- "starter-tan-skinny-belt",
  "starter-tan-strappy-heeled-sandals",
- "starter-tan-waist-belt",
  "starter-tan-woven-tote",
- "starter-taupe-quilted-chain-bag",
  "starter-white-flat-sandals",
  "starter-white-mini-bag",
  "starter-white-quilted-chain-bag"
