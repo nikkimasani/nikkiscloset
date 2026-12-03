@@ -41808,46 +41808,6 @@
    ],
    "t": 1796258969484
   },
-  "starter-chocolate-brown-cowboy-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 210,
-    "y": 1534,
-    "w": 476,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#46241a",
-    "name": "Brown"
-   },
-   "colors": [
-    "#46241a",
-    "#1c1514",
-    "#785a54"
-   ],
-   "t": 1796258976105
-  },
-  "starter-cream-cowboy-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 212,
-    "y": 1534,
-    "w": 482,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e5dcc5",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e5dcc5",
-    "#b5ab95",
-    "#573527"
-   ],
-   "t": 1796258980391
-  },
   "starter-blush-pink-satin-pajama-shirt": {
    "kind": "worn",
    "box": {
@@ -41885,46 +41845,6 @@
     "#080704"
    ],
    "t": 1796259048280
-  },
-  "starter-espresso-cowboy-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 1534,
-    "w": 466,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#482616",
-    "name": "Brown"
-   },
-   "colors": [
-    "#482616",
-    "#775745",
-    "#180c04"
-   ],
-   "t": 1796259050852
-  },
-  "starter-stone-cowboy-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 212,
-    "y": 1534,
-    "w": 468,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#686767",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#686767",
-    "#979597",
-    "#3a3938"
-   ],
-   "t": 1796259055105
   },
   "starter-silver-chain-necklace": {
    "kind": "photo",
@@ -42497,6 +42417,18 @@
   ],
   "starter-camel-tailored-wool-coat": [
    "a person in it (body and trousers)"
+  ],
+  "starter-chocolate-brown-cowboy-boots": [
+   "cut off at the ankle (the cut-out region is too short for calf-high boots)"
+  ],
+  "starter-cream-cowboy-boots": [
+   "cut off at the ankle (the cut-out region is too short for calf-high boots)"
+  ],
+  "starter-espresso-cowboy-boots": [
+   "cut off at the ankle (the cut-out region is too short for calf-high boots)"
+  ],
+  "starter-stone-cowboy-boots": [
+   "cut off at the ankle (the cut-out region is too short for calf-high boots)"
   ]
  },
  "blocked": {
