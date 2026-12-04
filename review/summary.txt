@@ -1,4 +1,4 @@
-51 made this run · 2298 of 3152 in the wardrobe · 36 failed · stopped: today's share of the free Cloudflare allowance is used (8867 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+5 made this run · 2285 of 3152 in the wardrobe · 44 failed · stopped: today's share of the free Cloudflare allowance is used (8856 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-straw-beach-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
@@ -32,6 +32,14 @@ starter-tan-waist-belt: skin-coloured areas (a person or a body form?)
 starter-brown-leather-strap-watch: a white patch at the top or bottom edge (a form’s neck or stand?)
 starter-stone-mini-shift-dress: the piece barely shows (it may not have dressed her)
 starter-leopard-silk-scarf: skin-coloured areas (a person or a body form?)
-starter-chocolate-brown-suede-sneakers: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (0a491179-553e-44ea-b1f8-182f191250c1)
 starter-straw-sun-hat: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
 starter-blush-pink-shoulder-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-cream-tailored-wool-coat: a broken piece inside the coat
+starter-taupe-tailored-wool-coat: a person in it (legs and shorts)
+starter-olive-tailored-wool-coat: a person in it (legs)
+starter-camel-cami-midi-dress: a person in it (arms, shoulders and legs)
+starter-olive-shoulder-bag: large holes in the bag
+starter-grey-cami-midi-dress: bits of the arms left at the sides
+starter-black-cami-midi-dress: bits of the arms left at the sides
+starter-chocolate-brown-cami-midi-dress: bits of the arms left at the sides
+starter-mocha-mini-shift-dress: bits of the hands left at the sides

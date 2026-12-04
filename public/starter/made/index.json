@@ -1,5 +1,5 @@
 {
- "version": 1796345601573,
+ "version": 1796347791393,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -42859,6 +42859,101 @@
     "#350105"
    ],
    "t": 1796345598117
+  },
+  "starter-espresso-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 206,
+    "y": 292,
+    "w": 482,
+    "h": 750
+   },
+   "v": 5,
+   "color": {
+    "hex": "#493628",
+    "name": "Brown"
+   },
+   "colors": [
+    "#493628"
+   ],
+   "t": 1796347771374
+  },
+  "starter-black-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 118,
+    "y": 236,
+    "w": 662,
+    "h": 1212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#070706",
+    "name": "Black"
+   },
+   "colors": [
+    "#070706"
+   ],
+   "t": 1796347775551
+  },
+  "starter-chocolate-brown-suede-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1570,
+    "w": 494,
+    "h": 176
+   },
+   "v": 5,
+   "color": {
+    "hex": "#391506",
+    "name": "Black"
+   },
+   "colors": [
+    "#391506",
+    "#dce3e7"
+   ],
+   "t": 1796347779207
+  },
+  "starter-black-square-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 1606,
+    "w": 482,
+    "h": 140
+   },
+   "v": 5,
+   "color": {
+    "hex": "#131414",
+    "name": "Black"
+   },
+   "colors": [
+    "#131414",
+    "#b87867"
+   ],
+   "t": 1796347782201
+  },
+  "starter-white-square-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 1606,
+    "w": 484,
+    "h": 140
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f8f9f8",
+    "name": "White"
+   },
+   "colors": [
+    "#f8f9f8",
+    "#bdc3c9",
+    "#8693a6",
+    "#a96647"
+   ],
+   "t": 1796347784721
   }
  },
  "failed": {
@@ -42975,9 +43070,6 @@
   "starter-leopard-silk-scarf": [
    "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-chocolate-brown-suede-sneakers": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (0a491179-553e-44ea-b1f8-182f191250c1)"
-  ],
   "starter-straw-sun-hat": [
    "item is missing or tiny",
    "more than the item in the picture (text, a hanger or a prop?)",
@@ -42988,12 +43080,6 @@
    "item is missing or tiny",
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-black-tailored-wool-coat": [
-   "legs inside the coat"
-  ],
-  "starter-espresso-mini-shift-dress": [
-   "hands at the sides and bits at the hem"
   ],
   "starter-cream-tailored-wool-coat": [
    "a broken piece inside the coat"
