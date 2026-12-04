@@ -42318,26 +42318,6 @@
    ],
    "t": 1796345231462
   },
-  "starter-champagne-satin-pajama-shirt": {
-   "kind": "worn",
-   "box": {
-    "x": 116,
-    "y": 254,
-    "w": 662,
-    "h": 702
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f9f4e7",
-    "name": "White"
-   },
-   "colors": [
-    "#f9f4e7",
-    "#cbb9a5",
-    "#a9836b"
-   ],
-   "t": 1796345268136
-  },
   "starter-grey-mini-shift-dress": {
    "kind": "worn",
    "box": {
@@ -42521,24 +42501,6 @@
    ],
    "t": 1796345367697
   },
-  "starter-mocha-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 216,
-    "y": 282,
-    "w": 468,
-    "h": 774
-   },
-   "v": 5,
-   "color": {
-    "hex": "#49292b",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#49292b"
-   ],
-   "t": 1796345395244
-  },
   "starter-ecru-mini-shift-dress": {
    "kind": "worn",
    "box": {
@@ -42614,24 +42576,6 @@
     "#e5e2e9"
    ],
    "t": 1796345410543
-  },
-  "starter-black-cami-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 176,
-    "y": 376,
-    "w": 572,
-    "h": 1106
-   },
-   "v": 5,
-   "color": {
-    "hex": "#161617",
-    "name": "Black"
-   },
-   "colors": [
-    "#161617"
-   ],
-   "t": 1796345449122
   },
   "starter-white-cami-midi-dress": {
    "kind": "worn",
@@ -42812,25 +42756,6 @@
    ],
    "t": 1796345541773
   },
-  "starter-chocolate-brown-cami-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 154,
-    "y": 320,
-    "w": 570,
-    "h": 1142
-   },
-   "v": 5,
-   "color": {
-    "hex": "#37231c",
-    "name": "Black"
-   },
-   "colors": [
-    "#37231c",
-    "#070201"
-   ],
-   "t": 1796345556593
-  },
   "starter-light-grey-tailored-wool-coat": {
    "kind": "worn",
    "box": {
@@ -42934,25 +42859,6 @@
     "#350105"
    ],
    "t": 1796345598117
-  },
-  "starter-grey-cami-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 208,
-    "y": 320,
-    "w": 470,
-    "h": 1172
-   },
-   "v": 5,
-   "color": {
-    "hex": "#747b8a",
-    "name": "Grey"
-   },
-   "colors": [
-    "#747b8a",
-    "#474957"
-   ],
-   "t": 1796345601573
   }
  },
  "failed": {
@@ -43103,6 +43009,18 @@
   ],
   "starter-olive-shoulder-bag": [
    "large holes in the bag"
+  ],
+  "starter-grey-cami-midi-dress": [
+   "bits of the arms left at the sides"
+  ],
+  "starter-black-cami-midi-dress": [
+   "bits of the arms left at the sides"
+  ],
+  "starter-chocolate-brown-cami-midi-dress": [
+   "bits of the arms left at the sides"
+  ],
+  "starter-mocha-mini-shift-dress": [
+   "bits of the hands left at the sides"
   ]
  },
  "blocked": {
@@ -43649,6 +43567,9 @@
   ],
   "starter-gold-signet-ring": [
    "broken cut-out, no ring"
+  ],
+  "starter-champagne-satin-pajama-shirt": [
+   "holes across the shoulders and chest"
   ]
  }
 }
