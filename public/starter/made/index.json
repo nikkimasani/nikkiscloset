@@ -1,5 +1,5 @@
 {
- "version": 1796259238607,
+ "version": 1796345601573,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -42261,6 +42261,933 @@
     "#4a4c53"
    ],
    "t": 1796259238607
+  },
+  "starter-beige-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 206,
+    "y": 296,
+    "w": 486,
+    "h": 730
+   },
+   "v": 5,
+   "color": {
+    "hex": "#cabaa7",
+    "name": "Beige"
+   },
+   "colors": [
+    "#cabaa7"
+   ],
+   "t": 1796345218560
+  },
+  "starter-camel-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 214,
+    "y": 288,
+    "w": 468,
+    "h": 1324
+   },
+   "v": 5,
+   "color": {
+    "hex": "#886a3d",
+    "name": "Tan"
+   },
+   "colors": [
+    "#886a3d",
+    "#955b45"
+   ],
+   "t": 1796345223539
+  },
+  "starter-camel-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 110,
+    "y": 236,
+    "w": 684,
+    "h": 1068
+   },
+   "v": 5,
+   "color": {
+    "hex": "#d99457",
+    "name": "Tan"
+   },
+   "colors": [
+    "#d99457",
+    "#a86a3b"
+   ],
+   "t": 1796345228486
+  },
+  "starter-cream-over-the-knee-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 1168,
+    "w": 468,
+    "h": 578
+   },
+   "v": 5,
+   "color": {
+    "hex": "#dbd5bb",
+    "name": "Cream"
+   },
+   "colors": [
+    "#dbd5bb",
+    "#aaa597"
+   ],
+   "t": 1796345231462
+  },
+  "starter-stone-over-the-knee-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 194,
+    "y": 1168,
+    "w": 484,
+    "h": 578
+   },
+   "v": 5,
+   "color": {
+    "hex": "#94948b",
+    "name": "Grey"
+   },
+   "colors": [
+    "#94948b",
+    "#66655b",
+    "#c9c9c4"
+   ],
+   "t": 1796345234535
+  },
+  "starter-black-cowboy-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 1376,
+    "w": 468,
+    "h": 368
+   },
+   "v": 5,
+   "color": {
+    "hex": "#050508",
+    "name": "Black"
+   },
+   "colors": [
+    "#050508",
+    "#373836"
+   ],
+   "t": 1796345237074
+  },
+  "starter-champagne-satin-pajama-shirt": {
+   "kind": "worn",
+   "box": {
+    "x": 116,
+    "y": 254,
+    "w": 662,
+    "h": 702
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f9f4e7",
+    "name": "White"
+   },
+   "colors": [
+    "#f9f4e7",
+    "#cbb9a5",
+    "#a9836b"
+   ],
+   "t": 1796345268136
+  },
+  "starter-chocolate-brown-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 210,
+    "y": 290,
+    "w": 484,
+    "h": 1324
+   },
+   "v": 5,
+   "color": {
+    "hex": "#391b17",
+    "name": "Black"
+   },
+   "colors": [
+    "#391b17",
+    "#a66746",
+    "#784836"
+   ],
+   "t": 1796345271400
+  },
+  "starter-grey-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 210,
+    "y": 292,
+    "w": 474,
+    "h": 732
+   },
+   "v": 5,
+   "color": {
+    "hex": "#94949a",
+    "name": "Grey"
+   },
+   "colors": [
+    "#94949a",
+    "#67686a"
+   ],
+   "t": 1796345274257
+  },
+  "starter-black-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 130,
+    "y": 238,
+    "w": 648,
+    "h": 1316
+   },
+   "v": 5,
+   "color": {
+    "hex": "#070709",
+    "name": "Black"
+   },
+   "colors": [
+    "#070709"
+   ],
+   "t": 1796345278578
+  },
+  "starter-chocolate-brown-cowboy-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 210,
+    "y": 1376,
+    "w": 472,
+    "h": 370
+   },
+   "v": 5,
+   "color": {
+    "hex": "#472518",
+    "name": "Brown"
+   },
+   "colors": [
+    "#472518",
+    "#1b0904",
+    "#674b45",
+    "#392c36"
+   ],
+   "t": 1796345282434
+  },
+  "starter-cream-cowboy-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 198,
+    "y": 1376,
+    "w": 504,
+    "h": 368
+   },
+   "v": 5,
+   "color": {
+    "hex": "#d9cbb4",
+    "name": "Beige"
+   },
+   "colors": [
+    "#d9cbb4",
+    "#998b74"
+   ],
+   "t": 1796345285339
+  },
+  "starter-espresso-cowboy-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 218,
+    "y": 1376,
+    "w": 474,
+    "h": 370
+   },
+   "v": 5,
+   "color": {
+    "hex": "#55382b",
+    "name": "Brown"
+   },
+   "colors": [
+    "#55382b",
+    "#271917",
+    "#796458"
+   ],
+   "t": 1796345288180
+  },
+  "starter-espresso-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 306,
+    "w": 484,
+    "h": 778
+   },
+   "v": 5,
+   "color": {
+    "hex": "#443224",
+    "name": "Brown"
+   },
+   "colors": [
+    "#443224"
+   ],
+   "t": 1796345330980
+  },
+  "starter-navy-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 108,
+    "y": 236,
+    "w": 670,
+    "h": 1118
+   },
+   "v": 5,
+   "color": {
+    "hex": "#232557",
+    "name": "Navy"
+   },
+   "colors": [
+    "#232557",
+    "#12112b",
+    "#050403"
+   ],
+   "t": 1796345335158
+  },
+  "starter-stone-cowboy-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 196,
+    "y": 1376,
+    "w": 496,
+    "h": 370
+   },
+   "v": 5,
+   "color": {
+    "hex": "#898a86",
+    "name": "Grey"
+   },
+   "colors": [
+    "#898a86",
+    "#5b5b56",
+    "#b7b7b6",
+    "#362619"
+   ],
+   "t": 1796345338557
+  },
+  "starter-black-chelsea-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 210,
+    "y": 1534,
+    "w": 500,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#0a0a0a",
+    "name": "Black"
+   },
+   "colors": [
+    "#0a0a0a",
+    "#363538"
+   ],
+   "t": 1796345349170
+  },
+  "starter-grey-running-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 206,
+    "y": 1578,
+    "w": 484,
+    "h": 168
+   },
+   "v": 5,
+   "color": {
+    "hex": "#787878",
+    "name": "Grey"
+   },
+   "colors": [
+    "#787878",
+    "#484948",
+    "#a8a8a7"
+   ],
+   "t": 1796345352014
+  },
+  "starter-beige-chain-shoulder-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#b8b7b6",
+    "name": "Silver"
+   },
+   "colors": [
+    "#b8b7b6",
+    "#dbba95"
+   ],
+   "t": 1796345360147
+  },
+  "starter-beige-envelope-clutch": {
+   "kind": "photo",
+   "color": {
+    "hex": "#d4d4d7",
+    "name": "Silver"
+   },
+   "colors": [
+    "#d4d4d7",
+    "#a7a7aa",
+    "#f4d8b9"
+   ],
+   "t": 1796345367697
+  },
+  "starter-mocha-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 282,
+    "w": 468,
+    "h": 774
+   },
+   "v": 5,
+   "color": {
+    "hex": "#49292b",
+    "name": "Charcoal"
+   },
+   "colors": [
+    "#49292b"
+   ],
+   "t": 1796345395244
+  },
+  "starter-ecru-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 302,
+    "w": 474,
+    "h": 732
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e4d8c5",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e4d8c5",
+    "#baa998"
+   ],
+   "t": 1796345398793
+  },
+  "starter-cream-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 124,
+    "y": 244,
+    "w": 646,
+    "h": 1162
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f5f2e5",
+    "name": "White"
+   },
+   "colors": [
+    "#f5f2e5",
+    "#a9a499",
+    "#483929"
+   ],
+   "t": 1796345401833
+  },
+  "starter-black-running-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 180,
+    "y": 1538,
+    "w": 524,
+    "h": 208
+   },
+   "v": 5,
+   "color": {
+    "hex": "#07080a",
+    "name": "Black"
+   },
+   "colors": [
+    "#07080a"
+   ],
+   "t": 1796345404649
+  },
+  "starter-cream-running-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 1572,
+    "w": 480,
+    "h": 174
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f8f5d7",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f8f5d7",
+    "#f7f8fa",
+    "#cbc7a6"
+   ],
+   "t": 1796345407359
+  },
+  "starter-navy-running-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 188,
+    "y": 1576,
+    "w": 504,
+    "h": 170
+   },
+   "v": 5,
+   "color": {
+    "hex": "#252558",
+    "name": "Navy"
+   },
+   "colors": [
+    "#252558",
+    "#e5e2e9"
+   ],
+   "t": 1796345410543
+  },
+  "starter-tennis-bracelet": {
+   "kind": "photo",
+   "color": {
+    "hex": "#c7c8c7",
+    "name": "Silver"
+   },
+   "colors": [
+    "#c7c8c7",
+    "#888888",
+    "#f6f6f5",
+    "#585857"
+   ],
+   "t": 1796345437139
+  },
+  "starter-black-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 176,
+    "y": 376,
+    "w": 572,
+    "h": 1106
+   },
+   "v": 5,
+   "color": {
+    "hex": "#161617",
+    "name": "Black"
+   },
+   "colors": [
+    "#161617"
+   ],
+   "t": 1796345449122
+  },
+  "starter-white-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 168,
+    "y": 310,
+    "w": 552,
+    "h": 1146
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f6f6f8",
+    "name": "White"
+   },
+   "colors": [
+    "#f6f6f8",
+    "#c8c5c8"
+   ],
+   "t": 1796345457918
+  },
+  "starter-taupe-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 134,
+    "y": 248,
+    "w": 646,
+    "h": 1132
+   },
+   "v": 5,
+   "color": {
+    "hex": "#998a84",
+    "name": "Grey"
+   },
+   "colors": [
+    "#998a84",
+    "#675a58",
+    "#080908"
+   ],
+   "t": 1796345461515
+  },
+  "starter-blush-pink-running-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 200,
+    "y": 1534,
+    "w": 506,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f5a9a9",
+    "name": "Pink"
+   },
+   "colors": [
+    "#f5a9a9",
+    "#f7f7f9"
+   ],
+   "t": 1796345465509
+  },
+  "starter-espresso-running-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 164,
+    "y": 1534,
+    "w": 538,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#45342c",
+    "name": "Charcoal"
+   },
+   "colors": [
+    "#45342c",
+    "#d9dce5",
+    "#797c85",
+    "#150c07"
+   ],
+   "t": 1796345468125
+  },
+  "starter-stone-running-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 192,
+    "y": 1534,
+    "w": 498,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#87776a",
+    "name": "Grey"
+   },
+   "colors": [
+    "#87776a",
+    "#e8e8ea",
+    "#57473b"
+   ],
+   "t": 1796345471291
+  },
+  "starter-gold-signet-ring": {
+   "kind": "photo",
+   "color": {
+    "hex": "#f4c479",
+    "name": "Camel"
+   },
+   "colors": [
+    "#f4c479",
+    "#c79649",
+    "#a86c25"
+   ],
+   "t": 1796345494050
+  },
+  "starter-cream-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 172,
+    "y": 312,
+    "w": 546,
+    "h": 1078
+   },
+   "v": 5,
+   "color": {
+    "hex": "#ece6d9",
+    "name": "Cream"
+   },
+   "colors": [
+    "#ece6d9",
+    "#c7b6a9"
+   ],
+   "t": 1796345504426
+  },
+  "starter-beige-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 168,
+    "y": 314,
+    "w": 546,
+    "h": 1258
+   },
+   "v": 5,
+   "color": {
+    "hex": "#dcc8b6",
+    "name": "Beige"
+   },
+   "colors": [
+    "#dcc8b6",
+    "#a58b76"
+   ],
+   "t": 1796345508148
+  },
+  "starter-olive-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 108,
+    "y": 236,
+    "w": 682,
+    "h": 1276
+   },
+   "v": 5,
+   "color": {
+    "hex": "#46462a",
+    "name": "Brown"
+   },
+   "colors": [
+    "#46462a",
+    "#040403",
+    "#372619"
+   ],
+   "t": 1796345511918
+  },
+  "starter-tan-suede-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 196,
+    "y": 1574,
+    "w": 500,
+    "h": 172
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b98956",
+    "name": "Tan"
+   },
+   "colors": [
+    "#b98956",
+    "#d6d5db"
+   ],
+   "t": 1796345515756
+  },
+  "starter-black-suede-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 198,
+    "y": 1562,
+    "w": 500,
+    "h": 184
+   },
+   "v": 5,
+   "color": {
+    "hex": "#090806",
+    "name": "Black"
+   },
+   "colors": [
+    "#090806",
+    "#d7d8da"
+   ],
+   "t": 1796345519650
+  },
+  "starter-navy-shoulder-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#25283a",
+    "name": "Navy"
+   },
+   "colors": [
+    "#25283a",
+    "#595d75"
+   ],
+   "t": 1796345535491
+  },
+  "starter-cream-beret-hat": {
+   "kind": "photo",
+   "color": {
+    "hex": "#f3ebdb",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f3ebdb",
+    "#c7bba6"
+   ],
+   "t": 1796345541773
+  },
+  "starter-camel-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 236,
+    "w": 628,
+    "h": 1470
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c9865a",
+    "name": "Tan"
+   },
+   "colors": [
+    "#c9865a"
+   ],
+   "t": 1796345552606
+  },
+  "starter-chocolate-brown-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 154,
+    "y": 320,
+    "w": 570,
+    "h": 1142
+   },
+   "v": 5,
+   "color": {
+    "hex": "#37231c",
+    "name": "Black"
+   },
+   "colors": [
+    "#37231c",
+    "#070201"
+   ],
+   "t": 1796345556593
+  },
+  "starter-light-grey-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 118,
+    "y": 244,
+    "w": 654,
+    "h": 1234
+   },
+   "v": 5,
+   "color": {
+    "hex": "#d4d6da",
+    "name": "Silver"
+   },
+   "colors": [
+    "#d4d6da",
+    "#a5a7ab"
+   ],
+   "t": 1796345559476
+  },
+  "starter-olive-suede-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 200,
+    "y": 1566,
+    "w": 498,
+    "h": 180
+   },
+   "v": 5,
+   "color": {
+    "hex": "#565838",
+    "name": "Olive"
+   },
+   "colors": [
+    "#565838",
+    "#282b15"
+   ],
+   "t": 1796345564058
+  },
+  "starter-espresso-suede-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 1588,
+    "w": 486,
+    "h": 158
+   },
+   "v": 5,
+   "color": {
+    "hex": "#392307",
+    "name": "Brown"
+   },
+   "colors": [
+    "#392307",
+    "#cacbc5",
+    "#96958a",
+    "#575547"
+   ],
+   "t": 1796345567995
+  },
+  "starter-stone-suede-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 186,
+    "y": 1562,
+    "w": 510,
+    "h": 184
+   },
+   "v": 5,
+   "color": {
+    "hex": "#968679",
+    "name": "Grey"
+   },
+   "colors": [
+    "#968679",
+    "#e4e5e6",
+    "#b8b8b8",
+    "#675c54"
+   ],
+   "t": 1796345571009
+  },
+  "starter-olive-shoulder-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#534a18",
+    "name": "Olive"
+   },
+   "colors": [
+    "#534a18",
+    "#7c7447"
+   ],
+   "t": 1796345577858
+  },
+  "starter-navy-silk-scarf": {
+   "kind": "photo",
+   "color": {
+    "hex": "#131929",
+    "name": "Black"
+   },
+   "colors": [
+    "#131929",
+    "#283658"
+   ],
+   "t": 1796345589808
+  },
+  "starter-burgundy-silk-scarf": {
+   "kind": "photo",
+   "color": {
+    "hex": "#a80934",
+    "name": "Red"
+   },
+   "colors": [
+    "#a80934",
+    "#790524",
+    "#280002",
+    "#470109",
+    "#050000"
+   ],
+   "t": 1796345598117
+  },
+  "starter-grey-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 320,
+    "w": 470,
+    "h": 1172
+   },
+   "v": 5,
+   "color": {
+    "hex": "#747b8a",
+    "name": "Grey"
+   },
+   "colors": [
+    "#747b8a",
+    "#474957"
+   ],
+   "t": 1796345601573
   }
  },
  "failed": {
@@ -42270,7 +43197,6 @@
   ],
   "starter-straw-beach-tote": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-structured-tote": [
@@ -42299,29 +43225,21 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-beige-envelope-clutch": [
-   "skin-coloured areas (a person or a body form?)",
-   "a light piece on a form: the form could not be removed automatically"
-  ],
-  "starter-beige-chain-shoulder-bag": [
-   "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
-   "a light piece on a form: the form could not be removed automatically"
-  ],
   "starter-dainty-gold-necklace": [
+   "item is missing or tiny"
+  ],
+  "starter-gold-chain-necklace": [
    "item is missing or tiny",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-gold-chain-necklace": [
-   "item is missing or tiny"
-  ],
   "starter-tan-straw-top-handle-bag": [
-   "colour doesn’t look straw"
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-silver-link-watch": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-clear-pointed-heels": [
    "the piece barely shows (it may not have dressed her)"
@@ -42343,22 +43261,19 @@
   ],
   "starter-beige-silk-scarf": [
    "skin-coloured areas (a person or a body form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-silver-mini-chain-bag": [
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-black-satin-pajama-shirt": [
    "it added shorts or trousers to the top"
   ],
   "starter-diamond-stud-earrings": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-champagne-satin-pajama-shirt": [
-   "it added shorts or trousers to the top"
   ],
   "starter-cream-waist-belt": [
    "a light piece on a white background (it can’t be cut out cleanly)",
@@ -42371,9 +43286,7 @@
    "it added shorts or trousers to the top"
   ],
   "starter-woven-straw-tote": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "colour doesn’t look straw"
   ],
   "starter-beige-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
@@ -42383,52 +43296,27 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-brown-leather-strap-watch": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
-  "starter-cream-over-the-knee-boots": [
-   "bare toes showing"
+  "starter-stone-mini-shift-dress": [
+   "the piece barely shows (it may not have dressed her)"
   ],
-  "starter-stone-over-the-knee-boots": [
-   "bare toes showing"
+  "starter-leopard-silk-scarf": [
+   "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-beige-mini-shift-dress": [
-   "a hand at the side"
+  "starter-chocolate-brown-suede-sneakers": [
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (0a491179-553e-44ea-b1f8-182f191250c1)"
   ],
-  "starter-black-cowboy-boots": [
-   "broken cut-out"
+  "starter-straw-sun-hat": [
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white or grey body shape (a dress form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
-  "starter-camel-mini-shift-dress": [
-   "bare arms and legs"
-  ],
-  "starter-chocolate-brown-mini-shift-dress": [
-   "hands and legs in the picture"
-  ],
-  "starter-black-chelsea-boots": [
-   "broken cut-out"
-  ],
-  "starter-grey-mini-shift-dress": [
-   "hands at the sides and dark bits at the hem"
-  ],
-  "starter-tennis-bracelet": [
-   "a grey tray under the bracelet"
-  ],
-  "starter-gold-signet-ring": [
-   "a gold blob, no ring"
-  ],
-  "starter-camel-tailored-wool-coat": [
-   "a person in it (body and trousers)"
-  ],
-  "starter-chocolate-brown-cowboy-boots": [
-   "cut off at the ankle (the cut-out region is too short for calf-high boots)"
-  ],
-  "starter-cream-cowboy-boots": [
-   "cut off at the ankle (the cut-out region is too short for calf-high boots)"
-  ],
-  "starter-espresso-cowboy-boots": [
-   "cut off at the ankle (the cut-out region is too short for calf-high boots)"
-  ],
-  "starter-stone-cowboy-boots": [
-   "cut off at the ankle (the cut-out region is too short for calf-high boots)"
+  "starter-blush-pink-shoulder-bag": [
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ]
  },
  "blocked": {
