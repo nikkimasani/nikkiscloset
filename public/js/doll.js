@@ -184,7 +184,9 @@ export function bodyCover(pack, items, fits, masks, n) {
       if (a >= 0) sides[side].push([a * k, y * k], [(b + 1) * k, y * k]);
     }
     const hulls = sides.filter((pts) => pts.length > 4).map(hull);
-    if (hulls.length) parts.push(`<rect x="0" y="${ankle}" width="${W}" height="${H - ankle}" fill="#000"/>`, ...hulls.map((pts) => `<polygon points="${pts.map(([x, y]) => `${num(x)},${num(y)}`).join(' ')}" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>`));
+    // her foot is hidden only from the top of each shoe down: a low shoe (a mule, a slide) starts below her ankle, and hiding from the ankle left a gap
+    const tops = sides.map((pts) => (pts.length > 4 ? Math.min(...pts.map(([, y]) => y)) : ankle)), half = mid * k;
+    if (hulls.length) parts.push(`<rect x="0" y="${num(Math.max(ankle, tops[0]))}" width="${num(half)}" height="${num(H - Math.max(ankle, tops[0]))}" fill="#000"/><rect x="${num(half)}" y="${num(Math.max(ankle, tops[1]))}" width="${num(W - half)}" height="${num(H - Math.max(ankle, tops[1]))}" fill="#000"/>`, ...hulls.map((pts) => `<polygon points="${pts.map(([x, y]) => `${num(x)},${num(y)}`).join(' ')}" fill="#fff" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>`));
   }
   const low = maskOf(items.dress) || maskOf(items.bottom);
   if (low && pack.torsoRows) { // a gap of up to 34 px between the piece's edge and her hip
@@ -200,7 +202,11 @@ export function bodyCover(pack, items, fits, masks, n) {
   }
   if (low && pack.points.crotch) { // down each leg of a pair of trousers or a long dress: a sliver of her leg (up to 24 px) beside the piece's edge
     const { w, h, data, k } = low, start = Math.round(Math.max(pack.points.crotch[1], (pack.torsoRows?.at(-1)?.[0] ?? 0) + 4) / k), mid = Math.round(pack.points.crotch[0] / k), step = Math.max(1, Math.round(4 / k));
-    for (let my = start; my < h; my += step) {
+    // the strips stop short of the piece's hem: there they would land on her bare legs below it (a skirt, a dress, shorts), leaving blocks of the
+    // background showing
+    let last = -1; for (let y = h - 1; y >= 0 && last < 0; y--) for (let x = 0; x < w; x++) if (data[y * w + x]) { last = y; break; }
+    const end = last >= 0 ? last - Math.ceil(36 / k) : h; // (shorts too: the strips at their hem landed on her thighs)
+    for (let my = start; my < end; my += step) {
       for (const [x0, x1] of [[0, mid], [mid, w]]) {
         let a = -1, b = -1; for (let x = x0; x < x1; x++) if (data[my * w + x]) { if (a < 0) a = x; b = x; }
         if (a < 0) continue;

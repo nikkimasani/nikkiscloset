@@ -747,7 +747,7 @@ test('her bare foot shows only inside the shoes, and a sliver of hip outside tro
   const m = bodyCover(pack, { shoes: it('s'), bottom: it('t') }, fits, masks, 1);
   assert.match(m, /<mask id="bodycover-1"/);
   assert.equal((m.match(/<polygon /g) || []).length, 2, 'one outline per foot');
-  assert.ok(m.includes(`y="${config.points.ankleL[1]}"`), 'feet hidden below the ankle except inside the shoes');
+  assert.equal((m.match(/<rect x="[\d.]+" y="1600" width="[\d.]+" height="[\d.]+" fill="#000"\/>/g) || []).length, 2, 'each foot hidden from the top of its shoe down (these shoes start below the ankle), except inside the shoe');
   assert.ok(/<rect x="2\d\d" y="\d+" width="\d+(\.\d)?" height="5" fill="#000"\/>/.test(m), 'hip sliver outside the trousers hidden');
   assert.equal(bodyCover(pack, {}, fits, masks, 1), '', 'nothing worn: her body is untouched');
 });
@@ -939,4 +939,19 @@ test('worn prompt: strapless tops say no straps, pumps cover the whole foot, coa
   assert.match(wearPrompt({ name: 'Nude kitten heels', type: 'shoes', colors: ['nude'], detail: 'pointed-toe kitten heel pumps' }), /covers her whole foot from the toes to the heel/);
   assert.doesNotMatch(wearPrompt({ name: 'White running sneakers', type: 'shoes', colors: ['white'], detail: 'lace-up running sneakers' }), /whole foot/);
   for (const p of [tube, wearPrompt(starterItem('starter-camel-wool-coat'))]) assert.doesNotMatch(p, /mannequin|dress form|\bslip\b/i);
+});
+
+test('pin stand-ins: a halter bodysuit for a halter one (not long-sleeve), pointed heels for pointed (not square-toe mules), leather for leather', async () => {
+  const { recipeScore } = await import('../public/js/stylist.js');
+  const blk = { hex: '#121212' }, it = (id, name, type) => ({ id, starterId: `starter-${id}`, name, type, color: blk });
+  const halter = { name: 'Black halter bodysuit', type: 'bodysuits', colors: ['black'], detail: 'halter neck, fitted' };
+  assert.ok(recipeScore(it('black-halter-bodysuit', 'Black halter bodysuit', 'bodysuits'), halter) > recipeScore(it('black-long-sleeve-wrap-bodysuit', 'Black long-sleeve wrap bodysuit', 'bodysuits'), halter) + 15);
+  const heels = { name: 'Black pointed-toe heels', type: 'shoes', colors: ['black'], detail: 'pointed toe, stiletto heel' };
+  assert.ok(recipeScore(it('black-slingback-heels', 'Black slingback heels', 'shoes'), heels) > recipeScore(it('black-square-toe-mules', 'Black square-toe mules', 'shoes'), heels) + 10);
+  const skirt = { name: 'Black leather midi skirt', type: 'skirts', colors: ['black'], detail: 'high waisted, midi length' };
+  assert.ok(recipeScore(it('black-leather-midi-skirt', 'Black leather midi skirt', 'skirts'), skirt) > recipeScore(it('black-linen-midi-skirt', 'Black linen midi skirt', 'skirts'), skirt) + 15);
+  const shirt = { name: 'Black button-down shirt', type: 'tops', colors: ['black'], detail: 'collared, long sleeves' };
+  assert.ok(recipeScore(it('black-button-down-shirt', 'Black button-down shirt', 'tops'), shirt) > recipeScore(it('black-long-sleeve-workout-top', 'Black long-sleeve workout top', 'tops'), shirt) + 20);
+  const tan = { name: 'Tan heeled sandals', type: 'shoes', colors: ['tan'], detail: 'strappy, block heel' }, near = { hex: '#c08a6a' };
+  assert.ok(recipeScore({ ...it('tan-strappy-heeled-sandals', 'Tan strappy heeled sandals', 'shoes'), color: near }, tan) > recipeScore({ ...it('blush-pink-strappy-heeled-sandals', 'Blush pink strappy heeled sandals', 'shoes'), color: near }, tan), 'the name says tan');
 });
