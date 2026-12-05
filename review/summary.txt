@@ -1,18 +1,18 @@
-51 made this run · 2298 of 3152 in the wardrobe · 36 failed · stopped: today's share of the free Cloudflare allowance is used (8867 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+52 made this run · 2337 of 3152 in the wardrobe · 40 failed · stopped: today's share of the free Cloudflare allowance is used (8867 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-straw-beach-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
+starter-straw-beach-tote: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
+starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-gold-sequin-cami: taken out on review: cut out in shreds, twice
 starter-floral-corset-top: taken out on review: torn and off colours, twice
 starter-floral-corset-bodysuit: taken out on review: patches on her legs kept, twice
 starter-sage-satin-blouse: taken out on review: trousers added, twice
 starter-tan-halter-top: taken out on review: pale arms kept with the piece, twice
 starter-tan-scoop-bodysuit: taken out on review: pale arms kept with the piece, twice
-starter-taupe-quilted-chain-bag: more than the item in the picture (text, a hanger or a prop?); a light piece on a form: the form could not be removed automatically
+starter-taupe-quilted-chain-bag: a light piece on a form: the form could not be removed automatically
 starter-dainty-gold-necklace: item is missing or tiny
-starter-gold-chain-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-tan-straw-top-handle-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
-starter-silver-link-watch: more than the item in the picture (text, a hanger or a prop?)
+starter-gold-chain-necklace: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-tan-straw-top-handle-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-silver-link-watch: a white or grey body shape (a dress form?)
 starter-clear-pointed-heels: the piece barely shows (it may not have dressed her)
 starter-clear-pointed-toe-heels: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (6685cbf8-7c25-4546-b0e3-3068114af979)
 starter-gold-mini-bag: more than the item in the picture (text, a hanger or a prop?)
@@ -20,18 +20,22 @@ starter-oatmeal-long-sleeve-workout-top: it added shorts or trousers to the top
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
 starter-tan-wide-belt: skin-coloured areas (a person or a body form?)
 starter-beige-silk-scarf: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
-starter-silver-mini-chain-bag: more than the item in the picture (text, a hanger or a prop?); a light piece on a white background (it can’t be cut out cleanly)
+starter-silver-mini-chain-bag: a light piece on a white background (it can’t be cut out cleanly)
 starter-black-satin-pajama-shirt: it added shorts or trousers to the top
-starter-diamond-stud-earrings: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-diamond-stud-earrings: a light piece on a white background (it can’t be cut out cleanly)
 starter-cream-waist-belt: a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-tan-skinny-belt: skin-coloured areas (a person or a body form?)
 starter-chocolate-brown-satin-pajama-shirt: it added shorts or trousers to the top
-starter-woven-straw-tote: colour doesn’t look straw
+starter-woven-straw-tote: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-beige-shoulder-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-tan-waist-belt: skin-coloured areas (a person or a body form?)
-starter-brown-leather-strap-watch: a white patch at the top or bottom edge (a form’s neck or stand?)
-starter-stone-mini-shift-dress: the piece barely shows (it may not have dressed her)
+starter-brown-leather-strap-watch: a white or grey body shape (a dress form?)
 starter-leopard-silk-scarf: skin-coloured areas (a person or a body form?)
-starter-chocolate-brown-suede-sneakers: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (0a491179-553e-44ea-b1f8-182f191250c1)
-starter-straw-sun-hat: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
-starter-blush-pink-shoulder-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-straw-sun-hat: item is missing or tiny; colour doesn’t look straw
+starter-blush-pink-shoulder-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-olive-shoulder-bag: more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?)
+starter-cream-pointed-flats: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (3cf62e2c-3181-4fdf-8fa0-b0dbe3e1028c)
+starter-silver-shoulder-bag: more than the item in the picture (text, a hanger or a prop?)
+starter-blush-pink-silk-scarf: more than the item in the picture (text, a hanger or a prop?); skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-olive-silk-scarf: colour doesn’t look olive
+starter-stone-ankle-strap-heels: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8d0d9cbc-0127-49fd-a8f5-398bb96a44b1)

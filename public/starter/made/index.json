@@ -1,5 +1,5 @@
 {
- "version": 1796345601573,
+ "version": 1796431923311,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -42859,6 +42859,532 @@
     "#350105"
    ],
    "t": 1796345598117
+  },
+  "starter-chocolate-brown-suede-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1570,
+    "w": 494,
+    "h": 176
+   },
+   "v": 5,
+   "color": {
+    "hex": "#391506",
+    "name": "Black"
+   },
+   "colors": [
+    "#391506",
+    "#dce3e7"
+   ],
+   "t": 1796347779207
+  },
+  "starter-black-square-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 1606,
+    "w": 482,
+    "h": 140
+   },
+   "v": 5,
+   "color": {
+    "hex": "#131414",
+    "name": "Black"
+   },
+   "colors": [
+    "#131414",
+    "#b87867"
+   ],
+   "t": 1796347782201
+  },
+  "starter-white-square-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 1606,
+    "w": 484,
+    "h": 140
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f8f9f8",
+    "name": "White"
+   },
+   "colors": [
+    "#f8f9f8",
+    "#bdc3c9",
+    "#8693a6",
+    "#a96647"
+   ],
+   "t": 1796347784721
+  },
+  "starter-nude-square-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 1534,
+    "w": 474,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#cba394",
+    "name": "Beige"
+   },
+   "colors": [
+    "#cba394",
+    "#a97658",
+    "#674538",
+    "#987b75"
+   ],
+   "t": 1796431622791
+  },
+  "starter-chocolate-brown-square-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 1590,
+    "w": 478,
+    "h": 156
+   },
+   "v": 5,
+   "color": {
+    "hex": "#39160a",
+    "name": "Black"
+   },
+   "colors": [
+    "#39160a",
+    "#170907",
+    "#a87757",
+    "#767336"
+   ],
+   "t": 1796431625325
+  },
+  "starter-silver-square-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 186,
+    "y": 1598,
+    "w": 520,
+    "h": 148
+   },
+   "v": 5,
+   "color": {
+    "hex": "#888888",
+    "name": "Grey"
+   },
+   "colors": [
+    "#888888",
+    "#fbfbfc",
+    "#aa6649",
+    "#b6b7b8",
+    "#777b96"
+   ],
+   "t": 1796431672662
+  },
+  "starter-espresso-square-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 192,
+    "y": 1534,
+    "w": 504,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#372314",
+    "name": "Black"
+   },
+   "colors": [
+    "#372314",
+    "#79553a",
+    "#160c06"
+   ],
+   "t": 1796431675735
+  },
+  "starter-stone-square-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 206,
+    "y": 1588,
+    "w": 498,
+    "h": 158
+   },
+   "v": 5,
+   "color": {
+    "hex": "#85847b",
+    "name": "Grey"
+   },
+   "colors": [
+    "#85847b",
+    "#5a5956",
+    "#775847"
+   ],
+   "t": 1796431678559
+  },
+  "starter-nude-pointed-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 1534,
+    "w": 450,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c8a48b",
+    "name": "Beige"
+   },
+   "colors": [
+    "#c8a48b",
+    "#9a7668",
+    "#654d57"
+   ],
+   "t": 1796431727279
+  },
+  "starter-black-leather-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 102,
+    "y": 246,
+    "w": 686,
+    "h": 656
+   },
+   "v": 5,
+   "color": {
+    "hex": "#171716",
+    "name": "Black"
+   },
+   "colors": [
+    "#171716",
+    "#474847"
+   ],
+   "t": 1796431760579
+  },
+  "starter-white-leather-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 110,
+    "y": 252,
+    "w": 674,
+    "h": 634
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e9e9e6",
+    "name": "White"
+   },
+   "colors": [
+    "#e9e9e6",
+    "#b9b9b8"
+   ],
+   "t": 1796431800397
+  },
+  "starter-espresso-pointed-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 1582,
+    "w": 466,
+    "h": 166
+   },
+   "v": 5,
+   "color": {
+    "hex": "#482714",
+    "name": "Brown"
+   },
+   "colors": [
+    "#482714",
+    "#b6856a"
+   ],
+   "t": 1796431802885
+  },
+  "starter-black-ankle-strap-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 1534,
+    "w": 476,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#030303",
+    "name": "Black"
+   },
+   "colors": [
+    "#030303",
+    "#c68768",
+    "#985539"
+   ],
+   "t": 1796431808298
+  },
+  "starter-ivory-silk-scarf": {
+   "kind": "photo",
+   "color": {
+    "hex": "#f7f3e6",
+    "name": "White"
+   },
+   "colors": [
+    "#f7f3e6",
+    "#bda884"
+   ],
+   "t": 1796431827334
+  },
+  "starter-butter-yellow-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 196,
+    "y": 316,
+    "w": 504,
+    "h": 1028
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f8ecc5",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f8ecc5"
+   ],
+   "t": 1796431834023
+  },
+  "starter-tan-leather-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 242,
+    "w": 650,
+    "h": 642
+   },
+   "v": 5,
+   "color": {
+    "hex": "#a87648",
+    "name": "Tan"
+   },
+   "colors": [
+    "#a87648",
+    "#7a5b46",
+    "#bb9476"
+   ],
+   "t": 1796431836178
+  },
+  "starter-white-ankle-strap-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 220,
+    "y": 1534,
+    "w": 442,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f8fafa",
+    "name": "White"
+   },
+   "colors": [
+    "#f8fafa",
+    "#985b37",
+    "#d39978"
+   ],
+   "t": 1796431838153
+  },
+  "starter-red-ankle-strap-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 166,
+    "y": 1534,
+    "w": 508,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#970107",
+    "name": "Red"
+   },
+   "colors": [
+    "#970107",
+    "#976b56",
+    "#b99487",
+    "#664b3b",
+    "#690208"
+   ],
+   "t": 1796431841870
+  },
+  "starter-gold-ankle-strap-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 206,
+    "y": 1534,
+    "w": 476,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#965b48",
+    "name": "Brown"
+   },
+   "colors": [
+    "#965b48",
+    "#684837",
+    "#ba8676",
+    "#6a5427"
+   ],
+   "t": 1796431844848
+  },
+  "starter-light-blue-silk-scarf": {
+   "kind": "photo",
+   "color": {
+    "hex": "#b5d9ea",
+    "name": "Light Blue"
+   },
+   "colors": [
+    "#b5d9ea",
+    "#68a7c7"
+   ],
+   "t": 1796431865445
+  },
+  "starter-light-blue-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 162,
+    "y": 310,
+    "w": 566,
+    "h": 1154
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c4d6eb",
+    "name": "Light Blue"
+   },
+   "colors": [
+    "#c4d6eb"
+   ],
+   "t": 1796431868669
+  },
+  "starter-olive-leather-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 100,
+    "y": 246,
+    "w": 686,
+    "h": 668
+   },
+   "v": 5,
+   "color": {
+    "hex": "#464a37",
+    "name": "Charcoal"
+   },
+   "colors": [
+    "#464a37",
+    "#747869"
+   ],
+   "t": 1796431876779
+  },
+  "starter-chocolate-brown-ankle-strap-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 214,
+    "y": 1534,
+    "w": 460,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#46241b",
+    "name": "Brown"
+   },
+   "colors": [
+    "#46241b",
+    "#895944",
+    "#b48269"
+   ],
+   "t": 1796431882260
+  },
+  "starter-espresso-ankle-strap-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 1534,
+    "w": 460,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#351909",
+    "name": "Black"
+   },
+   "colors": [
+    "#351909",
+    "#aa7654",
+    "#180a04",
+    "#685355"
+   ],
+   "t": 1796431884577
+  },
+  "starter-cream-top-handle-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#f5ecd7",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f5ecd7",
+    "#d5c9b6"
+   ],
+   "t": 1796431887139
+  },
+  "starter-grey-top-handle-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#aba8a3",
+    "name": "Grey"
+   },
+   "colors": [
+    "#aba8a3"
+   ],
+   "t": 1796431889917
+  },
+  "starter-black-wedge-sandals": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 1538,
+    "w": 462,
+    "h": 208
+   },
+   "v": 5,
+   "color": {
+    "hex": "#020201",
+    "name": "Black"
+   },
+   "colors": [
+    "#020201",
+    "#b77857"
+   ],
+   "t": 1796431915934
+  },
+  "starter-tan-wedge-sandals": {
+   "kind": "worn",
+   "box": {
+    "x": 200,
+    "y": 1616,
+    "w": 494,
+    "h": 130
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b7775b",
+    "name": "Tan"
+   },
+   "colors": [
+    "#b7775b",
+    "#785739",
+    "#483718",
+    "#1a1604"
+   ],
+   "t": 1796431918457
   }
  },
  "failed": {
@@ -42868,10 +43394,12 @@
   ],
   "starter-straw-beach-tote": [
    "skin-coloured areas (a person or a body form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-structured-tote": [
    "skin-coloured areas (a person or a body form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-gold-sequin-cami": [
@@ -42893,24 +43421,21 @@
    "taken out on review: pale arms kept with the piece, twice"
   ],
   "starter-taupe-quilted-chain-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-dainty-gold-necklace": [
    "item is missing or tiny"
   ],
   "starter-gold-chain-necklace": [
-   "item is missing or tiny",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-tan-straw-top-handle-bag": [
-   "item is missing or tiny",
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
+  "starter-tan-straw-top-handle-bag": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
+  ],
   "starter-silver-link-watch": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-clear-pointed-heels": [
    "the piece barely shows (it may not have dressed her)"
@@ -42936,15 +43461,13 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-silver-mini-chain-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-black-satin-pajama-shirt": [
    "it added shorts or trousers to the top"
   ],
   "starter-diamond-stud-earrings": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-cream-waist-belt": [
    "a light piece on a white background (it can’t be cut out cleanly)",
@@ -42957,7 +43480,9 @@
    "it added shorts or trousers to the top"
   ],
   "starter-woven-straw-tote": [
-   "colour doesn’t look straw"
+   "item is missing or tiny",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-beige-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
@@ -42967,60 +43492,96 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-brown-leather-strap-watch": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-stone-mini-shift-dress": [
-   "the piece barely shows (it may not have dressed her)"
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-leopard-silk-scarf": [
    "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-chocolate-brown-suede-sneakers": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (0a491179-553e-44ea-b1f8-182f191250c1)"
-  ],
   "starter-straw-sun-hat": [
    "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white or grey body shape (a dress form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "colour doesn’t look straw"
   ],
   "starter-blush-pink-shoulder-bag": [
    "item is missing or tiny",
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-black-tailored-wool-coat": [
-   "legs inside the coat"
-  ],
-  "starter-espresso-mini-shift-dress": [
-   "hands at the sides and bits at the hem"
-  ],
-  "starter-cream-tailored-wool-coat": [
-   "a broken piece inside the coat"
-  ],
-  "starter-taupe-tailored-wool-coat": [
-   "a person in it (legs and shorts)"
-  ],
-  "starter-olive-tailored-wool-coat": [
-   "a person in it (legs)"
-  ],
-  "starter-camel-cami-midi-dress": [
-   "a person in it (arms, shoulders and legs)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-olive-shoulder-bag": [
-   "large holes in the bag"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white or grey body shape (a dress form?)"
   ],
-  "starter-grey-cami-midi-dress": [
-   "bits of the arms left at the sides"
+  "starter-cream-pointed-flats": [
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (3cf62e2c-3181-4fdf-8fa0-b0dbe3e1028c)"
   ],
-  "starter-black-cami-midi-dress": [
-   "bits of the arms left at the sides"
+  "starter-silver-shoulder-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
-  "starter-chocolate-brown-cami-midi-dress": [
-   "bits of the arms left at the sides"
+  "starter-blush-pink-silk-scarf": [
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "skin-coloured areas (a person or a body form?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
-  "starter-mocha-mini-shift-dress": [
-   "bits of the hands left at the sides"
+  "starter-olive-silk-scarf": [
+   "colour doesn’t look olive"
+  ],
+  "starter-stone-ankle-strap-heels": [
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8d0d9cbc-0127-49fd-a8f5-398bb96a44b1)"
+  ],
+  "starter-gold-square-toe-heels": [
+   "a loose piece of skin"
+  ],
+  "starter-black-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-chocolate-brown-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-navy-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-olive-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-red-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-leopard-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-burgundy-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-sage-green-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-stone-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-blush-pink-cami-midi-dress": [
+   "a person in it (arms, shoulders and legs)"
+  ],
+  "starter-chocolate-brown-silk-scarf": [
+   "broken cut-out (strips)"
+  ],
+  "starter-red-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-silver-ankle-strap-heels": [
+   "broken cut-out (only the straps)"
+  ],
+  "starter-emerald-green-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-lavender-cami-midi-dress": [
+   "trousers below the hem"
+  ],
+  "starter-chocolate-brown-leather-jacket": [
+   "a person in it (skin at the neckline)"
+  ],
+  "starter-blush-pink-top-handle-bag": [
+   "broken cut-out (almost nothing left)"
   ]
  },
  "blocked": {
@@ -43570,6 +44131,39 @@
   ],
   "starter-champagne-satin-pajama-shirt": [
    "holes across the shoulders and chest"
+  ],
+  "starter-espresso-mini-shift-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-black-tailored-wool-coat": [
+   "legs inside the coat"
+  ],
+  "starter-stone-mini-shift-dress": [
+   "ragged sides"
+  ],
+  "starter-mocha-mini-shift-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-cream-tailored-wool-coat": [
+   "ragged edge with holes"
+  ],
+  "starter-black-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-camel-cami-midi-dress": [
+   "legs and hands in the picture"
+  ],
+  "starter-taupe-tailored-wool-coat": [
+   "a hand at the hem"
+  ],
+  "starter-chocolate-brown-cami-midi-dress": [
+   "legs below the hem"
+  ],
+  "starter-grey-cami-midi-dress": [
+   "legs and bits of the arms"
+  ],
+  "starter-olive-tailored-wool-coat": [
+   "legs and a bag inside the coat"
   ]
  }
 }
