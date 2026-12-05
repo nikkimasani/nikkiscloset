@@ -896,7 +896,7 @@
     "#97867a",
     "#45372b"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-black-cropped-blazer": {
    "kind": "worn",
@@ -914,7 +914,7 @@
    "colors": [
     "#1a1916"
    ],
-   "t": 1795279583565
+   "t": 1796505310587
   },
   "starter-ivory-tweed-jacket": {
    "kind": "worn",
@@ -1013,25 +1013,6 @@
     "#38231a"
    ],
    "t": 1793503214121
-  },
-  "starter-cream-ballet-flats": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 1604,
-    "w": 450,
-    "h": 142
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e2ddbc",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e2ddbc",
-    "#c8c9c6"
-   ],
-   "t": 1793503214403
   },
   "starter-gold-flat-sandals": {
    "kind": "worn",
@@ -4205,7 +4186,7 @@
     "#c7ab96",
     "#87583a"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-beige-twist-front-top": {
    "kind": "worn",
@@ -4976,7 +4957,7 @@
     "#d9b69a",
     "#a88569"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-chocolate-brown-long-sleeve-fitted-top": {
    "kind": "worn",
@@ -5033,7 +5014,7 @@
     "#dac7b7",
     "#bb9378"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-blush-pink-silk-blouse": {
    "kind": "worn",
@@ -5072,7 +5053,7 @@
     "#442a25",
     "#1b120c"
    ],
-   "t": 1793581079678
+   "t": 1796505310587
   },
   "starter-blush-pink-fine-knit-sweater": {
    "kind": "worn",
@@ -5423,7 +5404,7 @@
     "#d4baa4",
     "#a78b75"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-grey-button-down-shirt": {
    "kind": "worn",
@@ -7169,24 +7150,6 @@
    ],
    "t": 1793753375153
   },
-  "starter-white-mock-neck-bodysuit": {
-   "kind": "worn",
-   "box": {
-    "x": 130,
-    "y": 282,
-    "w": 634,
-    "h": 692
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f6f6f4",
-    "name": "White"
-   },
-   "colors": [
-    "#f6f6f4"
-   ],
-   "t": 1795361190981
-  },
   "starter-chocolate-brown-mock-neck-bodysuit": {
    "kind": "worn",
    "box": {
@@ -8692,26 +8655,6 @@
    ],
    "t": 1793839978685
   },
-  "starter-sage-green-baby-tee": {
-   "kind": "worn",
-   "box": {
-    "x": 214,
-    "y": 294,
-    "w": 472,
-    "h": 386
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a8c396",
-    "name": "Sage"
-   },
-   "colors": [
-    "#a8c396",
-    "#7a8765",
-    "#dcb497"
-   ],
-   "t": 1795361190981
-  },
   "starter-black-v-neck-tee": {
    "kind": "worn",
    "box": {
@@ -9565,7 +9508,7 @@
     "#c5aa96",
     "#987a67"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-taupe-turtleneck": {
    "kind": "worn",
@@ -9736,7 +9679,7 @@
     "#e7b7b8",
     "#ba8787"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-beige-oversized-button-down": {
    "kind": "worn",
@@ -9756,7 +9699,7 @@
     "#9a8576",
     "#594538"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-chocolate-brown-oversized-button-down": {
    "kind": "worn",
@@ -9833,7 +9776,7 @@
     "#745d43",
     "#382916"
    ],
-   "t": 1793926378534
+   "t": 1796505310587
   },
   "starter-stone-oversized-button-down": {
    "kind": "worn",
@@ -9872,7 +9815,7 @@
     "#c6b7aa",
     "#988678"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-blue-and-white-striped-button-down": {
    "kind": "worn",
@@ -9910,7 +9853,7 @@
     "#e7c5ca",
     "#ba8994"
    ],
-   "t": 1793926402069
+   "t": 1796505310587
   },
   "starter-green-and-white-striped-button-down": {
    "kind": "worn",
@@ -9968,7 +9911,7 @@
     "#dac8b5",
     "#aa9986"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-light-blue-linen-shirt": {
    "kind": "worn",
@@ -10026,7 +9969,7 @@
     "#533b34",
     "#2a1a15"
    ],
-   "t": 1793926463972
+   "t": 1796505310587
   },
   "starter-oatmeal-linen-shirt": {
    "kind": "worn",
@@ -10045,7 +9988,7 @@
     "#c7ab96",
     "#987a65"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-ecru-linen-shirt": {
    "kind": "worn",
@@ -10464,7 +10407,7 @@
     "#b88689",
     "#875a46"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-black-turtleneck": {
    "kind": "worn",
@@ -10603,7 +10546,7 @@
     "#f9d5d9",
     "#c88688"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-silver-grey-satin-button-down": {
    "kind": "worn",
@@ -10763,7 +10706,7 @@
     "#653c35",
     "#ead9d5"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-black-cowl-neck-top": {
    "kind": "worn",
@@ -10925,7 +10868,7 @@
     "#986749",
     "#d6a885"
    ],
-   "t": 1794013185483
+   "t": 1796505310587
   },
   "starter-cream-puff-sleeve-blouse": {
    "kind": "worn",
@@ -11059,7 +11002,7 @@
     "#976d54",
     "#d48c66"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-stone-puff-sleeve-blouse": {
    "kind": "worn",
@@ -11191,7 +11134,7 @@
     "#c8ac94",
     "#987a65"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-chocolate-brown-wrap-top": {
    "kind": "worn",
@@ -11457,7 +11400,7 @@
     "#a98869",
     "#795b44"
    ],
-   "t": 1794033404858
+   "t": 1796505310587
   },
   "starter-espresso-oversized-button-down": {
    "kind": "worn",
@@ -11551,7 +11494,7 @@
     "#b69b95",
     "#866b66"
    ],
-   "t": 1794033477391
+   "t": 1796505310587
   },
   "starter-black-satin-button-down": {
    "kind": "worn",
@@ -11806,7 +11749,7 @@
     "#c67b56",
     "#998778"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-espresso-peplum-top": {
    "kind": "worn",
@@ -11922,7 +11865,7 @@
     "#c89986",
     "#fcf5e7"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-chocolate-brown-lace-top": {
    "kind": "worn",
@@ -12056,7 +11999,7 @@
     "#d5baa9",
     "#a78978"
    ],
-   "t": 1795395770537
+   "t": 1796505310587
   },
   "starter-camel-cable-knit-sweater": {
    "kind": "worn",
@@ -12210,7 +12153,7 @@
     "#ece4d4",
     "#b7aa98"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-stone-cable-knit-sweater": {
    "kind": "worn",
@@ -12343,7 +12286,7 @@
     "#baa38c",
     "#8b7765"
    ],
-   "t": 1794099114576
+   "t": 1796505310587
   },
   "starter-chocolate-brown-v-neck-sweater": {
    "kind": "worn",
@@ -12586,7 +12529,7 @@
    "colors": [
     "#d7b9a5"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-camel-cashmere-crewneck": {
    "kind": "worn",
@@ -12623,7 +12566,7 @@
    "colors": [
     "#b98b66"
    ],
-   "t": 1794100593454
+   "t": 1796505310587
   },
   "starter-chocolate-brown-cashmere-crewneck": {
    "kind": "worn",
@@ -12753,7 +12696,7 @@
    "colors": [
     "#f3aab5"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-light-blue-cashmere-crewneck": {
    "kind": "worn",
@@ -12827,25 +12770,6 @@
     "#9b8677"
    ],
    "t": 1795361190981
-  },
-  "starter-camel-off-shoulder-sweater": {
-   "kind": "worn",
-   "box": {
-    "x": 126,
-    "y": 236,
-    "w": 638,
-    "h": 650
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b4784a",
-    "name": "Tan"
-   },
-   "colors": [
-    "#b4784a",
-    "#7a4826"
-   ],
-   "t": 1794099253133
   },
   "starter-chocolate-brown-off-shoulder-sweater": {
    "kind": "worn",
@@ -12939,7 +12863,7 @@
    "colors": [
     "#e798a9"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-burgundy-off-shoulder-sweater": {
    "kind": "worn",
@@ -12977,7 +12901,7 @@
     "#c8ab94",
     "#987a66"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-espresso-off-shoulder-sweater": {
    "kind": "worn",
@@ -14432,25 +14356,6 @@
    ],
    "t": 1795361190981
   },
-  "starter-camel-quarter-zip-sweater": {
-   "kind": "worn",
-   "box": {
-    "x": 116,
-    "y": 236,
-    "w": 654,
-    "h": 782
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c98857",
-    "name": "Tan"
-   },
-   "colors": [
-    "#c98857",
-    "#864a27"
-   ],
-   "t": 1794208339364
-  },
   "starter-black-sweater-vest": {
    "kind": "worn",
    "box": {
@@ -15182,7 +15087,7 @@
     "#a78a76",
     "#785a48"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-camel-ribbed-long-sleeve-top": {
    "kind": "worn",
@@ -15239,7 +15144,7 @@
     "#87736c",
     "#594947"
    ],
-   "t": 1794271881782
+   "t": 1796505310587
   },
   "starter-grey-ribbed-long-sleeve-top": {
    "kind": "worn",
@@ -15829,7 +15734,7 @@
     "#c9ac94",
     "#987b65"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-camel-boat-neck-top": {
    "kind": "worn",
@@ -15887,7 +15792,7 @@
     "#88674a",
     "#39281a"
    ],
-   "t": 1794296833924
+   "t": 1796505310587
   },
   "starter-charcoal-grey-ribbed-long-sleeve-top": {
    "kind": "worn",
@@ -16244,7 +16149,7 @@
     "#d5baa4",
     "#a78669"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-camel-henley-top": {
    "kind": "worn",
@@ -16394,7 +16299,7 @@
     "#d6b599",
     "#977c64"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-espresso-henley-top": {
    "kind": "worn",
@@ -16861,7 +16766,7 @@
    "colors": [
     "#fca3ba"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-butter-yellow-cropped-sweater": {
    "kind": "worn",
@@ -17047,7 +16952,7 @@
     "#d4b6a7",
     "#a78978"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-camel-mohair-sweater": {
    "kind": "worn",
@@ -17520,7 +17425,7 @@
     "#a985d7",
     "#7a5aa6"
    ],
-   "t": 1794380987177
+   "t": 1796505310587
   },
   "starter-butter-yellow-mohair-sweater": {
    "kind": "worn",
@@ -17837,7 +17742,7 @@
     "#f5acb4",
     "#ba8666"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-butter-yellow-high-neck-tank": {
    "kind": "worn",
@@ -18261,7 +18166,7 @@
     "#e698a7",
     "#b86877"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-stone-ruched-top": {
    "kind": "worn",
@@ -18341,7 +18246,7 @@
     "#c7a996",
     "#967a67"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-black-asymmetric-top": {
    "kind": "worn",
@@ -18416,7 +18321,7 @@
     "#dac3a8",
     "#b4977b"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-camel-asymmetric-top": {
    "kind": "worn",
@@ -18774,7 +18679,7 @@
     "#c9b5a7",
     "#9a8576"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-oatmeal-asymmetric-top": {
    "kind": "worn",
@@ -18793,7 +18698,7 @@
     "#c7b6a7",
     "#9a8678"
    ],
-   "t": 1795361190981
+   "t": 1796505310587
   },
   "starter-emerald-green-scoop-bodysuit": {
    "kind": "worn",
@@ -19283,25 +19188,6 @@
     "#780001"
    ],
    "t": 1794531563691
-  },
-  "starter-emerald-green-long-sleeve-scoop-bodysuit": {
-   "kind": "worn",
-   "box": {
-    "x": 124,
-    "y": 300,
-    "w": 642,
-    "h": 674
-   },
-   "v": 5,
-   "color": {
-    "hex": "#017739",
-    "name": "Green"
-   },
-   "colors": [
-    "#017739",
-    "#014916"
-   ],
-   "t": 1794531563511
   },
   "starter-mocha-long-sleeve-scoop-bodysuit": {
    "kind": "worn",
@@ -33375,7 +33261,7 @@
     "#a58c76",
     "#765b46"
    ],
-   "t": 1795332523519
+   "t": 1796505310587
   },
   "starter-tan-bucket-bag": {
    "kind": "photo",
@@ -33648,7 +33534,7 @@
    "colors": [
     "#c8744c"
    ],
-   "t": 1795394880130
+   "t": 1796505310587
   },
   "starter-black-strappy-stilettos": {
    "kind": "worn",
@@ -33899,26 +33785,6 @@
    ],
    "t": 1795395000258
   },
-  "starter-tan-pointed-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 222,
-    "y": 1560,
-    "w": 442,
-    "h": 186
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a46937",
-    "name": "Tan"
-   },
-   "colors": [
-    "#a46937",
-    "#784927",
-    "#452e18"
-   ],
-   "t": 1795395006442
-  },
   "starter-black-leather-belt": {
    "kind": "photo",
    "color": {
@@ -34008,44 +33874,6 @@
     "#97000a"
    ],
    "t": 1795395040122
-  },
-  "starter-white-pointed-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 222,
-    "y": 1660,
-    "w": 448,
-    "h": 86
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e4e7e8",
-    "name": "White"
-   },
-   "colors": [
-    "#e4e7e8",
-    "#b5bbc8"
-   ],
-   "t": 1795395049821
-  },
-  "starter-cream-pointed-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 212,
-    "y": 1556,
-    "w": 442,
-    "h": 190
-   },
-   "v": 5,
-   "color": {
-    "hex": "#ebe6c6",
-    "name": "Cream"
-   },
-   "colors": [
-    "#ebe6c6",
-    "#a9a695"
-   ],
-   "t": 1795405772106
   },
   "starter-black-structured-top-handle-bag": {
    "kind": "photo",
@@ -34461,27 +34289,6 @@
    ],
    "t": 1795421632559
   },
-  "starter-burgundy-pointed-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 238,
-    "y": 1536,
-    "w": 434,
-    "h": 210
-   },
-   "v": 5,
-   "color": {
-    "hex": "#38001a",
-    "name": "Burgundy"
-   },
-   "colors": [
-    "#38001a",
-    "#a58969",
-    "#776659",
-    "#19010b"
-   ],
-   "t": 1795421646031
-  },
   "starter-black-ankle-strap-sandals": {
    "kind": "worn",
    "box": {
@@ -34603,25 +34410,6 @@
     "#483438"
    ],
    "t": 1795421674975
-  },
-  "starter-pink-pointed-toe-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 234,
-    "y": 1544,
-    "w": 442,
-    "h": 202
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e579b3",
-    "name": "Pink"
-   },
-   "colors": [
-    "#e579b3",
-    "#ab5386"
-   ],
-   "t": 1795421678176
   },
   "starter-white-quilted-chain-bag": {
    "kind": "photo",
@@ -34775,25 +34563,6 @@
    ],
    "t": 1795481291264
   },
-  "starter-black-patent-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 224,
-    "y": 1588,
-    "w": 438,
-    "h": 158
-   },
-   "v": 5,
-   "color": {
-    "hex": "#050403",
-    "name": "Black"
-   },
-   "colors": [
-    "#050403",
-    "#aa7456"
-   ],
-   "t": 1795481297965
-  },
   "starter-pink-pointed-pumps": {
    "kind": "worn",
    "box": {
@@ -34832,7 +34601,7 @@
     "#f8bbc4",
     "#d98a96"
    ],
-   "t": 1795481332128
+   "t": 1796505310587
   },
   "starter-oatmeal-baggy-sweatpants": {
    "kind": "worn",
@@ -35315,7 +35084,7 @@
     "#c9b7a7",
     "#9a8578"
    ],
-   "t": 1795481507568
+   "t": 1796505310587
   },
   "starter-chocolate-cardigan": {
    "kind": "worn",
@@ -35811,7 +35580,7 @@
    "colors": [
     "#a58a78"
    ],
-   "t": 1795567861878
+   "t": 1796505310587
   },
   "starter-stone-sweater-dress": {
    "kind": "worn",
@@ -35957,7 +35726,7 @@
     "#030508",
     "#3d4248"
    ],
-   "t": 1795567946858
+   "t": 1796505310587
   },
   "starter-butter-yellow-sandals": {
    "kind": "worn",
@@ -35978,46 +35747,6 @@
     "#a6785a"
    ],
    "t": 1795567951432
-  },
-  "starter-silver-pointed-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 234,
-    "y": 1566,
-    "w": 432,
-    "h": 180
-   },
-   "v": 5,
-   "color": {
-    "hex": "#bb947a",
-    "name": "Camel"
-   },
-   "colors": [
-    "#bb947a",
-    "#646b78",
-    "#886955",
-    "#969798"
-   ],
-   "t": 1795567958862
-  },
-  "starter-black-velvet-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 214,
-    "y": 1564,
-    "w": 456,
-    "h": 182
-   },
-   "v": 5,
-   "color": {
-    "hex": "#030303",
-    "name": "Black"
-   },
-   "colors": [
-    "#030303",
-    "#a97558"
-   ],
-   "t": 1795567962410
   },
   "starter-brown-woven-hobo-bag": {
    "kind": "photo",
@@ -36140,26 +35869,6 @@
     "#683617"
    ],
    "t": 1795568020655
-  },
-  "starter-cream-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 234,
-    "y": 1534,
-    "w": 438,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f6e8c7",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f6e8c7",
-    "#997855",
-    "#c7bba7"
-   ],
-   "t": 1795568025320
   },
   "starter-black-bucket-bag": {
    "kind": "photo",
@@ -36434,27 +36143,6 @@
    ],
    "t": 1795654173860
   },
-  "starter-burgundy-ballet-flats": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 1534,
-    "w": 464,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#3a0008",
-    "name": "Burgundy"
-   },
-   "colors": [
-    "#3a0008",
-    "#885538",
-    "#3b0225",
-    "#1a0419"
-   ],
-   "t": 1795654179058
-  },
   "starter-leopard-ballet-flats": {
    "kind": "worn",
    "box": {
@@ -36532,7 +36220,7 @@
     "#684539",
     "#e7b898"
    ],
-   "t": 1795654231978
+   "t": 1796505310587
   },
   "starter-stone-linen-midi-dress": {
    "kind": "worn",
@@ -37043,7 +36731,7 @@
     "#d5c8ba",
     "#a89689"
    ],
-   "t": 1795654429859
+   "t": 1796505310587
   },
   "starter-black-bomber-jacket": {
    "kind": "worn",
@@ -37127,7 +36815,7 @@
     "#76958a",
     "#d6a689"
    ],
-   "t": 1795683218880
+   "t": 1796505310587
   },
   "starter-navy-satin-pajama-pants": {
    "kind": "worn",
@@ -38260,7 +37948,7 @@
     "#aba585",
     "#7a7558"
    ],
-   "t": 1795770377440
+   "t": 1796505310587
   },
   "starter-navy-long-sleeve-workout-top": {
    "kind": "worn",
@@ -38336,7 +38024,7 @@
     "#d9c3ac",
     "#ab9885"
    ],
-   "t": 1795826835052
+   "t": 1796505310587
   },
   "starter-black-corset-midi-dress": {
    "kind": "worn",
@@ -38666,7 +38354,7 @@
     "#161a39",
     "#030304"
    ],
-   "t": 1795827006763
+   "t": 1796505310587
   },
   "starter-white-loafers": {
    "kind": "worn",
@@ -39044,27 +38732,6 @@
    ],
    "t": 1795827179874
   },
-  "starter-burgundy-slingback-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 232,
-    "y": 1534,
-    "w": 400,
-    "h": 214
-   },
-   "v": 5,
-   "color": {
-    "hex": "#3b0014",
-    "name": "Burgundy"
-   },
-   "colors": [
-    "#3b0014",
-    "#aa826b",
-    "#785949",
-    "#180307"
-   ],
-   "t": 1795827187755
-  },
   "starter-white-flat-slides": {
    "kind": "worn",
    "box": {
@@ -39267,7 +38934,7 @@
     "#28000c",
     "#070002"
    ],
-   "t": 1795913282914
+   "t": 1796505310587
   },
   "starter-tan-flat-slides": {
    "kind": "worn",
@@ -39423,7 +39090,7 @@
    "colors": [
     "#1c1448"
    ],
-   "t": 1795913393624
+   "t": 1796505310587
   },
   "starter-olive-tube-maxi-dress": {
    "kind": "worn",
@@ -39441,7 +39108,7 @@
    "colors": [
     "#495429"
    ],
-   "t": 1795913400484
+   "t": 1796505310587
   },
   "starter-grey-zip-hoodie": {
    "kind": "worn",
@@ -39503,7 +39170,7 @@
     "#a7000c",
     "#790003"
    ],
-   "t": 1795913481603
+   "t": 1796505310587
   },
   "starter-oatmeal-tube-maxi-dress": {
    "kind": "worn",
@@ -39575,7 +39242,7 @@
     "#35363a",
     "#5a5c62"
    ],
-   "t": 1795913539338
+   "t": 1796505310587
   },
   "starter-espresso-tube-maxi-dress": {
    "kind": "worn",
@@ -39593,7 +39260,7 @@
    "colors": [
     "#341b19"
    ],
-   "t": 1795913542939
+   "t": 1796505310587
   },
   "starter-blush-cardigan": {
    "kind": "worn",
@@ -39634,27 +39301,6 @@
     "#684a44"
    ],
    "t": 1795913553504
-  },
-  "starter-burgundy-mary-janes": {
-   "kind": "worn",
-   "box": {
-    "x": 220,
-    "y": 1534,
-    "w": 462,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#480216",
-    "name": "Burgundy"
-   },
-   "colors": [
-    "#480216",
-    "#985937",
-    "#371526",
-    "#bd8a65"
-   ],
-   "t": 1795913561303
   },
   "starter-pearl-drop-earrings": {
    "kind": "photo",
@@ -39703,7 +39349,7 @@
    "colors": [
     "#ebe3d7"
    ],
-   "t": 1795913605245
+   "t": 1796505310587
   },
   "starter-sage-cardigan": {
    "kind": "worn",
@@ -40041,7 +39687,7 @@
     "#190b05",
     "#e5c4a7"
    ],
-   "t": 1795999681746
+   "t": 1796505310587
   },
   "starter-chocolate-brown-lace-midi-dress": {
    "kind": "worn",
@@ -40159,27 +39805,6 @@
    ],
    "t": 1795999803790
   },
-  "starter-red-ballet-flats": {
-   "kind": "worn",
-   "box": {
-    "x": 202,
-    "y": 1596,
-    "w": 482,
-    "h": 150
-   },
-   "v": 5,
-   "color": {
-    "hex": "#88020a",
-    "name": "Red"
-   },
-   "colors": [
-    "#88020a",
-    "#560618",
-    "#090208",
-    "#360a16"
-   ],
-   "t": 1795999807220
-  },
   "starter-cream-wrap-maxi-dress": {
    "kind": "worn",
    "box": {
@@ -40235,28 +39860,6 @@
     "#f7f7f7"
    ],
    "t": 1795999886095
-  },
-  "starter-gold-ballet-flats": {
-   "kind": "worn",
-   "box": {
-    "x": 210,
-    "y": 1600,
-    "w": 472,
-    "h": 146
-   },
-   "v": 5,
-   "color": {
-    "hex": "#664917",
-    "name": "Brown"
-   },
-   "colors": [
-    "#664917",
-    "#88770a",
-    "#3a2b19",
-    "#caa946",
-    "#976a27"
-   ],
-   "t": 1795999892612
   },
   "starter-blush-pink-ballet-flats": {
    "kind": "worn",
@@ -40456,26 +40059,6 @@
    ],
    "t": 1796000015939
   },
-  "starter-white-block-heel-sandals": {
-   "kind": "worn",
-   "box": {
-    "x": 202,
-    "y": 1596,
-    "w": 492,
-    "h": 150
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f7f6f9",
-    "name": "White"
-   },
-   "colors": [
-    "#f7f6f9",
-    "#8b97a9",
-    "#c5cad5"
-   ],
-   "t": 1796000025742
-  },
   "starter-chocolate-brown-block-heel-sandals": {
    "kind": "worn",
    "box": {
@@ -40571,7 +40154,7 @@
     "#c8a689",
     "#644939"
    ],
-   "t": 1796086153088
+   "t": 1796505310587
   },
   "starter-stone-block-heel-sandals": {
    "kind": "worn",
@@ -40831,25 +40414,6 @@
    ],
    "t": 1796086290106
   },
-  "starter-black-mules": {
-   "kind": "worn",
-   "box": {
-    "x": 224,
-    "y": 1576,
-    "w": 452,
-    "h": 172
-   },
-   "v": 5,
-   "color": {
-    "hex": "#040303",
-    "name": "Black"
-   },
-   "colors": [
-    "#040303",
-    "#a56b4c"
-   ],
-   "t": 1796086293476
-  },
   "starter-brown-leather-work-tote": {
    "kind": "photo",
    "color": {
@@ -40916,27 +40480,6 @@
     "#ab7458"
    ],
    "t": 1796086350845
-  },
-  "starter-cream-mules": {
-   "kind": "worn",
-   "box": {
-    "x": 222,
-    "y": 1588,
-    "w": 450,
-    "h": 156
-   },
-   "v": 5,
-   "color": {
-    "hex": "#ece4c7",
-    "name": "Cream"
-   },
-   "colors": [
-    "#ece4c7",
-    "#c88a66",
-    "#9c9684",
-    "#8c644d"
-   ],
-   "t": 1796086355751
   },
   "starter-tan-saddle-bag": {
    "kind": "photo",
@@ -44419,6 +43962,75 @@
   ],
   "starter-olive-tailored-wool-coat": [
    "retry with the new drawing instructions (was blocked: legs and a bag inside the coat)"
+  ],
+  "starter-black-patent-pumps": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-black-velvet-pumps": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-burgundy-ballet-flats": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-burgundy-mary-janes": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-burgundy-pointed-pumps": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-burgundy-slingback-heels": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-cream-ballet-flats": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-cream-kitten-heels": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-cream-mules": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-cream-pointed-pumps": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-gold-ballet-flats": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-pink-pointed-toe-pumps": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-red-ballet-flats": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-silver-pointed-pumps": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-white-pointed-pumps": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-white-block-heel-sandals": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-tan-pointed-pumps": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-black-mules": [
+   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  ],
+  "starter-white-mock-neck-bodysuit": [
+   "skin left in the picture (taken out on review, Dec 5)"
+  ],
+  "starter-camel-off-shoulder-sweater": [
+   "skin left in the picture (taken out on review, Dec 5)"
+  ],
+  "starter-camel-quarter-zip-sweater": [
+   "skin left in the picture (taken out on review, Dec 5)"
+  ],
+  "starter-sage-green-baby-tee": [
+   "skin left in the picture (taken out on review, Dec 5)"
+  ],
+  "starter-emerald-green-long-sleeve-scoop-bodysuit": [
+   "see-through mesh across the middle (taken out on review, Dec 5)"
   ]
  },
  "blocked": {}
