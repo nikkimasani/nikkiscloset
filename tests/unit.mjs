@@ -688,7 +688,7 @@ test('pieces made for the model: prompts, the key colour, cleaning a described p
   const { wearPrompt, cleanPiece, parseDescribe, describePrompt } = await import('../lib/ai.js');
   const { starterItem } = await import('../public/starter/items.js');
   const tee = starterItem('starter-black-fitted-tee'), maxi = starterItem('starter-champagne-satin-slip-maxi');
-  assert.match(wearPrompt(tee), /^This is a fashion figure whose body is painted flat green from the neck down, standing on a plain blue background\. Dress her in a black [^.]*\. Nothing else: no other clothing, and everything from the waist down \(no shorts, no trousers, no skirt\) stay bare green, with no marks\. Keep the green body/);
+  assert.match(wearPrompt(tee), /^This is a fashion figure whose body is painted flat green from the neck down, standing on a plain blue background\. Dress her in a black [^.]*\. Nothing else: no other clothing, and everything from the waist down \(no shorts, no trousers, no skirt\) stay bare green, painted flat green like the rest of her body, not skin-coloured, with no marks\. Keep the green body/);
   assert.match(wearPrompt(starterItem('starter-light-wash-wide-leg-jeans'), 'green', 'magenta'), /standing on a plain magenta background\. Dress her in light denim .*no top, no bra.* the magenta background exactly the same/);
   assert.match(wearPrompt(starterItem('starter-camel-wool-coat')), /Dress her in only a camel .*worn open\. Nothing else: .*no trousers/);
   assert.match(wearPrompt(tee, 'magenta'), /painted flat magenta/);
@@ -928,4 +928,15 @@ test('shoe cut-out regions: ankle shoes start just above the ankle, cowboy boots
   assert.ok(cowboy < ankle - 50 && cowboy > knee, `mid-calf (${knee} < ${cowboy} < ${ankle - 50})`);
   assert.equal(y0('Tan boots', 'western mid-calf boots'), cowboy);
   assert.equal(y0('Black over-the-knee boots'), knee - 40);
+});
+
+test('worn prompt: strapless tops say no straps, pumps cover the whole foot, coats keep the legs bare, nothing is skin-coloured', async () => {
+  const { wearPrompt } = await import('../lib/ai.js'), { starterItem } = await import('../public/starter/items.js');
+  const tube = wearPrompt(starterItem('starter-black-tube-top'));
+  assert.match(tube, /strapless: no straps and no sleeves/); assert.match(tube, /not skin-coloured/);
+  assert.doesNotMatch(wearPrompt(starterItem('starter-camel-wool-coat')), /strapless/);
+  assert.match(wearPrompt(starterItem('starter-camel-wool-coat')), /her legs all the way down/);
+  assert.match(wearPrompt({ name: 'Nude kitten heels', type: 'shoes', colors: ['nude'], detail: 'pointed-toe kitten heel pumps' }), /covers her whole foot from the toes to the heel/);
+  assert.doesNotMatch(wearPrompt({ name: 'White running sneakers', type: 'shoes', colors: ['white'], detail: 'lace-up running sneakers' }), /whole foot/);
+  for (const p of [tube, wearPrompt(starterItem('starter-camel-wool-coat'))]) assert.doesNotMatch(p, /mannequin|dress form|\bslip\b/i);
 });
