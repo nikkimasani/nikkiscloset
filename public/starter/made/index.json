@@ -43403,22 +43403,22 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-gold-sequin-cami": [
-   "taken out on review: cut out in shreds, twice"
+   "retry with the new drawing instructions (was blocked: cut out in shreds, twice)"
   ],
   "starter-floral-corset-top": [
-   "taken out on review: torn and off colours, twice"
+   "retry with the new drawing instructions (was blocked: torn and off colours, twice)"
   ],
   "starter-floral-corset-bodysuit": [
-   "taken out on review: patches on her legs kept, twice"
+   "retry with the new drawing instructions (was blocked: patches on her legs kept, twice)"
   ],
   "starter-sage-satin-blouse": [
-   "taken out on review: trousers added, twice"
+   "retry with the new drawing instructions (was blocked: trousers added, twice)"
   ],
   "starter-tan-halter-top": [
-   "taken out on review: pale arms kept with the piece, twice"
+   "retry with the new drawing instructions (was blocked: pale arms kept with the piece, twice)"
   ],
   "starter-tan-scoop-bodysuit": [
-   "taken out on review: pale arms kept with the piece, twice"
+   "retry with the new drawing instructions (was blocked: pale arms kept with the piece, twice)"
   ],
   "starter-taupe-quilted-chain-bag": [
    "a light piece on a form: the form could not be removed automatically"
@@ -43438,13 +43438,13 @@
    "a white or grey body shape (a dress form?)"
   ],
   "starter-clear-pointed-heels": [
-   "the piece barely shows (it may not have dressed her)"
+   "retry with the new drawing instructions (was blocked: the clear heels came out as broken shards (failed before too))"
   ],
   "starter-clear-pointed-toe-heels": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (6685cbf8-7c25-4546-b0e3-3068114af979)"
+   "retry with the new drawing instructions (was blocked: only small fragments of the heels came out (failed before too))"
   ],
   "starter-gold-mini-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))"
   ],
   "starter-oatmeal-long-sleeve-workout-top": [
    "it added shorts or trousers to the top"
@@ -43489,7 +43489,7 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-waist-belt": [
-   "skin-coloured areas (a person or a body form?)"
+   "retry with the new drawing instructions (was blocked: the whole coat around the belt (can not be separated))"
   ],
   "starter-brown-leather-strap-watch": [
    "a white or grey body shape (a dress form?)"
@@ -43582,588 +43582,844 @@
   ],
   "starter-blush-pink-top-handle-bag": [
    "broken cut-out (almost nothing left)"
-  ]
- },
- "blocked": {
-  "starter-black-strapless-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-tan-halter-top": "pale arms kept with the piece, twice",
-  "starter-tan-scoop-bodysuit": "pale arms kept with the piece, twice",
-  "starter-gold-sequin-cami": "cut out in shreds, twice",
-  "starter-floral-corset-top": "torn and off colours, twice",
-  "starter-floral-corset-bodysuit": "patches on her legs kept, twice",
-  "starter-sage-satin-blouse": "trousers added, twice",
-  "starter-black-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-white-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-cream-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-chocolate-brown-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-grey-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-navy-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-olive-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-red-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-blush-pink-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-oatmeal-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-stone-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-espresso-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-mocha-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-ecru-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-beige-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-camel-tube-top": "drawn with straps or sleeves, not a tube top, three nights running",
-  "starter-chocolate-halter-top": "arms and knickers kept, three nights running",
-  "starter-beige-sleeveless-knit-top": "arm or knickers kept, three nights running",
-  "starter-butter-yellow-baby-tee": "holes, three nights running",
-  "starter-mocha-oversized-tee": "holes, three nights running",
-  "starter-butter-yellow-oversized-button-down": "holes, three nights running",
-  "starter-espresso-pussy-bow-blouse": "holes, three nights running",
-  "starter-mocha-pussy-bow-blouse": "holes, three nights running",
-  "starter-ecru-pussy-bow-blouse": "holes, three nights running",
-  "starter-ivory-cowl-neck-top": "holes, three nights running",
-  "starter-espresso-cowl-neck-top": "holes, three nights running",
-  "starter-ecru-cowl-neck-top": "holes, three nights running",
-  "starter-mocha-linen-shirt": "holes, three nights running",
-  "starter-oatmeal-racerback-tank": "knickers added, three nights running",
-  "starter-ecru-racerback-tank": "skin patches, three nights running",
-  "starter-stone-peplum-top": "a brick-like pattern, three nights running",
-  "starter-gold-sequin-top": "holes and shorts added, three nights running",
-  "starter-rose-gold-sequin-top": "holes, three nights running",
-  "starter-mocha-cashmere-crewneck": "holes, three nights running",
-  "starter-stone-off-shoulder-sweater": "shredded cuff, three nights running",
-  "starter-butter-yellow-linen-tank": "taken out on review: cut out in shreds, twice",
-  "starter-camel-sweater-vest": "taken out on review: drawn with sleeves and pale arms, not a vest, twice",
-  "starter-ecru-bustier-top": "taken out on review: torn sides, skin showing, twice",
-  "starter-ecru-linen-tank": "taken out on review: shorts added under the hem, twice",
-  "starter-stone-bustier-top": "taken out on review: drawn in stone-wall texture, twice",
-  "starter-navy-sweater-vest": "taken out on review: drawn with sleeves, not a vest, twice",
-  "starter-oatmeal-sweater-vest": "taken out on review: drawn with sleeves, not a vest, twice",
-  "starter-sage-green-sweater-vest": "taken out on review: drawn with sleeves, not a vest, twice",
-  "starter-beige-linen-tank": "taken out on review: torn hem, patch kept between her legs, twice",
-  "starter-espresso-sweater-vest": "taken out on review: blue and dark fragments at the sides, twice",
-  "starter-stone-linen-tank": "taken out on review: holes and underwear added, twice",
-  "starter-oatmeal-ribbed-tank": "taken out on review: shorts added under it, twice",
-  "starter-cream-knit-midi-skirt": "taken out on review: skin patch at the side, twice",
-  "starter-ecru-ribbed-tank": "taken out on review: skin patches kept, twice",
-  "starter-ecru-asymmetric-top": "taken out on review: skin patches on the sleeve, twice",
-  "starter-stone-ribbed-tank": "taken out on review: drawn in a brick-wall texture, twice",
-  "starter-beige-pencil-skirt": "taken out on review: legs kept below it, twice",
-  "starter-butter-yellow-square-neck-tank-bodysuit": "taken out on review: skin patches kept, twice",
-  "starter-butter-yellow-trousers": "taken out on review: skin patches kept, twice",
-  "starter-camel-square-neck-tank-bodysuit": "taken out on review: tinted arms and neck kept, twice",
-  "starter-cream-satin-midi-skirt": "taken out on review: torn down the side, twice",
-  "starter-lavender-square-neck-tank-bodysuit": "taken out on review: torn, holes, twice",
-  "starter-tan-check-mini-skirt": "taken out on review: shorts added under it, twice",
-  "starter-camel-mini-skirt": "taken out on review: legs kept below it, twice",
-  "starter-camel-pencil-skirt": "taken out on review: legs kept below it, twice",
-  "starter-chocolate-brown-tailored-shorts": "taken out on review: legs kept below it, twice",
-  "starter-cream-palazzo-pants": "taken out on review: torn, skin showing through, twice",
-  "starter-cream-tailored-slacks": "taken out on review: torn, skin showing through, twice",
-  "starter-cream-wide-leg-linen-pants": "taken out on review: torn, skin showing through, twice",
-  "starter-ecru-wide-leg-linen-pants": "taken out on review: torn, skin showing through, twice",
-  "starter-beige-tailored-vest": "taken out on review: tinted arm and shorts added, twice",
-  "starter-gold-sequin-mini-skirt": "taken out on review: cut out in shreds, twice",
-  "starter-chocolate-brown-linen-shorts": "legs kept with the shorts, twice",
-  "starter-cream-leather-pants": "light colour torn against skin, twice",
-  "starter-cream-linen-shorts": "light colour torn against skin, twice",
-  "starter-ecru-bike-shorts": "light colour torn against skin, twice",
-  "starter-ecru-cargo-pants": "light colour torn against skin, twice",
-  "starter-ecru-denim-barrel-leg-jeans": "came out pink, not ecru, twice",
-  "starter-ecru-denim-bootcut-jeans": "feet kept, holes, twice",
-  "starter-ecru-flare-leggings": "light colour torn against skin, twice",
-  "starter-ecru-knit-pants": "light colour torn against skin, twice",
-  "starter-ecru-leather-pants": "light colour torn against skin, twice",
-  "starter-ecru-linen-shorts": "light colour torn against skin, twice",
-  "starter-ecru-palazzo-pants": "light colour torn against skin, twice",
-  "starter-ecru-satin-pants": "light colour torn against skin, twice",
-  "starter-espresso-cargo-pants": "broken: mostly missing, twice",
-  "starter-lavender-scoop-bodysuit": "hole at the strap, torn hem, twice",
-  "starter-oatmeal-linen-shorts": "legs kept with the shorts, twice",
-  "starter-stone-bike-shorts": "stone-wall texture, not fabric, twice",
-  "starter-stone-flare-leggings": "broken: mostly missing, twice",
-  "starter-stone-leather-pants": "stone texture, torn side, twice",
-  "starter-stone-joggers": "torn side, twice",
-  "starter-white-cargo-pants": "torn side, blue cast, twice",
-  "starter-white-denim-bootcut-jeans": "feet kept, twice",
-  "starter-beige-bike-shorts": "legs kept with the piece, twice",
-  "starter-beige-linen-shorts": "legs kept with the piece, twice",
-  "starter-oatmeal-bike-shorts": "legs kept with the piece, twice",
-  "starter-beige-bermuda-shorts": "legs kept with the piece, again",
-  "starter-chocolate-brown-bermuda-shorts": "legs kept with the piece, again",
-  "starter-chocolate-brown-leather-mini-skirt": "legs kept with the piece, again",
-  "starter-oatmeal-bermuda-shorts": "legs kept with the piece, again",
-  "starter-ecru-denim-denim-midi-skirt": "torn edge against skin, again",
-  "starter-ecru-denim-denim-mini-skirt": "pink cast on ecru, again",
-  "starter-beige-knit-midi-skirt": "legs kept with the piece, again",
-  "starter-camel-knit-midi-skirt": "legs kept with the piece, again",
-  "starter-chocolate-brown-wrap-skirt": "legs kept with the piece, again",
-  "starter-oatmeal-knit-midi-skirt": "legs kept with the piece, again",
-  "starter-oatmeal-wrap-skirt": "legs kept with the piece, again",
-  "starter-pink-tweed-mini-skirt": "legs kept with the piece, again",
-  "starter-tan-leather-midi-skirt": "legs kept with the piece, again",
-  "starter-camel-pleated-midi-skirt": "torn edge against skin, again",
-  "starter-cream-maxi-skirt": "torn edge against skin, again",
-  "starter-cream-pleated-midi-skirt": "torn edge against skin, again",
-  "starter-ecru-maxi-skirt": "torn edge against skin, again",
-  "starter-ecru-wide-leg-trousers": "torn edge against skin, again",
-  "starter-grey-pleated-midi-skirt": "torn edge against skin, again",
-  "starter-ivory-slip-maxi-skirt": "torn edge against skin, again",
-  "starter-lavender-straight-trousers": "torn edge against skin, again",
-  "starter-espresso-slip-maxi-skirt": "holes in the piece, again",
-  "starter-mocha-maxi-skirt": "holes in the piece, again",
-  "starter-mocha-slip-maxi-skirt": "holes in the piece, again",
-  "starter-stone-wrap-skirt": "stone texture, not fabric, again",
+  ],
+  "starter-black-strapless-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-black-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-white-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-cream-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-chocolate-brown-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-grey-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-navy-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-olive-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-red-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-blush-pink-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-oatmeal-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-stone-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-espresso-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-mocha-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-ecru-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-beige-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-camel-tube-top": [
+   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+  ],
+  "starter-chocolate-halter-top": [
+   "retry with the new drawing instructions (was blocked: arms and knickers kept, three nights running)"
+  ],
+  "starter-beige-sleeveless-knit-top": [
+   "retry with the new drawing instructions (was blocked: arm or knickers kept, three nights running)"
+  ],
+  "starter-butter-yellow-baby-tee": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-mocha-oversized-tee": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-butter-yellow-oversized-button-down": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-espresso-pussy-bow-blouse": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-mocha-pussy-bow-blouse": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-ecru-pussy-bow-blouse": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-ivory-cowl-neck-top": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-espresso-cowl-neck-top": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-ecru-cowl-neck-top": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-mocha-linen-shirt": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-oatmeal-racerback-tank": [
+   "retry with the new drawing instructions (was blocked: knickers added, three nights running)"
+  ],
+  "starter-ecru-racerback-tank": [
+   "retry with the new drawing instructions (was blocked: skin patches, three nights running)"
+  ],
+  "starter-stone-peplum-top": [
+   "retry with the new drawing instructions (was blocked: a brick-like pattern, three nights running)"
+  ],
+  "starter-gold-sequin-top": [
+   "retry with the new drawing instructions (was blocked: holes and shorts added, three nights running)"
+  ],
+  "starter-rose-gold-sequin-top": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-mocha-cashmere-crewneck": [
+   "retry with the new drawing instructions (was blocked: holes, three nights running)"
+  ],
+  "starter-stone-off-shoulder-sweater": [
+   "retry with the new drawing instructions (was blocked: shredded cuff, three nights running)"
+  ],
+  "starter-butter-yellow-linen-tank": [
+   "retry with the new drawing instructions (was blocked: taken out on review: cut out in shreds, twice)"
+  ],
+  "starter-camel-sweater-vest": [
+   "retry with the new drawing instructions (was blocked: taken out on review: drawn with sleeves and pale arms, not a vest, twice)"
+  ],
+  "starter-ecru-bustier-top": [
+   "retry with the new drawing instructions (was blocked: taken out on review: torn sides, skin showing, twice)"
+  ],
+  "starter-ecru-linen-tank": [
+   "retry with the new drawing instructions (was blocked: taken out on review: shorts added under the hem, twice)"
+  ],
+  "starter-stone-bustier-top": [
+   "retry with the new drawing instructions (was blocked: taken out on review: drawn in stone-wall texture, twice)"
+  ],
+  "starter-navy-sweater-vest": [
+   "retry with the new drawing instructions (was blocked: taken out on review: drawn with sleeves, not a vest, twice)"
+  ],
+  "starter-oatmeal-sweater-vest": [
+   "retry with the new drawing instructions (was blocked: taken out on review: drawn with sleeves, not a vest, twice)"
+  ],
+  "starter-sage-green-sweater-vest": [
+   "retry with the new drawing instructions (was blocked: taken out on review: drawn with sleeves, not a vest, twice)"
+  ],
+  "starter-beige-linen-tank": [
+   "retry with the new drawing instructions (was blocked: taken out on review: torn hem, patch kept between her legs, twice)"
+  ],
+  "starter-espresso-sweater-vest": [
+   "retry with the new drawing instructions (was blocked: taken out on review: blue and dark fragments at the sides, twice)"
+  ],
+  "starter-stone-linen-tank": [
+   "retry with the new drawing instructions (was blocked: taken out on review: holes and underwear added, twice)"
+  ],
+  "starter-oatmeal-ribbed-tank": [
+   "retry with the new drawing instructions (was blocked: taken out on review: shorts added under it, twice)"
+  ],
+  "starter-cream-knit-midi-skirt": [
+   "retry with the new drawing instructions (was blocked: taken out on review: skin patch at the side, twice)"
+  ],
+  "starter-ecru-ribbed-tank": [
+   "retry with the new drawing instructions (was blocked: taken out on review: skin patches kept, twice)"
+  ],
+  "starter-ecru-asymmetric-top": [
+   "retry with the new drawing instructions (was blocked: taken out on review: skin patches on the sleeve, twice)"
+  ],
+  "starter-stone-ribbed-tank": [
+   "retry with the new drawing instructions (was blocked: taken out on review: drawn in a brick-wall texture, twice)"
+  ],
+  "starter-beige-pencil-skirt": [
+   "retry with the new drawing instructions (was blocked: taken out on review: legs kept below it, twice)"
+  ],
+  "starter-butter-yellow-square-neck-tank-bodysuit": [
+   "retry with the new drawing instructions (was blocked: taken out on review: skin patches kept, twice)"
+  ],
+  "starter-butter-yellow-trousers": [
+   "retry with the new drawing instructions (was blocked: taken out on review: skin patches kept, twice)"
+  ],
+  "starter-camel-square-neck-tank-bodysuit": [
+   "retry with the new drawing instructions (was blocked: taken out on review: tinted arms and neck kept, twice)"
+  ],
+  "starter-cream-satin-midi-skirt": [
+   "retry with the new drawing instructions (was blocked: taken out on review: torn down the side, twice)"
+  ],
+  "starter-lavender-square-neck-tank-bodysuit": [
+   "retry with the new drawing instructions (was blocked: taken out on review: torn, holes, twice)"
+  ],
+  "starter-tan-check-mini-skirt": [
+   "retry with the new drawing instructions (was blocked: taken out on review: shorts added under it, twice)"
+  ],
+  "starter-camel-mini-skirt": [
+   "retry with the new drawing instructions (was blocked: taken out on review: legs kept below it, twice)"
+  ],
+  "starter-camel-pencil-skirt": [
+   "retry with the new drawing instructions (was blocked: taken out on review: legs kept below it, twice)"
+  ],
+  "starter-chocolate-brown-tailored-shorts": [
+   "retry with the new drawing instructions (was blocked: taken out on review: legs kept below it, twice)"
+  ],
+  "starter-cream-palazzo-pants": [
+   "retry with the new drawing instructions (was blocked: taken out on review: torn, skin showing through, twice)"
+  ],
+  "starter-cream-tailored-slacks": [
+   "retry with the new drawing instructions (was blocked: taken out on review: torn, skin showing through, twice)"
+  ],
+  "starter-cream-wide-leg-linen-pants": [
+   "retry with the new drawing instructions (was blocked: taken out on review: torn, skin showing through, twice)"
+  ],
+  "starter-ecru-wide-leg-linen-pants": [
+   "retry with the new drawing instructions (was blocked: taken out on review: torn, skin showing through, twice)"
+  ],
+  "starter-beige-tailored-vest": [
+   "retry with the new drawing instructions (was blocked: taken out on review: tinted arm and shorts added, twice)"
+  ],
+  "starter-gold-sequin-mini-skirt": [
+   "retry with the new drawing instructions (was blocked: taken out on review: cut out in shreds, twice)"
+  ],
+  "starter-chocolate-brown-linen-shorts": [
+   "retry with the new drawing instructions (was blocked: legs kept with the shorts, twice)"
+  ],
+  "starter-cream-leather-pants": [
+   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
+  ],
+  "starter-cream-linen-shorts": [
+   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
+  ],
+  "starter-ecru-bike-shorts": [
+   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
+  ],
+  "starter-ecru-cargo-pants": [
+   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
+  ],
+  "starter-ecru-denim-barrel-leg-jeans": [
+   "retry with the new drawing instructions (was blocked: came out pink, not ecru, twice)"
+  ],
+  "starter-ecru-denim-bootcut-jeans": [
+   "retry with the new drawing instructions (was blocked: feet kept, holes, twice)"
+  ],
+  "starter-ecru-flare-leggings": [
+   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
+  ],
+  "starter-ecru-knit-pants": [
+   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
+  ],
+  "starter-ecru-leather-pants": [
+   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
+  ],
+  "starter-ecru-linen-shorts": [
+   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
+  ],
+  "starter-ecru-palazzo-pants": [
+   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
+  ],
+  "starter-ecru-satin-pants": [
+   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
+  ],
+  "starter-espresso-cargo-pants": [
+   "retry with the new drawing instructions (was blocked: broken: mostly missing, twice)"
+  ],
+  "starter-lavender-scoop-bodysuit": [
+   "retry with the new drawing instructions (was blocked: hole at the strap, torn hem, twice)"
+  ],
+  "starter-oatmeal-linen-shorts": [
+   "retry with the new drawing instructions (was blocked: legs kept with the shorts, twice)"
+  ],
+  "starter-stone-bike-shorts": [
+   "retry with the new drawing instructions (was blocked: stone-wall texture, not fabric, twice)"
+  ],
+  "starter-stone-flare-leggings": [
+   "retry with the new drawing instructions (was blocked: broken: mostly missing, twice)"
+  ],
+  "starter-stone-leather-pants": [
+   "retry with the new drawing instructions (was blocked: stone texture, torn side, twice)"
+  ],
+  "starter-stone-joggers": [
+   "retry with the new drawing instructions (was blocked: torn side, twice)"
+  ],
+  "starter-white-cargo-pants": [
+   "retry with the new drawing instructions (was blocked: torn side, blue cast, twice)"
+  ],
+  "starter-white-denim-bootcut-jeans": [
+   "retry with the new drawing instructions (was blocked: feet kept, twice)"
+  ],
+  "starter-beige-bike-shorts": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, twice)"
+  ],
+  "starter-beige-linen-shorts": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, twice)"
+  ],
+  "starter-oatmeal-bike-shorts": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, twice)"
+  ],
+  "starter-beige-bermuda-shorts": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-chocolate-brown-bermuda-shorts": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-chocolate-brown-leather-mini-skirt": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-oatmeal-bermuda-shorts": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-ecru-denim-denim-midi-skirt": [
+   "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
+  ],
+  "starter-ecru-denim-denim-mini-skirt": [
+   "retry with the new drawing instructions (was blocked: pink cast on ecru, again)"
+  ],
+  "starter-beige-knit-midi-skirt": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-camel-knit-midi-skirt": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-chocolate-brown-wrap-skirt": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-oatmeal-knit-midi-skirt": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-oatmeal-wrap-skirt": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-pink-tweed-mini-skirt": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-tan-leather-midi-skirt": [
+   "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
+  ],
+  "starter-camel-pleated-midi-skirt": [
+   "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
+  ],
+  "starter-cream-maxi-skirt": [
+   "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
+  ],
+  "starter-cream-pleated-midi-skirt": [
+   "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
+  ],
+  "starter-ecru-maxi-skirt": [
+   "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
+  ],
+  "starter-ecru-wide-leg-trousers": [
+   "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
+  ],
+  "starter-grey-pleated-midi-skirt": [
+   "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
+  ],
+  "starter-ivory-slip-maxi-skirt": [
+   "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
+  ],
+  "starter-lavender-straight-trousers": [
+   "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
+  ],
+  "starter-espresso-slip-maxi-skirt": [
+   "retry with the new drawing instructions (was blocked: holes in the piece, again)"
+  ],
+  "starter-mocha-maxi-skirt": [
+   "retry with the new drawing instructions (was blocked: holes in the piece, again)"
+  ],
+  "starter-mocha-slip-maxi-skirt": [
+   "retry with the new drawing instructions (was blocked: holes in the piece, again)"
+  ],
+  "starter-stone-wrap-skirt": [
+   "retry with the new drawing instructions (was blocked: stone texture, not fabric, again)"
+  ],
   "starter-beige-blazer-dress": [
-   "legs and feet kept (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs and feet kept (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-beige-capri-pants": [
-   "legs kept with the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-oatmeal-capri-pants": [
-   "legs kept with the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-camel-a-line-midi-skirt": [
-   "legs kept with the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-camel-blazer-dress": [
-   "legs and feet kept (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs and feet kept (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-camel-suede-mini-skirt": [
-   "legs kept with the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-camel-sweater-dress": [
-   "her legs kept with the dress (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: her legs kept with the dress (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-champagne-satin-mini-skirt": [
-   "legs kept with the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-champagne-satin-slip-maxi": [
-   "her arm and neck kept with the dress (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: her arm and neck kept with the dress (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-chocolate-brown-a-line-midi-skirt": [
-   "legs kept with the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-chocolate-brown-suede-mini-skirt": [
-   "legs kept with the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-grey-a-line-midi-skirt": [
-   "torn edge against skin (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-grey-drawstring-trousers": [
-   "torn edge against skin (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-mocha-drawstring-trousers": [
-   "holes in the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: holes in the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-oatmeal-blazer-dress": [
-   "legs and feet kept (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs and feet kept (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-oatmeal-satin-mini-skirt": [
-   "legs kept with the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-tan-suede-mini-skirt": [
-   "legs kept with the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-taupe-pencil-skirt": [
-   "legs kept with the piece (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-taupe-ribbed-maxi-dress": [
-   "taken out on review: drawn as a jumpsuit, not a dress",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: taken out on review: drawn as a jumpsuit, not a dress; legs or feet kept (left out by review))"
   ],
   "starter-beige-linen-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "matching shorts or trousers kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
   "starter-chocolate-brown-linen-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "matching shorts or trousers kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
   "starter-chocolate-brown-oversized-blazer": [
-   "bare skin kept inside the jacket (left out by review)",
-   "matching shorts or trousers kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: bare skin kept inside the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
   "starter-grey-tailored-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "matching shorts or trousers kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
   "starter-navy-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "matching shorts or trousers kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
   "starter-oatmeal-linen-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "matching shorts or trousers kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
   "starter-olive-cropped-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "matching shorts or trousers kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
   "starter-olive-linen-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "matching shorts or trousers kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
   "starter-red-tailored-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "matching shorts or trousers kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
   "starter-stone-linen-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "matching shorts or trousers kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
   "starter-leopard-blazer": [
-   "stray dark patch at the hem (left out by review)",
-   "bare skin kept inside the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); bare skin kept inside the jacket (left out by review))"
   ],
   "starter-taupe-oversized-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "bare skin kept inside the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); bare skin kept inside the jacket (left out by review))"
   ],
   "starter-taupe-tailored-blazer": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (5c28d916-6297-4118-8665-dbe0ae47c998)",
-   "bare skin kept inside the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (5c28d916-6297-4118-8665-dbe0ae47c9)"
   ],
   "starter-sage-green-linen-blazer": [
-   "matching shorts or trousers kept under the jacket (left out by review)",
-   "bare skin kept inside the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); bare skin kept inside the jacket (left out by review))"
   ],
   "starter-black-velvet-blazer": [
-   "torn or ragged edges (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn or ragged edges (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-espresso-blazer-dress": [
-   "torn or ragged edges (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn or ragged edges (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-butter-yellow-a-line-midi-skirt": [
-   "torn edge against skin (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-cream-a-line-midi-skirt": [
-   "torn edge against skin (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-cream-linen-midi-skirt": [
-   "torn edge against skin (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-ecru-pencil-skirt": [
-   "torn edge against skin (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-ecru-satin-mini-skirt": [
-   "torn edge against skin (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-ecru-sweatpants": [
-   "torn edge against skin (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-espresso-pencil-skirt": [
-   "legs kept with the piece (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-espresso-satin-mini-skirt": [
-   "holes in the piece (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: holes in the piece (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-mocha-pencil-skirt": [
-   "legs kept with the piece (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-mocha-satin-mini-skirt": [
-   "holes in the piece (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: holes in the piece (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-rust-a-line-midi-skirt": [
-   "holes in the piece (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: holes in the piece (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-sage-green-linen-midi-skirt": [
-   "torn edge against skin (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-brown-leather-blazer": [
-   "stray dark patch at the hem (left out by review)",
-   "stray dark patch at the hem (left out by review)"
+   "retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); stray dark patch at the hem (left out by review))"
   ],
   "starter-beige-belted-midi-dress": [
-   "legs or feet kept (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs or feet kept (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-beige-knit-maxi-dress": [
-   "legs or feet kept (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs or feet kept (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-camel-sheath-dress": [
-   "legs or feet kept (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs or feet kept (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-chocolate-one-shoulder-dress": [
-   "legs or feet kept (left out by review)",
-   "legs or feet kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs or feet kept (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-champagne-satin-midi-dress": [
-   "legs or feet kept (left out by review)",
-   "arms or skin kept at the sides (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs or feet kept (left out by review); arms or skin kept at the sides (left out by review))"
   ],
   "starter-chocolate-brown-leather-blazer": [
-   "stray dark patch at the hem (left out by review)",
-   "matching shorts or trousers and bare skin kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))"
   ],
   "starter-light-blue-linen-blazer": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (6732480f-4b13-4f81-b21a-9c19f909e4ca)",
-   "matching shorts or trousers and bare skin kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (6732480f-4b13-4f81-b21a-9c19f909e4)"
   ],
   "starter-oatmeal-cropped-blazer": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (9c74b3d8-fbf1-4b31-bfc1-f01fd5420cb7)",
-   "matching shorts or trousers and bare skin kept under the jacket (left out by review)"
+   "retry with the new drawing instructions (was blocked: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (9c74b3d8-fbf1-4b31-bfc1-f01fd5420c)"
   ],
   "starter-ecru-linen-midi-skirt": [
-   "torn edges or holes (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-espresso-linen-midi-skirt": [
-   "torn edges or holes (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-mocha-linen-midi-skirt": [
-   "torn edges or holes (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-stone-linen-midi-skirt": [
-   "torn edges or holes (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-blush-pink-bodycon-midi-dress": [
-   "legs or feet kept (left out by review)",
-   "arms or skin kept (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs or feet kept (left out by review); arms or skin kept (left out by review))"
   ],
   "starter-blush-pink-strapless-mini-dress": [
-   "legs or feet kept (left out by review)",
-   "more than the dress in the picture (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs or feet kept (left out by review); more than the dress in the picture (left out by review))"
   ],
   "starter-camel-knit-maxi-dress": [
-   "arms or skin kept at the sides (left out by review)",
-   "more than the dress in the picture (left out by review)"
+   "retry with the new drawing instructions (was blocked: arms or skin kept at the sides (left out by review); more than the dress in the picture (left out by review))"
   ],
   "starter-butter-yellow-midi-dress": [
-   "torn edges or holes (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-black-lace-midi-dress": [
-   "torn edges or holes (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-gold-sequin-mini-dress": [
-   "torn edges or holes (left out by review)",
-   "torn edges or holes (left out by review)"
+   "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-champagne-strapless-mini-dress": [
-   "legs or feet kept (left out by review)",
-   "skin left at the top edge (left out by review)"
+   "retry with the new drawing instructions (was blocked: legs or feet kept (left out by review); skin left at the top edge (left out by review))"
   ],
-  "starter-black-kitten-heels": "only the toe caps came out, twice",
-  "starter-black-pointed-pumps": "patchy toe caps, no heel, twice",
-  "starter-white-pointed-kitten-heels": "only the toe caps came out, twice",
-  "starter-camel-wool-coat": "a dark scrap left inside the coat, twice",
-  "starter-gold-dome-earrings": "ragged blobs instead of earrings, twice",
-  "starter-champagne-slip-maxi-dress": "a bare arm kept with the dress, twice",
-  "starter-chocolate-brown-slip-maxi-dress": "bare arms kept with the dress, twice",
-  "starter-camel-cropped-jacket": "a bare torso inside the open jacket, twice",
-  "starter-beige-ribbed-midi-dress": "bare arms kept with the dress, twice",
-  "starter-beige-sheath-dress": "bare arms kept with the dress, twice",
-  "starter-beige-square-neck-midi-dress": "bare arms kept with the dress, twice",
-  "starter-oatmeal-off-shoulder-dress": "bare arms and shoulders kept with the dress, twice",
-  "starter-oatmeal-square-neck-midi-dress": "bare arms kept with the dress, twice",
-  "starter-espresso-slip-maxi-dress": "holes in the satin, twice",
-  "starter-black-ankle-boots": "broken boot shapes, twice",
-  "starter-brown-belt-bag": "a ragged blob, not a belt bag, twice",
-  "starter-cognac-saddle-bag": "a ragged blob, not a saddle bag, twice",
-  "starter-olive-hobo-bag": "most of the bag missing, twice",
-  "starter-brown-crescent-bag": "mostly cut away: only fragments left (failed before too)",
-  "starter-brown-leather-belt": "the belt came out broken and smeared (failed before too)",
-  "starter-brown-structured-top-handle-bag": "holes cut through the bag (failed before too)",
-  "starter-multicolor-floral-corset-bodysuit": "only scattered roses came out again (failed before too)",
-  "starter-clear-pointed-toe-heels": "only small fragments of the heels came out (failed before too)",
-  "starter-brown-suede-shoulder-bag": "the bag came out as brown smears again (failed before too)",
-  "starter-clear-pointed-heels": "the clear heels came out as broken shards (failed before too)",
-  "starter-gold-mini-bag": "mostly cut away again: only bits of the outline are left (failed before too)",
-  "starter-black-ballet-flats": "the flats came out as shapeless fragments (failed before too)",
-  "starter-tortoiseshell-claw-clip": "the clip came out as blotches (failed before too)",
-  "starter-espresso-sweater-dress": "most of the dress was cut away again (failed before too)",
-  "starter-chocolate-wool-coat": "a person shows inside the open coat again (failed before too)",
-  "starter-navy-pointed-pumps": "only the toe caps came out again (failed before too)",
-  "starter-black-platform-heels": "only fragments with skin came out again (failed before too)",
-  "starter-black-mary-janes": "only the toe caps came out (failed before too)",
-  "starter-brown-oversized-sunglasses": "the lenses came out as blotches (failed before too)",
-  "starter-grey-pointed-pumps": "only the toe caps came out (failed before too)",
-  "starter-chocolate-brown-pointed-pumps": "only the toe caps came out (failed before too)",
-  "starter-brown-small-shoulder-bag": "the bag came out as smears (failed before too)",
-  "starter-gold-link-watch": "the watch came out broken (failed before too)",
-  "starter-brown-baguette-shoulder-bag": "the bag came out with ragged edges and no strap (failed before too)",
-  "starter-gold-band-rings": "only faint fragments of the rings came out (failed before too)",
-  "starter-espresso-linen-shirt-dress": "most of the dress was cut away (failed before too)",
-  "starter-olive-pointed-pumps": "only the toe caps came out (failed before too)",
-  "starter-light-blue-pointed-pumps": "only the toe caps came out (failed before too)",
-  "starter-gold-pointed-pumps": "only the toe caps came out (failed before too)",
-  "starter-white-strappy-heeled-sandals": "only fragments of the straps came out (failed before too)",
-  "starter-silver-bracelet": "a grey shadow came out with the bracelet (failed before too)",
-  "starter-brown-crossbody-chain-bag": "the bag came out as smears (failed before too)",
-  "starter-oatmeal-corset-midi-dress": "bare arms and legs came out with the dress (failed before too)",
-  "starter-camel-teddy-coat": "a person shows inside the open coat, with legs below (failed before too)",
-  "starter-cream-slingback-heels": "only the toe caps came out (failed before too)",
-  "starter-red-slingback-heels": "only the toe caps came out (failed before too)",
-  "starter-brown-logo-buckle-belt": "the belt came out broken (failed before too)",
-  "starter-cream-canvas-tote": "grey backdrop left and the bag cut ragged (failed before too)",
+  "starter-black-kitten-heels": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out, twice)"
+  ],
+  "starter-black-pointed-pumps": [
+   "retry with the new drawing instructions (was blocked: patchy toe caps, no heel, twice)"
+  ],
+  "starter-white-pointed-kitten-heels": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out, twice)"
+  ],
+  "starter-camel-wool-coat": [
+   "retry with the new drawing instructions (was blocked: a dark scrap left inside the coat, twice)"
+  ],
+  "starter-gold-dome-earrings": [
+   "retry with the new drawing instructions (was blocked: ragged blobs instead of earrings, twice)"
+  ],
+  "starter-champagne-slip-maxi-dress": [
+   "retry with the new drawing instructions (was blocked: a bare arm kept with the dress, twice)"
+  ],
+  "starter-chocolate-brown-slip-maxi-dress": [
+   "retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)"
+  ],
+  "starter-camel-cropped-jacket": [
+   "retry with the new drawing instructions (was blocked: a bare torso inside the open jacket, twice)"
+  ],
+  "starter-beige-ribbed-midi-dress": [
+   "retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)"
+  ],
+  "starter-beige-sheath-dress": [
+   "retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)"
+  ],
+  "starter-beige-square-neck-midi-dress": [
+   "retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)"
+  ],
+  "starter-oatmeal-off-shoulder-dress": [
+   "retry with the new drawing instructions (was blocked: bare arms and shoulders kept with the dress, twice)"
+  ],
+  "starter-oatmeal-square-neck-midi-dress": [
+   "retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)"
+  ],
+  "starter-espresso-slip-maxi-dress": [
+   "retry with the new drawing instructions (was blocked: holes in the satin, twice)"
+  ],
+  "starter-black-ankle-boots": [
+   "retry with the new drawing instructions (was blocked: broken boot shapes, twice)"
+  ],
+  "starter-brown-belt-bag": [
+   "retry with the new drawing instructions (was blocked: a ragged blob, not a belt bag, twice)"
+  ],
+  "starter-cognac-saddle-bag": [
+   "retry with the new drawing instructions (was blocked: a ragged blob, not a saddle bag, twice)"
+  ],
+  "starter-olive-hobo-bag": [
+   "retry with the new drawing instructions (was blocked: most of the bag missing, twice)"
+  ],
+  "starter-brown-crescent-bag": [
+   "retry with the new drawing instructions (was blocked: mostly cut away: only fragments left (failed before too))"
+  ],
+  "starter-brown-leather-belt": [
+   "retry with the new drawing instructions (was blocked: the belt came out broken and smeared (failed before too))"
+  ],
+  "starter-brown-structured-top-handle-bag": [
+   "retry with the new drawing instructions (was blocked: holes cut through the bag (failed before too))"
+  ],
+  "starter-multicolor-floral-corset-bodysuit": [
+   "retry with the new drawing instructions (was blocked: only scattered roses came out again (failed before too))"
+  ],
+  "starter-brown-suede-shoulder-bag": [
+   "retry with the new drawing instructions (was blocked: the bag came out as brown smears again (failed before too))"
+  ],
+  "starter-black-ballet-flats": [
+   "retry with the new drawing instructions (was blocked: the flats came out as shapeless fragments (failed before too))"
+  ],
+  "starter-tortoiseshell-claw-clip": [
+   "retry with the new drawing instructions (was blocked: the clip came out as blotches (failed before too))"
+  ],
+  "starter-espresso-sweater-dress": [
+   "retry with the new drawing instructions (was blocked: most of the dress was cut away again (failed before too))"
+  ],
+  "starter-chocolate-wool-coat": [
+   "retry with the new drawing instructions (was blocked: a person shows inside the open coat again (failed before too))"
+  ],
+  "starter-navy-pointed-pumps": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out again (failed before too))"
+  ],
+  "starter-black-platform-heels": [
+   "retry with the new drawing instructions (was blocked: only fragments with skin came out again (failed before too))"
+  ],
+  "starter-black-mary-janes": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out (failed before too))"
+  ],
+  "starter-brown-oversized-sunglasses": [
+   "retry with the new drawing instructions (was blocked: the lenses came out as blotches (failed before too))"
+  ],
+  "starter-grey-pointed-pumps": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out (failed before too))"
+  ],
+  "starter-chocolate-brown-pointed-pumps": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out (failed before too))"
+  ],
+  "starter-brown-small-shoulder-bag": [
+   "retry with the new drawing instructions (was blocked: the bag came out as smears (failed before too))"
+  ],
+  "starter-gold-link-watch": [
+   "retry with the new drawing instructions (was blocked: the watch came out broken (failed before too))"
+  ],
+  "starter-brown-baguette-shoulder-bag": [
+   "retry with the new drawing instructions (was blocked: the bag came out with ragged edges and no strap (failed before too))"
+  ],
+  "starter-gold-band-rings": [
+   "retry with the new drawing instructions (was blocked: only faint fragments of the rings came out (failed before too))"
+  ],
+  "starter-espresso-linen-shirt-dress": [
+   "retry with the new drawing instructions (was blocked: most of the dress was cut away (failed before too))"
+  ],
+  "starter-olive-pointed-pumps": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out (failed before too))"
+  ],
+  "starter-light-blue-pointed-pumps": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out (failed before too))"
+  ],
+  "starter-gold-pointed-pumps": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out (failed before too))"
+  ],
+  "starter-white-strappy-heeled-sandals": [
+   "retry with the new drawing instructions (was blocked: only fragments of the straps came out (failed before too))"
+  ],
+  "starter-silver-bracelet": [
+   "retry with the new drawing instructions (was blocked: a grey shadow came out with the bracelet (failed before too))"
+  ],
+  "starter-brown-crossbody-chain-bag": [
+   "retry with the new drawing instructions (was blocked: the bag came out as smears (failed before too))"
+  ],
+  "starter-oatmeal-corset-midi-dress": [
+   "retry with the new drawing instructions (was blocked: bare arms and legs came out with the dress (failed before too))"
+  ],
+  "starter-camel-teddy-coat": [
+   "retry with the new drawing instructions (was blocked: a person shows inside the open coat, with legs below (failed before too))"
+  ],
+  "starter-cream-slingback-heels": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out (failed before too))"
+  ],
+  "starter-red-slingback-heels": [
+   "retry with the new drawing instructions (was blocked: only the toe caps came out (failed before too))"
+  ],
+  "starter-brown-logo-buckle-belt": [
+   "retry with the new drawing instructions (was blocked: the belt came out broken (failed before too))"
+  ],
+  "starter-cream-canvas-tote": [
+   "retry with the new drawing instructions (was blocked: grey backdrop left and the bag cut ragged (failed before too))"
+  ],
   "starter-brown-shearling-coat": [
-   "a person in it (trousers and hands)"
+   "retry with the new drawing instructions (was blocked: a person in it (trousers and hands))"
   ],
   "starter-red-kitten-heels": [
-   "only the toe caps"
+   "retry with the new drawing instructions (was blocked: only the toe caps)"
   ],
   "starter-silver-kitten-heels": [
-   "only the toe caps"
+   "retry with the new drawing instructions (was blocked: only the toe caps)"
   ],
   "starter-gold-kitten-heels": [
-   "only the toe caps"
+   "retry with the new drawing instructions (was blocked: only the toe caps)"
   ],
   "starter-burgundy-kitten-heels": [
-   "only the toe caps"
+   "retry with the new drawing instructions (was blocked: only the toe caps)"
   ],
   "starter-espresso-kitten-heels": [
-   "only the toe caps"
+   "retry with the new drawing instructions (was blocked: only the toe caps)"
   ],
   "starter-stone-kitten-heels": [
-   "only the toe caps"
+   "retry with the new drawing instructions (was blocked: only the toe caps)"
   ],
   "starter-gold-pendant-necklace": [
-   "a white blob, no necklace"
+   "retry with the new drawing instructions (was blocked: a white blob, no necklace)"
   ],
   "starter-gold-layered-necklace": [
-   "a white blob, no necklace"
+   "retry with the new drawing instructions (was blocked: a white blob, no necklace)"
   ],
   "starter-brown-leather-bucket-bag": [
-   "broken cut-out (glitchy)"
+   "retry with the new drawing instructions (was blocked: broken cut-out (glitchy))"
   ],
   "starter-champagne-sequin-mini-dress": [
-   "a person in it (bare arms and legs)"
+   "retry with the new drawing instructions (was blocked: a person in it (bare arms and legs))"
   ],
   "starter-black-sheer-kimono": [
-   "broken cut-out (pieces missing)"
+   "retry with the new drawing instructions (was blocked: broken cut-out (pieces missing))"
   ],
   "starter-silver-ballet-flats": [
-   "only the toe caps"
+   "retry with the new drawing instructions (was blocked: only the toe caps)"
   ],
   "starter-champagne-lace-midi-dress": [
-   "a person in it (bare shoulders, arms and legs)"
+   "retry with the new drawing instructions (was blocked: a person in it (bare shoulders, arms and legs))"
   ],
   "starter-beige-v-neck-cardigan": [
-   "a person in it (skin at the neckline)"
-  ],
-  "starter-tan-waist-belt": [
-   "the whole coat around the belt (can not be separated)"
+   "retry with the new drawing instructions (was blocked: a person in it (skin at the neckline))"
   ],
   "starter-chocolate-brown-v-neck-cardigan": [
-   "a person in it (skin at the neckline)"
+   "retry with the new drawing instructions (was blocked: a person in it (skin at the neckline))"
   ],
   "starter-nude-mules": [
-   "mostly a bare foot"
+   "retry with the new drawing instructions (was blocked: mostly a bare foot)"
   ],
   "starter-camel-polo-midi-dress": [
-   "bare forearms and neck left in the picture"
+   "retry with the new drawing instructions (was blocked: bare forearms and neck left in the picture)"
   ],
   "starter-oatmeal-polo-midi-dress": [
-   "legs below the hem and a ragged side"
+   "retry with the new drawing instructions (was blocked: legs below the hem and a ragged side)"
   ],
   "starter-blush-pink-v-neck-cardigan": [
-   "a person in it (skin at the neckline)"
+   "retry with the new drawing instructions (was blocked: a person in it (skin at the neckline))"
   ],
   "starter-espresso-mules": [
-   "only the toe caps"
+   "retry with the new drawing instructions (was blocked: only the toe caps)"
   ],
   "starter-espresso-thong-sandals": [
-   "broken cut-out"
+   "retry with the new drawing instructions (was blocked: broken cut-out)"
   ],
   "starter-black-over-the-knee-boots": [
-   "a hole in one boot"
+   "retry with the new drawing instructions (was blocked: a hole in one boot)"
   ],
   "starter-black-mini-shift-dress": [
-   "hands at the sides"
+   "retry with the new drawing instructions (was blocked: hands at the sides)"
   ],
   "starter-camel-trench-coat": [
-   "a person in it (legs)"
+   "retry with the new drawing instructions (was blocked: a person in it (legs))"
   ],
   "starter-brown-cat-eye-sunglasses": [
-   "broken lenses"
+   "retry with the new drawing instructions (was blocked: broken lenses)"
   ],
   "starter-camel-mini-shift-dress": [
-   "legs below the hem and hands at the sides"
+   "retry with the new drawing instructions (was blocked: legs below the hem and hands at the sides)"
   ],
   "starter-stone-over-the-knee-boots": [
-   "bare toes showing"
+   "retry with the new drawing instructions (was blocked: bare toes showing)"
   ],
   "starter-black-cowboy-boots": [
-   "broken cut-out"
+   "retry with the new drawing instructions (was blocked: broken cut-out)"
   ],
   "starter-chocolate-brown-mini-shift-dress": [
-   "legs below the hem"
+   "retry with the new drawing instructions (was blocked: legs below the hem)"
   ],
   "starter-tennis-bracelet": [
-   "a grey tray under the bracelet"
+   "retry with the new drawing instructions (was blocked: a grey tray under the bracelet)"
   ],
   "starter-gold-signet-ring": [
-   "broken cut-out, no ring"
+   "retry with the new drawing instructions (was blocked: broken cut-out, no ring)"
   ],
   "starter-champagne-satin-pajama-shirt": [
-   "holes across the shoulders and chest"
+   "retry with the new drawing instructions (was blocked: holes across the shoulders and chest)"
   ],
   "starter-espresso-mini-shift-dress": [
-   "bits of the arms or hands left at the sides"
+   "retry with the new drawing instructions (was blocked: bits of the arms or hands left at the sides)"
   ],
   "starter-black-tailored-wool-coat": [
-   "legs inside the coat"
+   "retry with the new drawing instructions (was blocked: legs inside the coat)"
   ],
   "starter-stone-mini-shift-dress": [
-   "ragged sides"
+   "retry with the new drawing instructions (was blocked: ragged sides)"
   ],
   "starter-mocha-mini-shift-dress": [
-   "bits of the arms or hands left at the sides"
+   "retry with the new drawing instructions (was blocked: bits of the arms or hands left at the sides)"
   ],
   "starter-cream-tailored-wool-coat": [
-   "ragged edge with holes"
+   "retry with the new drawing instructions (was blocked: ragged edge with holes)"
   ],
   "starter-black-cami-midi-dress": [
-   "bits of the arms or hands left at the sides"
+   "retry with the new drawing instructions (was blocked: bits of the arms or hands left at the sides)"
   ],
   "starter-camel-cami-midi-dress": [
-   "legs and hands in the picture"
+   "retry with the new drawing instructions (was blocked: legs and hands in the picture)"
   ],
   "starter-taupe-tailored-wool-coat": [
-   "a hand at the hem"
+   "retry with the new drawing instructions (was blocked: a hand at the hem)"
   ],
   "starter-chocolate-brown-cami-midi-dress": [
-   "legs below the hem"
+   "retry with the new drawing instructions (was blocked: legs below the hem)"
   ],
   "starter-grey-cami-midi-dress": [
-   "legs and bits of the arms"
+   "retry with the new drawing instructions (was blocked: legs and bits of the arms)"
   ],
   "starter-olive-tailored-wool-coat": [
-   "legs and a bag inside the coat"
+   "retry with the new drawing instructions (was blocked: legs and a bag inside the coat)"
   ]
- }
+ },
+ "blocked": {}
 }
