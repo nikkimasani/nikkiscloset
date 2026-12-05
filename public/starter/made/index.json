@@ -1,5 +1,5 @@
 {
- "version": 1796431923311,
+ "version": 1796459242641,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -43385,6 +43385,123 @@
     "#1a1604"
    ],
    "t": 1796431918457
+  },
+  "starter-navy-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 172,
+    "y": 318,
+    "w": 546,
+    "h": 1122
+   },
+   "v": 5,
+   "color": {
+    "hex": "#161838",
+    "name": "Navy"
+   },
+   "colors": [
+    "#161838",
+    "#0a0818"
+   ],
+   "t": 1796459211935
+  },
+  "starter-olive-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 164,
+    "y": 364,
+    "w": 568,
+    "h": 1132
+   },
+   "v": 5,
+   "color": {
+    "hex": "#656b39",
+    "name": "Olive"
+   },
+   "colors": [
+    "#656b39"
+   ],
+   "t": 1796459215537
+  },
+  "starter-chocolate-brown-leather-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 250,
+    "w": 640,
+    "h": 636
+   },
+   "v": 5,
+   "color": {
+    "hex": "#482c23",
+    "name": "Brown"
+   },
+   "colors": [
+    "#482c23",
+    "#685855",
+    "#0a0702"
+   ],
+   "t": 1796459218744
+  },
+  "starter-gold-square-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 200,
+    "y": 1534,
+    "w": 502,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#a97548",
+    "name": "Tan"
+   },
+   "colors": [
+    "#a97548",
+    "#775735",
+    "#b79757",
+    "#371a09",
+    "#e8d9a7"
+   ],
+   "t": 1796459222094
+  },
+  "starter-black-pointed-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 210,
+    "y": 1622,
+    "w": 468,
+    "h": 126
+   },
+   "v": 5,
+   "color": {
+    "hex": "#090907",
+    "name": "Black"
+   },
+   "colors": [
+    "#090907",
+    "#383534"
+   ],
+   "t": 1796459225853
+  },
+  "starter-chocolate-brown-pointed-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 224,
+    "y": 1612,
+    "w": 450,
+    "h": 134
+   },
+   "v": 5,
+   "color": {
+    "hex": "#46241b",
+    "name": "Brown"
+   },
+   "colors": [
+    "#46241b",
+    "#97744d"
+   ],
+   "t": 1796459228377
   }
  },
  "failed": {
@@ -43394,7 +43511,6 @@
   ],
   "starter-straw-beach-tote": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-structured-tote": [
@@ -43529,21 +43645,6 @@
   "starter-stone-ankle-strap-heels": [
    "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8d0d9cbc-0127-49fd-a8f5-398bb96a44b1)"
   ],
-  "starter-gold-square-toe-heels": [
-   "a loose piece of skin"
-  ],
-  "starter-black-pointed-flats": [
-   "only the toe caps"
-  ],
-  "starter-chocolate-brown-pointed-flats": [
-   "only the toe caps"
-  ],
-  "starter-navy-cami-midi-dress": [
-   "bits of the arms or hands left at the sides"
-  ],
-  "starter-olive-cami-midi-dress": [
-   "bits of the arms or hands left at the sides"
-  ],
   "starter-red-pointed-flats": [
    "only the toe caps"
   ],
@@ -43576,9 +43677,6 @@
   ],
   "starter-lavender-cami-midi-dress": [
    "trousers below the hem"
-  ],
-  "starter-chocolate-brown-leather-jacket": [
-   "a person in it (skin at the neckline)"
   ],
   "starter-blush-pink-top-handle-bag": [
    "broken cut-out (almost nothing left)"
