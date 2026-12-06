@@ -303,9 +303,28 @@ export function dollSVG({ pack, items, urls, hair = null, meta = null, fits = nu
       const { mx, my } = strands[0], pr = /coin|medallion/i.test(txt) ? 11 : /initial|letter/i.test(txt) ? 8 : 6;
       const charm = pend && !layered ? `<path d="M${num(mx)} ${num(my)}v${num(pr * 0.5)}" stroke="${shade(metal, 0.4)}" stroke-width="1.6"/>` + (/initial|letter/i.test(txt) ? `<text x="${num(mx)}" y="${num(my + pr * 2.2)}" text-anchor="middle" font-family="Georgia,serif" font-size="${num(pr * 2.2)}" font-weight="700" fill="${metal}" stroke="${shade(metal, 0.45)}" stroke-width="0.6">${(it.detail || '').match(/\b([A-Z])\b/)?.[1] || 'S'}</text>` : `<circle cx="${num(mx)}" cy="${num(my + pr * 0.5 + pr)}" r="${pr}" fill="${metal}" stroke="${shade(metal, 0.45)}" stroke-width="1.2"/><circle cx="${num(mx - pr * 0.3)}" cy="${num(my + pr * 0.5 + pr * 0.7)}" r="${num(pr * 0.35)}" fill="#fff8"/>`) : '';
       return strands.map((s) => s.line).join('') + charm; })() : '';
-    const pic = cuff || belt || chain || (hb ? band : pts.map(([px, py], k) => `<svg x="${num(px - r.anchor[0] * w)}" y="${num(py - r.anchor[1] * h)}" width="${num(w)}" height="${num(h)}" viewBox="${pair ? num(k * cw) : 0} 0 ${num(cw)} ${ih}" preserveAspectRatio="none" overflow="hidden"><image href="${href}" width="${iw}" height="${ih}"/></svg>`).join(''));
+    // sunglasses: drawn on her face, front on (product photos of sunglasses are often taken at an angle, which on her face sat askew over
+    // one eye): two lenses in the frame's colour and shape, a bridge, and the arms going back to her temples
+    const shades = r.draw === 'shades' && pts.length ? (() => {
+      const txt = `${it.name || ''} ${it.detail || ''}`, [ex, ey] = pts[0], gap = r.gap ?? 72, lw = (r.lw ?? 60) * (/oversized/i.test(txt) ? 1.15 : 1), lh = (r.lh ?? 40) * (/oversized/i.test(txt) ? 1.15 : 1);
+      const frame = /tortoise/i.test(txt) ? '#5a3418' : /white|ivory|cream/i.test(txt) ? '#f3efe7' : /gold/i.test(txt) ? '#c9a227' : /silver/i.test(txt) ? '#c6c9ce' : /brown|amber/i.test(txt) ? '#4a2c18' : it.color?.hex && !/black/i.test(txt) ? it.color.hex : '#151515';
+      const shape = /cat-?eye/i.test(txt) ? 'cat' : /round|oval/i.test(txt) ? 'oval' : 'square';
+      const lens = (side) => { const cx0 = ex + side * gap / 2, x0 = cx0 - lw / 2, x1 = cx0 + lw / 2, y0 = ey - lh * 0.45, y1 = ey + lh * 0.55, outer = side > 0 ? x1 : x0, inner = side > 0 ? x0 : x1;
+        if (shape === 'oval') return `<ellipse cx="${num(cx0)}" cy="${num(ey + lh * 0.05)}" rx="${num(lw / 2)}" ry="${num(lh / 2)}"/>`;
+        if (shape === 'cat') return `<path d="M${num(inner)} ${num(y0 + lh * 0.12)}L${num(outer + side * 6)} ${num(y0 - 6)}Q${num(outer + side * 2)} ${num(y1 - lh * 0.2)} ${num(cx0 + side * lw * 0.1)} ${num(y1)}Q${num(inner)} ${num(y1)} ${num(inner)} ${num(y0 + lh * 0.12)}Z"/>`;
+        return `<rect x="${num(x0)}" y="${num(y0)}" width="${num(lw)}" height="${num(lh)}" rx="${num(lh * 0.28)}"/>`; };
+      const lenses = lens(-1) + lens(1), tL = P.templeL || [ex - 66, ey], tR = P.templeR || [ex + 66, ey], top = ey - lh * 0.4;
+      return `<defs><linearGradient id="lens-${n}-${it.id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151515" stop-opacity="0.92"/><stop offset="1" stop-color="#3a3a3a" stop-opacity="0.82"/></linearGradient></defs>`
+        + `<path d="M${num(ex - gap / 2 - lw / 2)} ${num(top)}L${num(tL[0] - 2)} ${num(top - 2)}M${num(ex + gap / 2 + lw / 2)} ${num(top)}L${num(tR[0] + 2)} ${num(top - 2)}" stroke="${shade(frame, 0.2)}" stroke-width="4" stroke-linecap="round"/>`
+        + `<g fill="url(#lens-${n}-${it.id})" stroke="${frame}" stroke-width="6" stroke-linejoin="round">${lenses}</g>`
+        + `<path d="M${num(ex - gap / 2 + lw / 2 - 2)} ${num(top + 4)}Q${num(ex)} ${num(top - 4)} ${num(ex + gap / 2 - lw / 2 + 2)} ${num(top + 4)}" fill="none" stroke="${frame}" stroke-width="5" stroke-linecap="round"/>`
+        + `<g fill="none" stroke="#ffffff40" stroke-width="3" stroke-linecap="round"><path d="M${num(ex - gap / 2 - lw * 0.28)} ${num(ey - lh * 0.12)}l${num(lw * 0.18)} ${num(-lh * 0.12)}"/><path d="M${num(ex + gap / 2 - lw * 0.28)} ${num(ey - lh * 0.12)}l${num(lw * 0.18)} ${num(-lh * 0.12)}"/></g>`; })() : '';
+    // a photo: only its visible part is placed (the picture's empty margins would push a hat off her head); a pair (earrings) is split in two
+    const vb = pair ? null : { x: (m?.bx ?? 0) * iw, y: (m?.by ?? 0) * ih, w: (m?.bw ?? 1) * iw, h: (m?.bh ?? 1) * ih };
+    const pw = pair ? w : r.w ?? (r.h * vb.w) / vb.h, ph = pair ? h : r.squash ? pw * r.squash : r.h ?? (r.w * vb.h) / vb.w;
+    const pic = cuff || belt || chain || shades || (hb ? band : pts.map(([px, py], k) => `<svg x="${num(px - r.anchor[0] * pw)}" y="${num(py - r.anchor[1] * ph)}" width="${num(pw)}" height="${num(ph)}" viewBox="${pair ? `${num(k * cw)} 0 ${num(cw)} ${ih}` : `${num(vb.x)} ${num(vb.y)} ${num(vb.w)} ${num(vb.h)}`}" preserveAspectRatio="none" overflow="hidden"><image href="${href}" width="${iw}" height="${ih}"/></svg>`).join(''));
     const [cx, cy] = cuff ? r.c : belt ? [(strapPts[0][0] + strapPts[1][0]) / 2, (strapPts[0][1] + strapPts[1][1]) / 2] : chain ? [(chainPts[0][0] + chainPts[1][0]) / 2, chainPts[0][1] + 40] : pts[0];
-    return `<g class="gar acc${sel ? ' sel' : ''}" data-id="${it.id}" data-slot="${slot}"${cuff || belt || chain ? '' : ` filter="url(#gfx-${n})"`} transform="translate(${num(f.dx)} ${num(f.dy)}) rotate(${num(f.rot)} ${num(cx)} ${num(cy)}) translate(${num(cx)} ${num(cy)}) scale(${num(f.scale * 1000) / 1000}) translate(${-num(cx)} ${-num(cy)})">${pic}</g>`;
+    return `<g class="gar acc${sel ? ' sel' : ''}" data-id="${it.id}" data-slot="${slot}"${cuff || belt || chain || shades ? '' : ` filter="url(#gfx-${n})"`} transform="translate(${num(f.dx)} ${num(f.dy)}) rotate(${num(f.rot)} ${num(cx)} ${num(cy)}) translate(${num(cx)} ${num(cy)}) scale(${num(f.scale * 1000) / 1000}) translate(${-num(cx)} ${-num(cy)})">${pic}</g>`;
   };
   // A 2nd or 3rd layer of a kind worn several at once: a necklace hangs lower and a little wider than the one above it, a bracelet sits
   // further up her forearm, a second ring goes on her other hand.
@@ -344,15 +363,17 @@ export function dollSVG({ pack, items, urls, hair = null, meta = null, fits = nu
     }
     const bag = `<g class="gar acc bag${sel ? ' sel' : ''}" data-id="${it.id}" data-slot="${slot}" filter="url(#gfx-${n})">${strap}<g transform="translate(${num(f.dx)} ${num(f.dy)}) rotate(${num(f.rot)} ${num(cx)} ${num(cy)}) translate(${num(cx)} ${num(cy)}) scale(${num(sc * 1000) / 1000}) translate(${-num(cx)} ${-num(cy)})">${pic}</g></g>`;
     if (!underArm) return bag;
+    // a bag held in her hand: her hand (and cuff) is drawn again over the handles or the clutch, so her fingers close round it
+    if (HELD.includes(st)) return `${bag}<g clip-path="url(#handclip-${n})" pointer-events="none"><use href="#fig-${n}" clip-path="url(#armclip-${n})"/></g>`;
     // her arm (and its sleeve) hangs in front of the bag: the figure is drawn again over it, inside the arm's outline; the strap shows on
     // top of her shoulder and then goes behind the arm (a crossbody's strap stays in front across her chest)
     const top = R.strap === 'shoulderR' ? strapFront || `<g clip-path="url(#strapclip-${n})">${strap}</g>` : strap;
     return `${bag}<use href="#fig-${n}" clip-path="url(#armclip-${n})" pointer-events="none"/>${top}`;
   };
-  const bagIt = items.bag, underArm = !!(bagIt && pack.bagArm && ['shoulder', 'cross'].includes(bagStyle(bagIt)) && !fits?.get(bagIt.id));
+  const bagIt = items.bag, underArm = !!(bagIt && pack.bagArm && ['shoulder', 'cross', ...HELD].includes(bagStyle(bagIt)) && !fits?.get(bagIt.id));
   const shoeDef = shoeClip(pack, items, fits, masks, n);
   const clothes = (shoeDef ? `<defs>${shoeDef}</defs>` : '') + order.filter((k) => !(underArm && k === 'bag')).map((k) => (k === 'shoes' && shoeDef && items.shoes ? `<g clip-path="url(#shoeclip-${n})">${garment(k)}</g>` : garment(k) + (k === 'bottom' ? sleeves : ''))).join(''), bagLayer = underArm ? garment('bag') : '';
-  const armDefs = underArm ? `<clipPath id="armclip-${n}"><polygon points="${pack.bagArm.map(([x, y]) => `${x},${y}`).join(' ')}"/></clipPath><clipPath id="strapclip-${n}"><rect x="0" y="-200" width="${pack.size[0]}" height="${200 + (pack.points.armpitR?.[1] ?? 540)}"/></clipPath>` : '';
+  const armDefs = underArm ? `<clipPath id="armclip-${n}"><polygon points="${pack.bagArm.map(([x, y]) => `${x},${y}`).join(' ')}"/></clipPath><clipPath id="handclip-${n}"><rect x="0" y="${(pack.points.wristR?.[1] ?? 880) - 24}" width="${pack.size[0]}" height="${pack.size[1]}"/></clipPath><clipPath id="strapclip-${n}"><rect x="0" y="-200" width="${pack.size[0]}" height="${200 + (pack.points.armpitR?.[1] ?? 540)}"/></clipPath>` : '';
   const bodyMask = bodyCover(pack, items, fits, masks, n);
   const body = pack.files[pack.layers.body] ? `${bodyMask ? `<defs>${bodyMask}</defs>` : ''}<image class="basepic" href="${base || pack.files[pack.layers.body]}" x="0" y="0" width="${pack.size[0]}" height="${pack.size[1]}"${bodyMask ? ` mask="url(#bodycover-${n})"` : ''}/>` : '';
   let hairBack = '', hairFront = '', hairDefs = '';
@@ -407,6 +428,8 @@ export function bagStyle(it) {
 export const bagSize = (it) => (/\bmini\b/i.test(it.name || '') ? 0.8 : /\bsmall\b/i.test(it.name || '') ? 0.86 : 1);
 // Sizes are the bag's own width in base-picture pixels (her hips are about 430 across). 'at'/'off': the point the 'anchor' of the picture sits on;
 // or 'x'/'y': a point beside her hip. 'strap': the shoulder point the strap goes up to.
+/** Bags she holds in her hand rather than wears on her shoulder. */
+export const HELD = ['hand', 'tote', 'clutch'];
 export const BAG_RULES = {
   clutch: { w: 175, at: 'handR', off: [-8, -6], anchor: [0.5, 0.5] },
   hand: { w: 205, at: 'handR', off: [0, -34], anchor: [0.5, 0], maxH: 330 },
