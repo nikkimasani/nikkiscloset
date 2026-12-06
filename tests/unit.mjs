@@ -688,7 +688,7 @@ test('pieces made for the model: prompts, the key colour, cleaning a described p
   const { wearPrompt, cleanPiece, parseDescribe, describePrompt } = await import('../lib/ai.js');
   const { starterItem } = await import('../public/starter/items.js');
   const tee = starterItem('starter-black-fitted-tee'), maxi = starterItem('starter-champagne-satin-slip-maxi');
-  assert.match(wearPrompt(tee), /^This is a fashion figure whose body is painted flat green from the neck down, standing on a plain blue background\. Dress her in a black [^.]*\. Nothing else: no other clothing, and everything from the waist down \(no shorts, no trousers, no skirt\) stay bare green, with no marks\. Keep the green body/);
+  assert.match(wearPrompt(tee), /^This is a fashion figure whose body is painted flat green from the neck down, standing on a plain blue background\. Dress her in a black [^.]*\. Nothing else: no other clothing, and everything from the waist down \(no shorts, no trousers, no skirt\) stay bare green, painted flat green like the rest of her body, not skin-coloured, with no marks\. Keep the green body/);
   assert.match(wearPrompt(starterItem('starter-light-wash-wide-leg-jeans'), 'green', 'magenta'), /standing on a plain magenta background\. Dress her in light denim .*no top, no bra.* the magenta background exactly the same/);
   assert.match(wearPrompt(starterItem('starter-camel-wool-coat')), /Dress her in only a camel .*worn open\. Nothing else: .*no trousers/);
   assert.match(wearPrompt(tee, 'magenta'), /painted flat magenta/);
@@ -747,7 +747,7 @@ test('her bare foot shows only inside the shoes, and a sliver of hip outside tro
   const m = bodyCover(pack, { shoes: it('s'), bottom: it('t') }, fits, masks, 1);
   assert.match(m, /<mask id="bodycover-1"/);
   assert.equal((m.match(/<polygon /g) || []).length, 2, 'one outline per foot');
-  assert.ok(m.includes(`y="${config.points.ankleL[1]}"`), 'feet hidden below the ankle except inside the shoes');
+  assert.equal((m.match(/<rect x="[\d.]+" y="1600" width="[\d.]+" height="[\d.]+" fill="#000"\/>/g) || []).length, 2, 'each foot hidden from the top of its shoe down (these shoes start below the ankle), except inside the shoe');
   assert.ok(/<rect x="2\d\d" y="\d+" width="\d+(\.\d)?" height="5" fill="#000"\/>/.test(m), 'hip sliver outside the trousers hidden');
   assert.equal(bodyCover(pack, {}, fits, masks, 1), '', 'nothing worn: her body is untouched');
 });
@@ -928,4 +928,30 @@ test('shoe cut-out regions: ankle shoes start just above the ankle, cowboy boots
   assert.ok(cowboy < ankle - 50 && cowboy > knee, `mid-calf (${knee} < ${cowboy} < ${ankle - 50})`);
   assert.equal(y0('Tan boots', 'western mid-calf boots'), cowboy);
   assert.equal(y0('Black over-the-knee boots'), knee - 40);
+});
+
+test('worn prompt: strapless tops say no straps, pumps cover the whole foot, coats keep the legs bare, nothing is skin-coloured', async () => {
+  const { wearPrompt } = await import('../lib/ai.js'), { starterItem } = await import('../public/starter/items.js');
+  const tube = wearPrompt(starterItem('starter-black-tube-top'));
+  assert.match(tube, /strapless: no straps and no sleeves/); assert.match(tube, /not skin-coloured/);
+  assert.doesNotMatch(wearPrompt(starterItem('starter-camel-wool-coat')), /strapless/);
+  assert.match(wearPrompt(starterItem('starter-camel-wool-coat')), /her legs all the way down/);
+  assert.match(wearPrompt({ name: 'Nude kitten heels', type: 'shoes', colors: ['nude'], detail: 'pointed-toe kitten heel pumps' }), /covers her whole foot from the toes to the heel/);
+  assert.doesNotMatch(wearPrompt({ name: 'White running sneakers', type: 'shoes', colors: ['white'], detail: 'lace-up running sneakers' }), /whole foot/);
+  for (const p of [tube, wearPrompt(starterItem('starter-camel-wool-coat'))]) assert.doesNotMatch(p, /mannequin|dress form|\bslip\b/i);
+});
+
+test('pin stand-ins: a halter bodysuit for a halter one (not long-sleeve), pointed heels for pointed (not square-toe mules), leather for leather', async () => {
+  const { recipeScore } = await import('../public/js/stylist.js');
+  const blk = { hex: '#121212' }, it = (id, name, type) => ({ id, starterId: `starter-${id}`, name, type, color: blk });
+  const halter = { name: 'Black halter bodysuit', type: 'bodysuits', colors: ['black'], detail: 'halter neck, fitted' };
+  assert.ok(recipeScore(it('black-halter-bodysuit', 'Black halter bodysuit', 'bodysuits'), halter) > recipeScore(it('black-long-sleeve-wrap-bodysuit', 'Black long-sleeve wrap bodysuit', 'bodysuits'), halter) + 15);
+  const heels = { name: 'Black pointed-toe heels', type: 'shoes', colors: ['black'], detail: 'pointed toe, stiletto heel' };
+  assert.ok(recipeScore(it('black-slingback-heels', 'Black slingback heels', 'shoes'), heels) > recipeScore(it('black-square-toe-mules', 'Black square-toe mules', 'shoes'), heels) + 10);
+  const skirt = { name: 'Black leather midi skirt', type: 'skirts', colors: ['black'], detail: 'high waisted, midi length' };
+  assert.ok(recipeScore(it('black-leather-midi-skirt', 'Black leather midi skirt', 'skirts'), skirt) > recipeScore(it('black-linen-midi-skirt', 'Black linen midi skirt', 'skirts'), skirt) + 15);
+  const shirt = { name: 'Black button-down shirt', type: 'tops', colors: ['black'], detail: 'collared, long sleeves' };
+  assert.ok(recipeScore(it('black-button-down-shirt', 'Black button-down shirt', 'tops'), shirt) > recipeScore(it('black-long-sleeve-workout-top', 'Black long-sleeve workout top', 'tops'), shirt) + 20);
+  const tan = { name: 'Tan heeled sandals', type: 'shoes', colors: ['tan'], detail: 'strappy, block heel' }, near = { hex: '#c08a6a' };
+  assert.ok(recipeScore({ ...it('tan-strappy-heeled-sandals', 'Tan strappy heeled sandals', 'shoes'), color: near }, tan) > recipeScore({ ...it('blush-pink-strappy-heeled-sandals', 'Blush pink strappy heeled sandals', 'shoes'), color: near }, tan), 'the name says tan');
 });

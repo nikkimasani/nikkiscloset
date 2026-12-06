@@ -1,6 +1,6 @@
-6 made this run · 2314 of 3152 in the wardrobe · 52 failed · stopped: today's share of the free Cloudflare allowance is used (8884 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+52 made this run · 2337 of 3152 in the wardrobe · 40 failed · stopped: today's share of the free Cloudflare allowance is used (8867 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-straw-beach-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
+starter-straw-beach-tote: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-gold-sequin-cami: taken out on review: cut out in shreds, twice
 starter-floral-corset-top: taken out on review: torn and off colours, twice
@@ -39,15 +39,3 @@ starter-silver-shoulder-bag: more than the item in the picture (text, a hanger o
 starter-blush-pink-silk-scarf: more than the item in the picture (text, a hanger or a prop?); skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-olive-silk-scarf: colour doesn’t look olive
 starter-stone-ankle-strap-heels: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8d0d9cbc-0127-49fd-a8f5-398bb96a44b1)
-starter-red-pointed-flats: only the toe caps
-starter-leopard-pointed-flats: only the toe caps
-starter-burgundy-cami-midi-dress: bits of the arms or hands left at the sides
-starter-sage-green-cami-midi-dress: bits of the arms or hands left at the sides
-starter-stone-pointed-flats: only the toe caps
-starter-blush-pink-cami-midi-dress: a person in it (arms, shoulders and legs)
-starter-chocolate-brown-silk-scarf: broken cut-out (strips)
-starter-red-cami-midi-dress: bits of the arms or hands left at the sides
-starter-silver-ankle-strap-heels: broken cut-out (only the straps)
-starter-emerald-green-cami-midi-dress: bits of the arms or hands left at the sides
-starter-lavender-cami-midi-dress: trousers below the hem
-starter-blush-pink-top-handle-bag: broken cut-out (almost nothing left)
