@@ -1,5 +1,5 @@
 {
- "version": 1796513989660,
+ "version": 1796520432225,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -42888,6 +42888,187 @@
     "#1a1604"
    ],
    "t": 1796431918457
+  },
+  "starter-chocolate-brown-leather-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 250,
+    "w": 640,
+    "h": 636
+   },
+   "v": 5,
+   "color": {
+    "hex": "#482c23",
+    "name": "Brown"
+   },
+   "colors": [
+    "#482c23",
+    "#685855",
+    "#0a0702"
+   ],
+   "t": 1796459218744
+  },
+  "starter-white-denim-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 118,
+    "y": 254,
+    "w": 656,
+    "h": 632
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f4f5f6",
+    "name": "White"
+   },
+   "colors": [
+    "#f4f5f6",
+    "#b7b7b8"
+   ],
+   "t": 1796518064300
+  },
+  "starter-dark-wash-denim-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 242,
+    "w": 646,
+    "h": 644
+   },
+   "v": 5,
+   "color": {
+    "hex": "#252946",
+    "name": "Navy"
+   },
+   "colors": [
+    "#252946",
+    "#060819",
+    "#565869"
+   ],
+   "t": 1796518119354
+  },
+  "starter-tan-wide-belt": {
+   "kind": "photo",
+   "color": {
+    "hex": "#ca6725",
+    "name": "Orange"
+   },
+   "colors": [
+    "#ca6725",
+    "#f7d687",
+    "#db8b55",
+    "#96692a",
+    "#591403"
+   ],
+   "t": 1796518153151
+  },
+  "starter-sage-green-baby-tee": {
+   "kind": "worn",
+   "box": {
+    "x": 200,
+    "y": 282,
+    "w": 496,
+    "h": 410
+   },
+   "v": 5,
+   "color": {
+    "hex": "#acc2a4",
+    "name": "Sage"
+   },
+   "colors": [
+    "#acc2a4",
+    "#788867"
+   ],
+   "t": 1796518160055
+  },
+  "starter-cream-denim-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 116,
+    "y": 238,
+    "w": 666,
+    "h": 648
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f4eadb",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f4eadb",
+    "#c8b8a8"
+   ],
+   "t": 1796518172349
+  },
+  "starter-cream-tweed-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 110,
+    "y": 244,
+    "w": 680,
+    "h": 638
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f6f3e5",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f6f3e5",
+    "#cac5b8"
+   ],
+   "t": 1796520432225
+  },
+  "starter-black-tweed-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 98,
+    "y": 250,
+    "w": 692,
+    "h": 662
+   },
+   "v": 5,
+   "color": {
+    "hex": "#0c0c0a",
+    "name": "Black"
+   },
+   "colors": [
+    "#0c0c0a"
+   ],
+   "t": 1796520432225
+  },
+  "starter-white-block-heel-sandals": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1534,
+    "w": 482,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e9e9e9",
+    "name": "White"
+   },
+   "colors": [
+    "#e9e9e9",
+    "#8893a7",
+    "#b7bbc4"
+   ],
+   "t": 1796518276595
+  },
+  "starter-light-blue-top-handle-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#bad6ea",
+    "name": "Light Blue"
+   },
+   "colors": [
+    "#bad6ea",
+    "#8aa6b9"
+   ],
+   "t": 1796518410039
   }
  },
  "failed": {
@@ -42897,12 +43078,10 @@
   ],
   "starter-straw-beach-tote": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-structured-tote": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-gold-sequin-cami": [
@@ -42923,21 +43102,16 @@
   "starter-tan-scoop-bodysuit": [
    "retry with the new drawing instructions (was blocked: pale arms kept with the piece, twice)"
   ],
-  "starter-taupe-quilted-chain-bag": [
-   "a light piece on a form: the form could not be removed automatically"
-  ],
   "starter-dainty-gold-necklace": [
    "item is missing or tiny"
   ],
-  "starter-gold-chain-necklace": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
   "starter-tan-straw-top-handle-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-silver-link-watch": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-clear-pointed-heels": [
@@ -42955,15 +43129,14 @@
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-tan-wide-belt": [
-   "skin-coloured areas (a person or a body form?)"
-  ],
   "starter-beige-silk-scarf": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-silver-mini-chain-bag": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-black-satin-pajama-shirt": [
@@ -42983,9 +43156,7 @@
    "it added shorts or trousers to the top"
   ],
   "starter-woven-straw-tote": [
-   "item is missing or tiny",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "colour doesn’t look straw"
   ],
   "starter-beige-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
@@ -42994,28 +43165,17 @@
   "starter-tan-waist-belt": [
    "retry with the new drawing instructions (was blocked: the whole coat around the belt (can not be separated))"
   ],
-  "starter-brown-leather-strap-watch": [
-   "a white or grey body shape (a dress form?)"
-  ],
   "starter-leopard-silk-scarf": [
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-straw-sun-hat": [
-   "item is missing or tiny",
-   "colour doesn’t look straw"
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-shoulder-bag": [
    "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
+   "skin-coloured areas (a person or a body form?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-olive-shoulder-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-cream-pointed-flats": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (3cf62e2c-3181-4fdf-8fa0-b0dbe3e1028c)"
   ],
   "starter-silver-shoulder-bag": [
    "more than the item in the picture (text, a hanger or a prop?)"
@@ -43023,68 +43183,21 @@
   "starter-blush-pink-silk-scarf": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-olive-silk-scarf": [
-   "colour doesn’t look olive"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-stone-ankle-strap-heels": [
    "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8d0d9cbc-0127-49fd-a8f5-398bb96a44b1)"
   ],
-  "starter-gold-square-toe-heels": [
-   "a loose piece of skin"
-  ],
-  "starter-black-pointed-flats": [
-   "only the toe caps"
-  ],
-  "starter-chocolate-brown-pointed-flats": [
-   "only the toe caps"
-  ],
-  "starter-navy-cami-midi-dress": [
-   "bits of the arms or hands left at the sides"
-  ],
-  "starter-olive-cami-midi-dress": [
-   "bits of the arms or hands left at the sides"
-  ],
-  "starter-red-pointed-flats": [
-   "only the toe caps"
-  ],
-  "starter-leopard-pointed-flats": [
-   "only the toe caps"
-  ],
-  "starter-burgundy-cami-midi-dress": [
-   "bits of the arms or hands left at the sides"
-  ],
-  "starter-sage-green-cami-midi-dress": [
-   "bits of the arms or hands left at the sides"
-  ],
-  "starter-stone-pointed-flats": [
-   "only the toe caps"
-  ],
-  "starter-blush-pink-cami-midi-dress": [
-   "a person in it (arms, shoulders and legs)"
-  ],
   "starter-chocolate-brown-silk-scarf": [
-   "broken cut-out (strips)"
-  ],
-  "starter-red-cami-midi-dress": [
-   "bits of the arms or hands left at the sides"
-  ],
-  "starter-silver-ankle-strap-heels": [
-   "broken cut-out (only the straps)"
-  ],
-  "starter-emerald-green-cami-midi-dress": [
-   "bits of the arms or hands left at the sides"
-  ],
-  "starter-lavender-cami-midi-dress": [
-   "trousers below the hem"
-  ],
-  "starter-chocolate-brown-leather-jacket": [
-   "a person in it (skin at the neckline)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-blush-pink-top-handle-bag": [
-   "broken cut-out (almost nothing left)"
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-black-strapless-tube-top": [
    "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
@@ -43923,81 +44036,171 @@
   "starter-olive-tailored-wool-coat": [
    "retry with the new drawing instructions (was blocked: legs and a bag inside the coat)"
   ],
-  "starter-black-patent-pumps": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
-  ],
-  "starter-black-velvet-pumps": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
-  ],
-  "starter-burgundy-ballet-flats": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
-  ],
   "starter-burgundy-mary-janes": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (fb45822e-774b-48d1-bd6d-be453d2302c2)"
   ],
-  "starter-burgundy-pointed-pumps": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  "starter-chocolate-brown-leather-belt": [
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
-  "starter-burgundy-slingback-heels": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  "starter-mocha-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
   ],
-  "starter-cream-ballet-flats": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  "starter-rust-cami-midi-dress": [
+   "arm bits and holes"
   ],
-  "starter-cream-kitten-heels": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  "starter-white-halter-midi-dress": [
+   "arms in the picture"
   ],
-  "starter-cream-mules": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  "starter-cream-halter-midi-dress": [
+   "arms in the picture"
   ],
-  "starter-cream-pointed-pumps": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  "starter-beige-halter-midi-dress": [
+   "arms in the picture"
   ],
-  "starter-gold-ballet-flats": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  "starter-camel-halter-midi-dress": [
+   "arms in the picture"
   ],
-  "starter-pink-pointed-toe-pumps": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  "starter-chocolate-brown-halter-midi-dress": [
+   "arms in the picture"
   ],
-  "starter-red-ballet-flats": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  "starter-grey-halter-midi-dress": [
+   "arms in the picture"
   ],
-  "starter-silver-pointed-pumps": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
+  "starter-navy-tweed-jacket": [
+   "drawn without sleeves"
   ],
-  "starter-white-pointed-pumps": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
-  ],
-  "starter-white-block-heel-sandals": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
-  ],
-  "starter-tan-pointed-pumps": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
-  ],
-  "starter-black-mules": [
-   "only the toe caps or straps came out (taken out on review, Dec 5)"
-  ],
-  "starter-white-mock-neck-bodysuit": [
-   "skin left in the picture (taken out on review, Dec 5)"
-  ],
-  "starter-camel-off-shoulder-sweater": [
-   "skin left in the picture (taken out on review, Dec 5)"
-  ],
-  "starter-camel-quarter-zip-sweater": [
-   "skin left in the picture (taken out on review, Dec 5)"
-  ],
-  "starter-sage-green-baby-tee": [
-   "skin left in the picture (taken out on review, Dec 5)"
-  ],
-  "starter-emerald-green-long-sleeve-scoop-bodysuit": [
-   "see-through mesh across the middle (taken out on review, Dec 5)"
-  ],
-  "starter-camel-high-neck-tank": [
-   "a large flap of arm left at the side (taken out on review, Dec 5)"
-  ],
-  "starter-champagne-satin-cami": [
-   "a flap of arm left at the side (taken out on review, Dec 5)"
+  "starter-pink-tweed-jacket": [
+   "drawn without sleeves"
   ]
  },
- "blocked": {}
+ "blocked": {
+  "starter-black-mules": [
+   "only the toe caps"
+  ],
+  "starter-black-patent-pumps": [
+   "only the toe caps"
+  ],
+  "starter-black-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-black-velvet-pumps": [
+   "only the toe caps"
+  ],
+  "starter-burgundy-ballet-flats": [
+   "only the toe caps"
+  ],
+  "starter-burgundy-pointed-pumps": [
+   "only the toe caps"
+  ],
+  "starter-burgundy-slingback-heels": [
+   "only the toe caps"
+  ],
+  "starter-chocolate-brown-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-cream-ballet-flats": [
+   "only the toe caps"
+  ],
+  "starter-cream-kitten-heels": [
+   "only the toe caps"
+  ],
+  "starter-cream-mules": [
+   "only the toe caps"
+  ],
+  "starter-cream-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-cream-pointed-pumps": [
+   "only the toe caps"
+  ],
+  "starter-gold-ballet-flats": [
+   "only the toe caps"
+  ],
+  "starter-gold-square-toe-heels": [
+   "only the toe caps"
+  ],
+  "starter-leopard-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-pink-pointed-toe-pumps": [
+   "only the toe caps"
+  ],
+  "starter-red-ballet-flats": [
+   "only the toe caps"
+  ],
+  "starter-red-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-silver-ankle-strap-heels": [
+   "only the toe caps"
+  ],
+  "starter-silver-pointed-pumps": [
+   "only the toe caps"
+  ],
+  "starter-stone-pointed-flats": [
+   "only the toe caps"
+  ],
+  "starter-tan-pointed-pumps": [
+   "only the toe caps"
+  ],
+  "starter-white-pointed-pumps": [
+   "only the toe caps"
+  ],
+  "starter-navy-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-olive-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-burgundy-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-sage-green-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-emerald-green-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-lavender-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-blush-pink-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-red-cami-midi-dress": [
+   "bits of the arms or hands left at the sides"
+  ],
+  "starter-champagne-satin-cami": [
+   "flaps of skin at the armholes"
+  ],
+  "starter-white-mock-neck-bodysuit": [
+   "a person in it"
+  ],
+  "starter-camel-off-shoulder-sweater": [
+   "skin in the picture"
+  ],
+  "starter-camel-quarter-zip-sweater": [
+   "skin in the picture"
+  ],
+  "starter-camel-high-neck-tank": [
+   "flaps of skin at the armholes"
+  ],
+  "starter-gold-chain-necklace": [
+   "a backdrop disc"
+  ],
+  "starter-brown-leather-strap-watch": [
+   "only the watch face"
+  ],
+  "starter-taupe-quilted-chain-bag": [
+   "grey backdrop"
+  ],
+  "starter-olive-shoulder-bag": [
+   "broken cut-out"
+  ],
+  "starter-emerald-green-long-sleeve-scoop-bodysuit": [
+   "a body painted green"
+  ]
+ }
 }
