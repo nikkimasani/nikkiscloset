@@ -287,15 +287,32 @@ export function dollSVG({ pack, items, urls, hair = null, meta = null, fits = nu
         + `<rect x="${num(mx - bw / 2)}" y="${num(my - bh / 2)}" width="${num(bw)}" height="${num(bh)}" rx="${num(bh * 0.18)}" fill="none" stroke="${shade(metal, 0.4)}" stroke-width="${num(frame + 1.5)}"/>`
         + `<rect x="${num(mx - bw / 2)}" y="${num(my - bh / 2)}" width="${num(bw)}" height="${num(bh)}" rx="${num(bh * 0.18)}" fill="none" stroke="${metal}" stroke-width="${num(frame)}"/>`
         + `<path d="M${num(mx)} ${num(my - bh * 0.3)}V${num(my + bh * 0.3)}" stroke="${metal}" stroke-width="${num(frame * 0.8)}" stroke-linecap="round"/>`; })() : '';
-    const pic = cuff || belt || (hb ? band : pts.map(([px, py], k) => `<svg x="${num(px - r.anchor[0] * w)}" y="${num(py - r.anchor[1] * h)}" width="${num(w)}" height="${num(h)}" viewBox="${pair ? num(k * cw) : 0} 0 ${num(cw)} ${ih}" preserveAspectRatio="none" overflow="hidden"><image href="${href}" width="${iw}" height="${ih}"/></svg>`).join(''));
-    const [cx, cy] = cuff ? r.c : belt ? [(strapPts[0][0] + strapPts[1][0]) / 2, (strapPts[0][1] + strapPts[1][1]) / 2] : pts[0];
-    return `<g class="gar acc${sel ? ' sel' : ''}" data-id="${it.id}" data-slot="${slot}"${cuff || belt ? '' : ` filter="url(#gfx-${n})"`} transform="translate(${num(f.dx)} ${num(f.dy)}) rotate(${num(f.rot)} ${num(cx)} ${num(cy)}) translate(${num(cx)} ${num(cy)}) scale(${num(f.scale * 1000) / 1000}) translate(${-num(cx)} ${-num(cy)})">${pic}</g>`;
+    // a necklace: drawn hanging round her neck (a product photo of a necklace is a flat loop or a coil, which on her chest read as a disc):
+    // a chain in its metal (pearls as beads), a choker close round the neck, layered strands, and a pendant, coin or letter at the front
+    const chainPts = r.draw === 'chain' && r.from ? r.from.map((k) => P[k]).filter(Boolean) : [];
+    const chain = chainPts.length === 2 ? (() => {
+      const txt = `${it.name || ''} ${it.detail || ''}`, pearl = /pearl/i.test(txt), metal = pearl ? '#efe9dc' : /rose gold/i.test(txt) ? '#d4a08a' : /silver|steel|chrome|white gold/i.test(txt) ? '#c6c9ce' : /gold/i.test(txt) ? '#d4a93a' : it.color?.hex || '#d4a93a';
+      const choker = /choker|collar/i.test(txt), layered = /layer|stack|multi/i.test(txt), pend = /pendant|coin|medallion|locket|initial|letter|charm|cross|heart|drop/i.test(txt), long = /long|lariat|initial|pendant|coin|medallion|locket/i.test(txt);
+      const [[lx, ly], [rx, ry]] = chainPts, inset = choker ? 10 : 0, depth = (choker ? 14 : long ? 92 : 56) + (r.k || 0) * 30, t = pearl ? (choker ? 7 : 6) : choker ? 6 : /chunky|thick|curb|cuban|link/i.test(txt) ? 4.2 : 2.4;
+      const strand = (dy, i) => { const x0 = lx + inset - i * 3, x1 = rx - inset + i * 3, y0 = ly + i * 2, mx = (x0 + x1) / 2, my = Math.max(ly, ry) + dy;
+        const d = `M${num(x0)} ${num(y0)}C${num(x0 + 4)} ${num(my - dy * 0.15)} ${num(mx - (x1 - x0) * 0.22)} ${num(my)} ${num(mx)} ${num(my)}S${num(x1 - 4)} ${num(my - dy * 0.15)} ${num(x1)} ${num(y0)}`;
+        const line = pearl ? `<path d="${d}" fill="none" stroke="${shade(metal, 0.5)}" stroke-width="${t + 1}" stroke-linecap="round" stroke-dasharray="0.1 ${t + 1.2}"/><path d="${d}" fill="none" stroke="${metal}" stroke-width="${t}" stroke-linecap="round" stroke-dasharray="0.1 ${t + 2.2}"/>`
+          : `<path d="${d}" transform="translate(0 1)" fill="none" stroke="#00000030" stroke-width="${t + 1.5}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${shade(metal, 0.4)}" stroke-width="${t + 0.8}" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${metal}" stroke-width="${t}" stroke-linecap="round"${t > 3 ? ` stroke-dasharray="${num(t * 1.1)} ${num(t * 0.35)}"` : ''}/>`;
+        return { line, mx, my }; };
+      const strands = (layered ? [0, 34, 70] : [0]).map((dy, i) => strand(depth + dy, i));
+      const { mx, my } = strands[0], pr = /coin|medallion/i.test(txt) ? 11 : /initial|letter/i.test(txt) ? 8 : 6;
+      const charm = pend && !layered ? `<path d="M${num(mx)} ${num(my)}v${num(pr * 0.5)}" stroke="${shade(metal, 0.4)}" stroke-width="1.6"/>` + (/initial|letter/i.test(txt) ? `<text x="${num(mx)}" y="${num(my + pr * 2.2)}" text-anchor="middle" font-family="Georgia,serif" font-size="${num(pr * 2.2)}" font-weight="700" fill="${metal}" stroke="${shade(metal, 0.45)}" stroke-width="0.6">${(it.detail || '').match(/\b([A-Z])\b/)?.[1] || 'S'}</text>` : `<circle cx="${num(mx)}" cy="${num(my + pr * 0.5 + pr)}" r="${pr}" fill="${metal}" stroke="${shade(metal, 0.45)}" stroke-width="1.2"/><circle cx="${num(mx - pr * 0.3)}" cy="${num(my + pr * 0.5 + pr * 0.7)}" r="${num(pr * 0.35)}" fill="#fff8"/>`) : '';
+      return strands.map((s) => s.line).join('') + charm; })() : '';
+    const pic = cuff || belt || chain || (hb ? band : pts.map(([px, py], k) => `<svg x="${num(px - r.anchor[0] * w)}" y="${num(py - r.anchor[1] * h)}" width="${num(w)}" height="${num(h)}" viewBox="${pair ? num(k * cw) : 0} 0 ${num(cw)} ${ih}" preserveAspectRatio="none" overflow="hidden"><image href="${href}" width="${iw}" height="${ih}"/></svg>`).join(''));
+    const [cx, cy] = cuff ? r.c : belt ? [(strapPts[0][0] + strapPts[1][0]) / 2, (strapPts[0][1] + strapPts[1][1]) / 2] : chain ? [(chainPts[0][0] + chainPts[1][0]) / 2, chainPts[0][1] + 40] : pts[0];
+    return `<g class="gar acc${sel ? ' sel' : ''}" data-id="${it.id}" data-slot="${slot}"${cuff || belt || chain ? '' : ` filter="url(#gfx-${n})"`} transform="translate(${num(f.dx)} ${num(f.dy)}) rotate(${num(f.rot)} ${num(cx)} ${num(cy)}) translate(${num(cx)} ${num(cy)}) scale(${num(f.scale * 1000) / 1000}) translate(${-num(cx)} ${-num(cy)})">${pic}</g>`;
   };
   // A 2nd or 3rd layer of a kind worn several at once: a necklace hangs lower and a little wider than the one above it, a bracelet sits
   // further up her forearm, a second ring goes on her other hand.
   const layered = (r, k) => {
     if (!k) return r;
     if (r.draw === 'cuff' && r.c) { const a = ((r.angle || 0) * Math.PI) / 180, s = ((r.t || 6) + 5) * k; return { ...r, c: [r.c[0] + Math.sin(a) * s, r.c[1] - Math.cos(a) * s], w: r.w * (1 + 0.06 * k) }; }
+    if (r.draw === 'chain') return { ...r, k };
     if (r.at === 'necklace') return { ...r, off: [(r.off || [0, 0])[0], (r.off || [0, 0])[1] + 24 * k], ...(r.w ? { w: r.w * (1 + 0.06 * k) } : {}) };
     if (r.at === 'handR' && pack.points.handL) return { ...r, at: 'handL' };
     return r;

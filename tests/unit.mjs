@@ -327,11 +327,25 @@ test('a belt is drawn as a strap with a buckle: a trouser belt at the waistband,
 test('a 2nd necklace hangs lower, a 2nd bracelet sits up the forearm, a 2nd ring goes on the other hand', () => {
   const u = new Map([['a', 'blob:a'], ['b', 'blob:b']]), meta = new Map([['a', { iw: 100, ih: 100 }], ['b', { iw: 100, ih: 100 }]]);
   const ys = (kind) => { const svg = dollSVG({ pack, items: { 'acc:neck': mkItem('a', 'accessories', { acc: kind }), 'acc:neck~2': mkItem('b', 'accessories', { acc: kind }) }, urls: u, meta }); return ['a', 'b'].map((id) => +svg.slice(svg.indexOf(`data-id="${id}"`)).match(/<svg x="[-\d.]+" y="([-\d.]+)"/)[1]); };
-  const [y1, y2] = ys('necklace'); assert.ok(y2 > y1 + 20, `lower (${y1} → ${y2})`);
+  const [y1, y2] = ys('scarf'); assert.ok(y2 > y1 + 20, `a 2nd scarf lower (${y1} → ${y2})`);
+  const two = dollSVG({ pack, items: { 'acc:neck': mkItem('a', 'accessories', { acc: 'necklace', name: 'Gold chain necklace' }), 'acc:neck~2': mkItem('b', 'accessories', { acc: 'necklace', name: 'Gold pendant necklace' }) }, urls: u, meta });
+  const low = (id) => +two.slice(two.indexOf(`data-id="${id}"`)).match(/<path d="M[-\d.]+ [-\d.]+C[-\d.]+ [-\d.]+ [-\d.]+ [-\d.]+ [-\d.]+ ([-\d.]+)S/)[1];
+  assert.ok(low('b') > low('a') + 20, `a 2nd necklace hangs lower (${low('a')} → ${low('b')})`);
   const cuffs = dollSVG({ pack, items: { 'acc:bracelet': mkItem('a', 'accessories', { acc: 'bracelet' }), 'acc:bracelet~2': mkItem('b', 'accessories', { acc: 'bracelet' }) }, urls: u, meta });
   const cy = [...cuffs.matchAll(/<g transform="translate\(([\d.]+) ([\d.]+)\) rotate/g)].map((m) => +m[2]); assert.equal(cy.length, 2); assert.ok(cy[1] < cy[0] - 5, 'further up her arm');
   const rings = dollSVG({ pack, items: { 'acc:rings': mkItem('a', 'accessories', { acc: 'rings' }), 'acc:rings~2': mkItem('b', 'accessories', { acc: 'rings' }) }, urls: u, meta });
   const rx = ['a', 'b'].map((id) => +rings.slice(rings.indexOf(`data-id="${id}"`)).match(/<svg x="([-\d.]+)"/)[1]); assert.ok(rx[1] < rx[0] - 300, 'the other hand');
+});
+test('a necklace is drawn hanging round her neck (not its flat product photo): a chain in its metal, a choker high, a coin pendant at the front, pearls as beads', () => {
+  const svgOf = (name, detail = '') => dollSVG({ pack, items: { 'acc:neck': mkItem('n', 'accessories', { acc: 'necklace', name, detail }) }, urls: new Map([['n', 'blob:n']]) });
+  const part = (svg) => svg.slice(svg.indexOf('data-id="n"'));
+  const coin = part(svgOf('Gold coin necklace', 'gold chain necklace with a coin pendant'));
+  assert.ok(!/<image /.test(coin.split('</g>')[0]), 'not the coiled photo'); assert.match(coin, /stroke="#d4a93a"/); assert.match(coin, /<circle /, 'a coin');
+  const depth = (svg) => +part(svg).match(/C[-\d.]+ [-\d.]+ [-\d.]+ [-\d.]+ [-\d.]+ ([-\d.]+)S/)[1];
+  assert.ok(depth(svgOf('Gold choker necklace', 'gold collar choker necklace')) < depth(svgOf('Gold chain necklace', 'gold link chain necklace')) - 25, 'a choker sits high');
+  assert.match(part(svgOf('Pearl necklace', 'single strand pearl necklace')), /stroke-dasharray="0.1 /, 'pearls');
+  assert.equal((part(svgOf('Gold layered necklace', 'three layered fine gold chain necklaces')).match(/stroke="#d4a93a"/g) || []).length, 3, 'three strands');
+  assert.match(part(svgOf('Silver chain necklace', 'silver link chain necklace')), /stroke="#c6c9ce"/);
 });
 test('several accessories are drawn together, each on its own body point', () => {
   const u = new Map([['e', 'blob:e'], ['w', 'blob:w'], ['s', 'blob:s']]), meta = new Map([['e', { iw: 200, ih: 100 }], ['w', { iw: 100, ih: 100 }], ['s', { iw: 300, ih: 100 }]]);
