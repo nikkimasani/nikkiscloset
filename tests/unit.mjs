@@ -919,6 +919,15 @@ test('the wardrobe list: a clash with main joins both sides instead of throwing 
   assert.deepEqual(result.blocked, { x: 'twice' });
 });
 
+test('the wardrobe list: an entry one side took off the failed or blocked list stays off', () => {
+  const base = { pieces: {}, failed: { r: ['old'] }, blocked: { r: 'twice', k: 'twice' } };
+  const ours = { pieces: {}, failed: { r: ['old'] }, blocked: { r: 'twice', k: 'twice', z: 'new' } };   // the branch still has the old lists
+  const theirs = { pieces: {}, failed: { r: ['retry with the new drawing instructions'] }, blocked: { k: 'twice' } }; // main unblocked r
+  const { result } = mergeIndex(base, ours, theirs);
+  assert.deepEqual(result.blocked, { k: 'twice', z: 'new' });
+  assert.ok(result.failed.r, 'r stays on the failed list');
+});
+
 test('shoe cut-out regions: ankle shoes start just above the ankle, cowboy boots at mid-calf, knee boots at the knee', async () => {
   const { regionFor } = await import('../public/js/wear.js');
   const P = config.points, ankle = Math.min(P.ankleL[1], P.ankleR[1]), knee = Math.min(P.kneeL[1], P.kneeR[1]);
