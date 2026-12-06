@@ -1,5 +1,5 @@
 {
- "version": 1796520432225,
+ "version": 1796544659938,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -43069,6 +43069,147 @@
     "#8aa6b9"
    ],
    "t": 1796518410039
+  },
+  "starter-clear-pointed-toe-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 226,
+    "y": 1542,
+    "w": 444,
+    "h": 204
+   },
+   "v": 5,
+   "color": {
+    "hex": "#998779",
+    "name": "Grey"
+   },
+   "colors": [
+    "#998779",
+    "#767b96",
+    "#a7abc7",
+    "#889498",
+    "#d5d8e6"
+   ],
+   "t": 1796544624491
+  },
+  "starter-cream-knit-midi-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 242,
+    "y": 660,
+    "w": 436,
+    "h": 678
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f3f2da",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f3f2da",
+    "#c8c3ab"
+   ],
+   "t": 1796544643909
+  },
+  "starter-champagne-satin-slip-maxi": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 386,
+    "w": 484,
+    "h": 1320
+   },
+   "v": 5,
+   "color": {
+    "hex": "#ba9a83",
+    "name": "Camel"
+   },
+   "colors": [
+    "#ba9a83",
+    "#faf6e9",
+    "#d9c9b7",
+    "#886757"
+   ],
+   "t": 1796544647085
+  },
+  "starter-camel-sweater-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 124,
+    "y": 262,
+    "w": 654,
+    "h": 992
+   },
+   "v": 5,
+   "color": {
+    "hex": "#cba489",
+    "name": "Camel"
+   },
+   "colors": [
+    "#cba489",
+    "#9b735b"
+   ],
+   "t": 1796544649926
+  },
+  "starter-camel-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 116,
+    "y": 240,
+    "w": 674,
+    "h": 1228
+   },
+   "v": 5,
+   "color": {
+    "hex": "#bb8457",
+    "name": "Tan"
+   },
+   "colors": [
+    "#bb8457",
+    "#87583a",
+    "#180904",
+    "#482716"
+   ],
+   "t": 1796544654098
+  },
+  "starter-black-pointed-pumps": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 1572,
+    "w": 446,
+    "h": 174
+   },
+   "v": 5,
+   "color": {
+    "hex": "#050405",
+    "name": "Black"
+   },
+   "colors": [
+    "#050405",
+    "#663a2b"
+   ],
+   "t": 1796544657443
+  },
+  "starter-black-kitten-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 230,
+    "y": 1552,
+    "w": 426,
+    "h": 196
+   },
+   "v": 5,
+   "color": {
+    "hex": "#060504",
+    "name": "Black"
+   },
+   "colors": [
+    "#060504",
+    "#c99a85",
+    "#986957"
+   ],
+   "t": 1796544659938
   }
  },
  "failed": {
@@ -43116,9 +43257,6 @@
   ],
   "starter-clear-pointed-heels": [
    "retry with the new drawing instructions (was blocked: the clear heels came out as broken shards (failed before too))"
-  ],
-  "starter-clear-pointed-toe-heels": [
-   "retry with the new drawing instructions (was blocked: only small fragments of the heels came out (failed before too))"
   ],
   "starter-gold-mini-bag": [
    "retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))"
@@ -43200,7 +43338,7 @@
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-black-strapless-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+   "it added shorts or trousers to the top"
   ],
   "starter-black-tube-top": [
    "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
@@ -43342,9 +43480,6 @@
   ],
   "starter-oatmeal-ribbed-tank": [
    "retry with the new drawing instructions (was blocked: taken out on review: shorts added under it, twice)"
-  ],
-  "starter-cream-knit-midi-skirt": [
-   "retry with the new drawing instructions (was blocked: taken out on review: skin patch at the side, twice)"
   ],
   "starter-ecru-ribbed-tank": [
    "retry with the new drawing instructions (was blocked: taken out on review: skin patches kept, twice)"
@@ -43571,14 +43706,8 @@
   "starter-camel-suede-mini-skirt": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
-  "starter-camel-sweater-dress": [
-   "retry with the new drawing instructions (was blocked: her legs kept with the dress (left out by review); legs or feet kept (left out by review))"
-  ],
   "starter-champagne-satin-mini-skirt": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
-  ],
-  "starter-champagne-satin-slip-maxi": [
-   "retry with the new drawing instructions (was blocked: her arm and neck kept with the dress (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-chocolate-brown-a-line-midi-skirt": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
@@ -43754,17 +43883,8 @@
   "starter-champagne-strapless-mini-dress": [
    "retry with the new drawing instructions (was blocked: legs or feet kept (left out by review); skin left at the top edge (left out by review))"
   ],
-  "starter-black-kitten-heels": [
-   "retry with the new drawing instructions (was blocked: only the toe caps came out, twice)"
-  ],
-  "starter-black-pointed-pumps": [
-   "retry with the new drawing instructions (was blocked: patchy toe caps, no heel, twice)"
-  ],
   "starter-white-pointed-kitten-heels": [
    "retry with the new drawing instructions (was blocked: only the toe caps came out, twice)"
-  ],
-  "starter-camel-wool-coat": [
-   "retry with the new drawing instructions (was blocked: a dark scrap left inside the coat, twice)"
   ],
   "starter-gold-dome-earrings": [
    "retry with the new drawing instructions (was blocked: ragged blobs instead of earrings, twice)"
@@ -43818,7 +43938,7 @@
    "retry with the new drawing instructions (was blocked: holes cut through the bag (failed before too))"
   ],
   "starter-multicolor-floral-corset-bodysuit": [
-   "retry with the new drawing instructions (was blocked: only scattered roses came out again (failed before too))"
+   "she moved or changed shape in the picture it drew (it couldn’t be lined up)"
   ],
   "starter-brown-suede-shoulder-bag": [
    "retry with the new drawing instructions (was blocked: the bag came out as brown smears again (failed before too))"
