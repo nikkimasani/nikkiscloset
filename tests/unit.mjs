@@ -336,6 +336,18 @@ test('a 2nd necklace hangs lower, a 2nd bracelet sits up the forearm, a 2nd ring
   const rings = dollSVG({ pack, items: { 'acc:rings': mkItem('a', 'accessories', { acc: 'rings' }), 'acc:rings~2': mkItem('b', 'accessories', { acc: 'rings' }) }, urls: u, meta });
   const rx = ['a', 'b'].map((id) => +rings.slice(rings.indexOf(`data-id="${id}"`)).match(/<svg x="([-\d.]+)"/)[1]); assert.ok(rx[1] < rx[0] - 300, 'the other hand');
 });
+test('sunglasses are drawn front on over her eyes (not an angled photo); a hat photo is placed by its visible part, its brim low on her forehead', () => {
+  const svgOf = (k, name, meta) => dollSVG({ pack, items: { [`acc:${k}`]: mkItem('s', 'accessories', { acc: k, name }) }, urls: new Map([['s', 'blob:s']]), meta });
+  const part = (svg) => svg.slice(svg.indexOf('data-id="s"'));
+  const tort = part(svgOf('sunglasses', 'Tortoiseshell sunglasses'));
+  assert.ok(!/<image /.test(tort.split('</g></g>')[0]), 'not the photo'); assert.match(tort, /stroke="#5a3418"/, 'a tortoiseshell frame'); assert.equal((tort.match(/<rect /g) || []).length, 2, 'two square lenses');
+  assert.match(part(svgOf('sunglasses', 'White cat-eye sunglasses')), /stroke="#f3efe7"[^>]*><path d="M/, 'white cat-eye frames');
+  assert.equal((part(svgOf('sunglasses', 'Black oval sunglasses')).match(/<ellipse /g) || []).length, 2, 'oval lenses');
+  const P = pack.points, hat = part(svgOf('hat', 'Beige bucket hat', new Map([['s', { iw: 1000, ih: 1000, bx: 0.1, by: 0, bw: 0.8, bh: 0.5 }]])));
+  const [, x, y, w, h, vb] = hat.match(/<svg x="([-\d.]+)" y="([-\d.]+)" width="([\d.]+)" height="([\d.]+)" viewBox="([^"]+)"/);
+  assert.equal(vb, '100 0 800 500', 'only the hat, not the empty bottom of its photo'); assert.ok(Math.abs(+w / +h - 1.6) < 0.01);
+  assert.ok(+y + +h > P.hairline[1] + 30 && +y + +h < P.eyes[1] - 10, `the brim comes down over her forehead, above her eyes (${+y + +h})`); assert.ok(Math.abs(+x + +w / 2 - P.head[0]) < 2);
+});
 test('a necklace is drawn hanging round her neck (not its flat product photo): a chain in its metal, a choker high, a coin pendant at the front, pearls as beads', () => {
   const svgOf = (name, detail = '') => dollSVG({ pack, items: { 'acc:neck': mkItem('n', 'accessories', { acc: 'necklace', name, detail }) }, urls: new Map([['n', 'blob:n']]) });
   const part = (svg) => svg.slice(svg.indexOf('data-id="n"'));
@@ -378,7 +390,8 @@ test('a bag: its own body is found without the strap, it is carried the way its 
   const x = (svg) => +svg.match(/<svg x="([\d.-]+)" y="([\d.-]+)" width="([\d.]+)"/)[1], w = (svg) => +svg.match(/<svg x="[\d.-]+" y="[\d.-]+" width="([\d.]+)"/)[1];
   assert.match(sh, /<g id="fig-(\d+)">[\s\S]*class="basepic"[\s\S]*<\/g><g class="gar acc bag[\s\S]*<use href="#fig-\1" clip-path="url\(#armclip-\1\)"/, 'her arm is drawn again over a shoulder bag (it hangs behind her arm)');
   assert.match(sh, /<use href="#fig-\d+"[^>]*\/><path d="M/, 'and one strap comes over her shoulder in front of her (its other end is behind her arm)');
-  const cl = bag('Black clutch', 'clutch'); assert.doesNotMatch(cl, /<path/, 'a clutch has no strap'); assert.doesNotMatch(cl, /<use /, 'and is held in front of her hand');
+  const cl = bag('Black clutch', 'clutch'); assert.doesNotMatch(cl, /<path/, 'a clutch has no strap'); assert.match(cl, /<g class="gar acc bag[\s\S]*<g clip-path="url\(#handclip-(\d+)\)"[^>]*><use href="#fig-\1" clip-path="url\(#armclip-\1\)"\/><\/g>/, 'her hand is drawn again over a clutch (her fingers close round it)');
+  assert.match(bag('Black top-handle bag', 'handbag'), /<use href="#fig-\d+" clip-path="url\(#armclip-\d+\)"\/>/, 'and over a top-handle bag’s handles');
   assert.ok(Math.abs(x(cl) + w(cl) / 2 - P.handR[0]) < 20, 'a clutch is in her hand');
   assert.ok(w(bag('Red mini crossbody', 'shoulderbag')) < w(bag('Brown leather shoulder bag', 'shoulderbag')), 'a mini bag is smaller');
 });
