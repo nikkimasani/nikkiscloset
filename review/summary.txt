@@ -1,5 +1,5 @@
-58 made this run · 2358 of 3152 in the wardrobe · 262 failed · stopped: today's share of the free Cloudflare allowance is used (8802 of 9000 neurons; the rest is kept for the app) (the next run carries on)
-starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
+6 made this run · 2325 of 3152 in the wardrobe · 256 failed · stopped: today's share of the free Cloudflare allowance is used (8874 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-straw-beach-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-gold-sequin-cami: retry with the new drawing instructions (was blocked: cut out in shreds, twice)
@@ -7,7 +7,6 @@ starter-floral-corset-top: retry with the new drawing instructions (was blocked:
 starter-dainty-gold-necklace: item is missing or tiny; a white or grey body shape (a dress form?)
 starter-tan-straw-top-handle-bag: colour doesn’t look straw
 starter-silver-link-watch: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-clear-pointed-heels: the piece barely shows (it may not have dressed her)
 starter-gold-mini-bag: retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))
 starter-oatmeal-long-sleeve-workout-top: it added shorts or trousers to the top
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
@@ -82,7 +81,7 @@ starter-stone-ribbed-tank: retry with the new drawing instructions (was blocked:
 starter-butter-yellow-square-neck-tank-bodysuit: retry with the new drawing instructions (was blocked: taken out on review: skin patches kept, twice)
 starter-camel-square-neck-tank-bodysuit: retry with the new drawing instructions (was blocked: taken out on review: tinted arms and neck kept, twice)
 starter-lavender-square-neck-tank-bodysuit: retry with the new drawing instructions (was blocked: taken out on review: torn, holes, twice)
-starter-camel-mini-skirt: retry with the new drawing instructions (was blocked: taken out on review: legs kept below it, twice)
+starter-camel-mini-skirt: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (331e043c-dd08-4f54-82ea-f86df6b9d1b8)
 starter-chocolate-brown-tailored-shorts: retry with the new drawing instructions (was blocked: taken out on review: legs kept below it, twice)
 starter-cream-palazzo-pants: retry with the new drawing instructions (was blocked: taken out on review: torn, skin showing through, twice)
 starter-cream-wide-leg-linen-pants: retry with the new drawing instructions (was blocked: taken out on review: torn, skin showing through, twice)
@@ -185,21 +184,17 @@ starter-ecru-linen-midi-skirt: retry with the new drawing instructions (was bloc
 starter-espresso-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-mocha-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-stone-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-chocolate-brown-slip-maxi-dress: retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)
 starter-beige-ribbed-midi-dress: retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)
 starter-beige-sheath-dress: retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)
 starter-beige-square-neck-midi-dress: retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)
 starter-oatmeal-off-shoulder-dress: retry with the new drawing instructions (was blocked: bare arms and shoulders kept with the dress, twice)
 starter-oatmeal-square-neck-midi-dress: retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)
-starter-espresso-slip-maxi-dress: retry with the new drawing instructions (was blocked: holes in the satin, twice)
-starter-cognac-saddle-bag: more than the item in the picture (text, a hanger or a prop?)
 starter-olive-hobo-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-brown-leather-belt: more than the item in the picture (text, a hanger or a prop?)
 starter-brown-structured-top-handle-bag: skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-black-ballet-flats: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (d501c550-70ff-4c7c-98c9-99dda79955ff)
 starter-tortoiseshell-claw-clip: a white or grey body shape (a dress form?)
 starter-espresso-sweater-dress: retry with the new drawing instructions (was blocked: most of the dress was cut away again (failed before too))
-starter-navy-pointed-pumps: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (780edb1c-e32d-4b60-be86-2cda4f12ecc9)
+starter-navy-pointed-pumps: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (381a3b09-5f7b-4549-a9f7-4337df7d6036)
 starter-brown-oversized-sunglasses: a white or grey body shape (a dress form?)
 starter-gold-link-watch: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-brown-baguette-shoulder-bag: more than the item in the picture (text, a hanger or a prop?)
@@ -208,7 +203,6 @@ starter-espresso-linen-shirt-dress: retry with the new drawing instructions (was
 starter-light-blue-pointed-pumps: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (e9bfa749-d901-4349-8399-77786220b62d)
 starter-brown-crossbody-chain-bag: retry with the new drawing instructions (was blocked: the bag came out as smears (failed before too))
 starter-oatmeal-corset-midi-dress: retry with the new drawing instructions (was blocked: bare arms and legs came out with the dress (failed before too))
-starter-camel-teddy-coat: retry with the new drawing instructions (was blocked: a person shows inside the open coat, with legs below (failed before too))
 starter-red-slingback-heels: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (70670726-16b8-437f-9abc-d0e721ffc9b4)
 starter-brown-logo-buckle-belt: a white or grey body shape (a dress form?)
 starter-cream-canvas-tote: retry with the new drawing instructions (was blocked: grey backdrop left and the bag cut ragged (failed before too))

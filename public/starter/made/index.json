@@ -1,5 +1,5 @@
 {
- "version": 1796605081597,
+ "version": 1796633841363,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -43564,12 +43564,121 @@
     "#111616"
    ],
    "t": 1796604781635
+  },
+  "starter-chocolate-brown-slip-maxi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 316,
+    "w": 482,
+    "h": 1390
+   },
+   "v": 5,
+   "color": {
+    "hex": "#190c0b",
+    "name": "Black"
+   },
+   "colors": [
+    "#190c0b",
+    "#694c43"
+   ],
+   "t": 1796633804287
+  },
+  "starter-espresso-slip-maxi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 172,
+    "y": 312,
+    "w": 548,
+    "h": 1384
+   },
+   "v": 5,
+   "color": {
+    "hex": "#261814",
+    "name": "Black"
+   },
+   "colors": [
+    "#261814",
+    "#66483b"
+   ],
+   "t": 1796633806968
+  },
+  "starter-camel-teddy-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 96,
+    "y": 236,
+    "w": 706,
+    "h": 908
+   },
+   "v": 5,
+   "color": {
+    "hex": "#ba7746",
+    "name": "Tan"
+   },
+   "colors": [
+    "#ba7746",
+    "#8a4726",
+    "#d7a374"
+   ],
+   "t": 1796633809914
+  },
+  "starter-clear-pointed-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 220,
+    "y": 1554,
+    "w": 448,
+    "h": 192
+   },
+   "v": 5,
+   "color": {
+    "hex": "#7989a6",
+    "name": "Grey"
+   },
+   "colors": [
+    "#7989a6",
+    "#aab8d6"
+   ],
+   "t": 1796633820104
+  },
+  "starter-black-ballet-flats": {
+   "kind": "worn",
+   "box": {
+    "x": 220,
+    "y": 1610,
+    "w": 466,
+    "h": 136
+   },
+   "v": 5,
+   "color": {
+    "hex": "#030302",
+    "name": "Black"
+   },
+   "colors": [
+    "#030302"
+   ],
+   "t": 1796633822780
+  },
+  "starter-cognac-saddle-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#d65718",
+    "name": "Orange"
+   },
+   "colors": [
+    "#d65718",
+    "#47180a",
+    "#280903",
+    "#a84319",
+    "#e67a46"
+   ],
+   "t": 1796633841363
   }
  },
  "failed": {
   "starter-beige-quilted-crossbody": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-straw-beach-tote": [
@@ -43596,9 +43705,6 @@
   "starter-silver-link-watch": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-clear-pointed-heels": [
-   "the piece barely shows (it may not have dressed her)"
   ],
   "starter-gold-mini-bag": [
    "retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))"
@@ -43836,7 +43942,7 @@
    "retry with the new drawing instructions (was blocked: taken out on review: torn, holes, twice)"
   ],
   "starter-camel-mini-skirt": [
-   "retry with the new drawing instructions (was blocked: taken out on review: legs kept below it, twice)"
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (331e043c-dd08-4f54-82ea-f86df6b9d1b8)"
   ],
   "starter-chocolate-brown-tailored-shorts": [
    "retry with the new drawing instructions (was blocked: taken out on review: legs kept below it, twice)"
@@ -44144,9 +44250,6 @@
   "starter-stone-linen-midi-skirt": [
    "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
-  "starter-chocolate-brown-slip-maxi-dress": [
-   "retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)"
-  ],
   "starter-beige-ribbed-midi-dress": [
    "retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)"
   ],
@@ -44162,12 +44265,6 @@
   "starter-oatmeal-square-neck-midi-dress": [
    "retry with the new drawing instructions (was blocked: bare arms kept with the dress, twice)"
   ],
-  "starter-espresso-slip-maxi-dress": [
-   "retry with the new drawing instructions (was blocked: holes in the satin, twice)"
-  ],
-  "starter-cognac-saddle-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)"
-  ],
   "starter-olive-hobo-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
@@ -44180,9 +44277,6 @@
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-black-ballet-flats": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (d501c550-70ff-4c7c-98c9-99dda79955ff)"
-  ],
   "starter-tortoiseshell-claw-clip": [
    "a white or grey body shape (a dress form?)"
   ],
@@ -44190,7 +44284,7 @@
    "retry with the new drawing instructions (was blocked: most of the dress was cut away again (failed before too))"
   ],
   "starter-navy-pointed-pumps": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (780edb1c-e32d-4b60-be86-2cda4f12ecc9)"
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (381a3b09-5f7b-4549-a9f7-4337df7d6036)"
   ],
   "starter-brown-oversized-sunglasses": [
    "a white or grey body shape (a dress form?)"
@@ -44217,9 +44311,6 @@
   ],
   "starter-oatmeal-corset-midi-dress": [
    "retry with the new drawing instructions (was blocked: bare arms and legs came out with the dress (failed before too))"
-  ],
-  "starter-camel-teddy-coat": [
-   "retry with the new drawing instructions (was blocked: a person shows inside the open coat, with legs below (failed before too))"
   ],
   "starter-red-slingback-heels": [
    "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (70670726-16b8-437f-9abc-d0e721ffc9b4)"
