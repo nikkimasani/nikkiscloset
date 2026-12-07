@@ -1,5 +1,5 @@
 {
- "version": 1796604796423,
+ "version": 1796605081597,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -43070,28 +43070,6 @@
    ],
    "t": 1796518410039
   },
-  "starter-clear-pointed-toe-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 226,
-    "y": 1542,
-    "w": 444,
-    "h": 204
-   },
-   "v": 5,
-   "color": {
-    "hex": "#998779",
-    "name": "Grey"
-   },
-   "colors": [
-    "#998779",
-    "#767b96",
-    "#a7abc7",
-    "#889498",
-    "#d5d8e6"
-   ],
-   "t": 1796544624491
-  },
   "starter-cream-knit-midi-skirt": {
    "kind": "worn",
    "box": {
@@ -43130,7 +43108,7 @@
     "#d9c9b7",
     "#886757"
    ],
-   "t": 1796544647085
+   "t": 1796605081597
   },
   "starter-camel-sweater-dress": {
    "kind": "worn",
@@ -43149,107 +43127,7 @@
     "#cba489",
     "#9b735b"
    ],
-   "t": 1796544649926
-  },
-  "starter-camel-wool-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 116,
-    "y": 240,
-    "w": 674,
-    "h": 1228
-   },
-   "v": 5,
-   "color": {
-    "hex": "#bb8457",
-    "name": "Tan"
-   },
-   "colors": [
-    "#bb8457",
-    "#87583a",
-    "#180904",
-    "#482716"
-   ],
-   "t": 1796544654098
-  },
-  "starter-black-pointed-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 212,
-    "y": 1572,
-    "w": 446,
-    "h": 174
-   },
-   "v": 5,
-   "color": {
-    "hex": "#050405",
-    "name": "Black"
-   },
-   "colors": [
-    "#050405",
-    "#663a2b"
-   ],
-   "t": 1796544657443
-  },
-  "starter-black-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 230,
-    "y": 1552,
-    "w": 426,
-    "h": 196
-   },
-   "v": 5,
-   "color": {
-    "hex": "#060504",
-    "name": "Black"
-   },
-   "colors": [
-    "#060504",
-    "#c99a85",
-    "#986957"
-   ],
-   "t": 1796544659938
-  },
-  "starter-multicolor-floral-corset-bodysuit": {
-   "kind": "worn",
-   "box": {
-    "x": 214,
-    "y": 402,
-    "w": 430,
-    "h": 572
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f977a8",
-    "name": "Hot Pink"
-   },
-   "colors": [
-    "#f977a8",
-    "#fba7d8",
-    "#f6567b",
-    "#fbc986",
-    "#a83747"
-   ],
-   "t": 1796604439568
-  },
-  "starter-black-strapless-tube-top": {
-   "kind": "worn",
-   "box": {
-    "x": 274,
-    "y": 298,
-    "w": 346,
-    "h": 464
-   },
-   "v": 5,
-   "color": {
-    "hex": "#171614",
-    "name": "Black"
-   },
-   "colors": [
-    "#171614"
-   ],
-   "t": 1796604445022
+   "t": 1796605081597
   },
   "starter-cream-satin-midi-skirt": {
    "kind": "worn",
@@ -43270,25 +43148,6 @@
    ],
    "t": 1796604449119
   },
-  "starter-taupe-ribbed-maxi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 134,
-    "y": 286,
-    "w": 540,
-    "h": 1420
-   },
-   "v": 5,
-   "color": {
-    "hex": "#87777a",
-    "name": "Grey"
-   },
-   "colors": [
-    "#87777a",
-    "#574c53"
-   ],
-   "t": 1796604453646
-  },
   "starter-camel-sheath-dress": {
    "kind": "worn",
    "box": {
@@ -43306,7 +43165,7 @@
     "#c88757",
     "#885a36"
    ],
-   "t": 1796604457095
+   "t": 1796605081597
   },
   "starter-camel-cropped-jacket": {
    "kind": "worn",
@@ -43330,26 +43189,6 @@
    ],
    "t": 1796604461585
   },
-  "starter-white-pointed-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 1534,
-    "w": 434,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f6f6f6",
-    "name": "White"
-   },
-   "colors": [
-    "#f6f6f6",
-    "#795536",
-    "#bab9b6"
-   ],
-   "t": 1796604465620
-  },
   "starter-black-ankle-boots": {
    "kind": "worn",
    "box": {
@@ -43367,33 +43206,6 @@
     "#070607"
    ],
    "t": 1796604468254
-  },
-  "starter-brown-crescent-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#892a05",
-    "name": "Rust"
-   },
-   "colors": [
-    "#892a05",
-    "#c96339",
-    "#f1763a"
-   ],
-   "t": 1796604485397
-  },
-  "starter-gold-dome-earrings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#eab45a",
-    "name": "Gold"
-   },
-   "colors": [
-    "#eab45a",
-    "#c88729",
-    "#271701",
-    "#fdf3c9"
-   ],
-   "t": 1796604497342
   },
   "starter-tan-check-mini-skirt": {
    "kind": "worn",
@@ -43413,7 +43225,7 @@
     "#a66749",
     "#784935"
    ],
-   "t": 1796604519068
+   "t": 1796605081597
   },
   "starter-beige-belted-midi-dress": {
    "kind": "worn",
@@ -43432,7 +43244,7 @@
     "#d5bca4",
     "#a58c75"
    ],
-   "t": 1796604522854
+   "t": 1796605081597
   },
   "starter-champagne-satin-midi-dress": {
    "kind": "worn",
@@ -43453,45 +43265,6 @@
     "#cabaa6"
    ],
    "t": 1796604525701
-  },
-  "starter-brown-leather-blazer": {
-   "kind": "worn",
-   "box": {
-    "x": 132,
-    "y": 260,
-    "w": 636,
-    "h": 724
-   },
-   "v": 5,
-   "color": {
-    "hex": "#593726",
-    "name": "Brown"
-   },
-   "colors": [
-    "#593726",
-    "#080604",
-    "#785b54",
-    "#998786"
-   ],
-   "t": 1796604529098
-  },
-  "starter-black-platform-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 234,
-    "y": 1606,
-    "w": 432,
-    "h": 140
-   },
-   "v": 5,
-   "color": {
-    "hex": "#0a0d12",
-    "name": "Black"
-   },
-   "colors": [
-    "#0a0d12"
-   ],
-   "t": 1796604537086
   },
   "starter-beige-sleeveless-knit-top": {
    "kind": "worn",
@@ -43529,27 +43302,7 @@
     "#b9a999",
     "#ab8468"
    ],
-   "t": 1796604571197
-  },
-  "starter-chocolate-one-shoulder-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 210,
-    "y": 284,
-    "w": 446,
-    "h": 1310
-   },
-   "v": 5,
-   "color": {
-    "hex": "#472625",
-    "name": "Black"
-   },
-   "colors": [
-    "#472625",
-    "#885749",
-    "#190907"
-   ],
-   "t": 1796604575792
+   "t": 1796605081597
   },
   "starter-beige-knit-maxi-dress": {
    "kind": "worn",
@@ -43568,155 +43321,7 @@
     "#b8a59c",
     "#867c76"
    ],
-   "t": 1796604579394
-  },
-  "starter-taupe-oversized-blazer": {
-   "kind": "worn",
-   "box": {
-    "x": 124,
-    "y": 236,
-    "w": 658,
-    "h": 878
-   },
-   "v": 5,
-   "color": {
-    "hex": "#887976",
-    "name": "Grey"
-   },
-   "colors": [
-    "#887976",
-    "#544c4a"
-   ],
-   "t": 1796604583744
-  },
-  "starter-black-mary-janes": {
-   "kind": "worn",
-   "box": {
-    "x": 212,
-    "y": 1608,
-    "w": 470,
-    "h": 138
-   },
-   "v": 5,
-   "color": {
-    "hex": "#080807",
-    "name": "Black"
-   },
-   "colors": [
-    "#080807"
-   ],
-   "t": 1796604586756
-  },
-  "starter-grey-pointed-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 222,
-    "y": 1574,
-    "w": 448,
-    "h": 172
-   },
-   "v": 5,
-   "color": {
-    "hex": "#67666a",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#67666a",
-    "#895c46",
-    "#59493a"
-   ],
-   "t": 1796604590347
-  },
-  "starter-chocolate-brown-pointed-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 234,
-    "y": 1546,
-    "w": 456,
-    "h": 200
-   },
-   "v": 5,
-   "color": {
-    "hex": "#38170a",
-    "name": "Black"
-   },
-   "colors": [
-    "#38170a"
-   ],
-   "t": 1796604594094
-  },
-  "starter-brown-belt-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#4b2416",
-    "name": "Brown"
-   },
-   "colors": [
-    "#4b2416",
-    "#fdfdfc",
-    "#280901",
-    "#493936"
-   ],
-   "t": 1796604604143
-  },
-  "starter-tan-halter-top": {
-   "kind": "worn",
-   "box": {
-    "x": 134,
-    "y": 238,
-    "w": 614,
-    "h": 770
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c6946c",
-    "name": "Camel"
-   },
-   "colors": [
-    "#c6946c",
-    "#996647"
-   ],
-   "t": 1796604625427
-  },
-  "starter-butter-yellow-trousers": {
-   "kind": "worn",
-   "box": {
-    "x": 246,
-    "y": 646,
-    "w": 422,
-    "h": 988
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e6d79a",
-    "name": "Beige"
-   },
-   "colors": [
-    "#e6d79a"
-   ],
-   "t": 1796604628875
-  },
-  "starter-gold-sequin-mini-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 244,
-    "y": 384,
-    "w": 418,
-    "h": 924
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a5846c",
-    "name": "Tan"
-   },
-   "colors": [
-    "#a5846c",
-    "#382817",
-    "#695845",
-    "#160c04",
-    "#795929"
-   ],
-   "t": 1796604631962
+   "t": 1796605081597
   },
   "starter-black-lace-midi-dress": {
    "kind": "worn",
@@ -43756,87 +43361,6 @@
    ],
    "t": 1796604639359
   },
-  "starter-olive-pointed-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 214,
-    "y": 1556,
-    "w": 448,
-    "h": 190
-   },
-   "v": 5,
-   "color": {
-    "hex": "#4c5433",
-    "name": "Olive"
-   },
-   "colors": [
-    "#4c5433",
-    "#675448"
-   ],
-   "t": 1796604642433
-  },
-  "starter-gold-pointed-pumps": {
-   "kind": "worn",
-   "box": {
-    "x": 224,
-    "y": 1664,
-    "w": 448,
-    "h": 80
-   },
-   "v": 5,
-   "color": {
-    "hex": "#684803",
-    "name": "Brown"
-   },
-   "colors": [
-    "#684803",
-    "#a37a18",
-    "#6d5536",
-    "#c5aa27"
-   ],
-   "t": 1796604647505
-  },
-  "starter-tan-scoop-bodysuit": {
-   "kind": "worn",
-   "box": {
-    "x": 126,
-    "y": 248,
-    "w": 642,
-    "h": 726
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b88b62",
-    "name": "Tan"
-   },
-   "colors": [
-    "#b88b62",
-    "#886749"
-   ],
-   "t": 1796604672339
-  },
-  "starter-gold-sequin-mini-skirt": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 648,
-    "w": 440,
-    "h": 854
-   },
-   "v": 5,
-   "color": {
-    "hex": "#664716",
-    "name": "Brown"
-   },
-   "colors": [
-    "#664716",
-    "#95774b",
-    "#fdfcf5",
-    "#c6a878",
-    "#e7d7b8"
-   ],
-   "t": 1796604676554
-  },
   "starter-butter-yellow-midi-dress": {
    "kind": "worn",
    "box": {
@@ -43854,46 +43378,6 @@
     "#faeab5"
    ],
    "t": 1796604679537
-  },
-  "starter-blush-pink-bodycon-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 298,
-    "w": 500,
-    "h": 1270
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f49ab3",
-    "name": "Pink"
-   },
-   "colors": [
-    "#f49ab3",
-    "#b86879",
-    "#c29c83"
-   ],
-   "t": 1796604682295
-  },
-  "starter-chocolate-wool-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 120,
-    "y": 236,
-    "w": 654,
-    "h": 1214
-   },
-   "v": 5,
-   "color": {
-    "hex": "#553428",
-    "name": "Brown"
-   },
-   "colors": [
-    "#553428",
-    "#081616",
-    "#27140d"
-   ],
-   "t": 1796604685215
   },
   "starter-white-strappy-heeled-sandals": {
    "kind": "worn",
@@ -43937,30 +43421,6 @@
    ],
    "t": 1796604692302
   },
-  "starter-brown-suede-shoulder-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#53240c",
-    "name": "Brown"
-   },
-   "colors": [
-    "#53240c",
-    "#270c01"
-   ],
-   "t": 1796604699442
-  },
-  "starter-brown-small-shoulder-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#d47555",
-    "name": "Rust"
-   },
-   "colors": [
-    "#d47555",
-    "#b84b25"
-   ],
-   "t": 1796604704512
-  },
   "starter-silver-bracelet": {
    "kind": "photo",
    "color": {
@@ -43994,63 +43454,6 @@
    ],
    "t": 1796604719064
   },
-  "starter-cream-tailored-slacks": {
-   "kind": "worn",
-   "box": {
-    "x": 224,
-    "y": 648,
-    "w": 444,
-    "h": 994
-   },
-   "v": 5,
-   "color": {
-    "hex": "#ebe7d3",
-    "name": "Cream"
-   },
-   "colors": [
-    "#ebe7d3"
-   ],
-   "t": 1796604722427
-  },
-  "starter-camel-knit-maxi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 142,
-    "y": 236,
-    "w": 580,
-    "h": 1470
-   },
-   "v": 5,
-   "color": {
-    "hex": "#996a45",
-    "name": "Tan"
-   },
-   "colors": [
-    "#996a45",
-    "#694637"
-   ],
-   "t": 1796604725933
-  },
-  "starter-champagne-strapless-mini-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 228,
-    "y": 394,
-    "w": 444,
-    "h": 796
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f7f4eb",
-    "name": "White"
-   },
-   "colors": [
-    "#f7f4eb",
-    "#9a8767",
-    "#c5baa7"
-   ],
-   "t": 1796604730015
-  },
   "starter-black-velvet-blazer": {
    "kind": "worn",
    "box": {
@@ -44068,67 +43471,6 @@
     "#010101"
    ],
    "t": 1796604734954
-  },
-  "starter-red-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 206,
-    "y": 1542,
-    "w": 466,
-    "h": 204
-   },
-   "v": 5,
-   "color": {
-    "hex": "#980006",
-    "name": "Red"
-   },
-   "colors": [
-    "#980006",
-    "#570107"
-   ],
-   "t": 1796604738241
-  },
-  "starter-silver-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 1650,
-    "w": 454,
-    "h": 96
-   },
-   "v": 5,
-   "color": {
-    "hex": "#7a8586",
-    "name": "Grey"
-   },
-   "colors": [
-    "#7a8586",
-    "#a9b5b6",
-    "#f6f9f9"
-   ],
-   "t": 1796604744564
-  },
-  "starter-gold-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 204,
-    "y": 1614,
-    "w": 478,
-    "h": 132
-   },
-   "v": 5,
-   "color": {
-    "hex": "#96794a",
-    "name": "Tan"
-   },
-   "colors": [
-    "#96794a",
-    "#865a17",
-    "#6b4628",
-    "#a88636",
-    "#fffde7"
-   ],
-   "t": 1796604747579
   },
   "starter-brown-cat-eye-sunglasses": {
    "kind": "photo",
@@ -44199,27 +43541,7 @@
    "colors": [
     "#fabcc3"
    ],
-   "t": 1796604775716
-  },
-  "starter-champagne-slip-maxi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 208,
-    "y": 316,
-    "w": 548,
-    "h": 1390
-   },
-   "v": 5,
-   "color": {
-    "hex": "#ba9a84",
-    "name": "Camel"
-   },
-   "colors": [
-    "#ba9a84",
-    "#e7d8c8",
-    "#ba9a66"
-   ],
-   "t": 1796604778813
+   "t": 1796605081597
   },
   "starter-leopard-blazer": {
    "kind": "worn",
@@ -44242,63 +43564,6 @@
     "#111616"
    ],
    "t": 1796604781635
-  },
-  "starter-burgundy-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 224,
-    "y": 1654,
-    "w": 434,
-    "h": 92
-   },
-   "v": 5,
-   "color": {
-    "hex": "#470616",
-    "name": "Burgundy"
-   },
-   "colors": [
-    "#470616",
-    "#731b38",
-    "#370928"
-   ],
-   "t": 1796604785167
-  },
-  "starter-espresso-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 228,
-    "y": 1544,
-    "w": 438,
-    "h": 204
-   },
-   "v": 5,
-   "color": {
-    "hex": "#371905",
-    "name": "Black"
-   },
-   "colors": [
-    "#371905"
-   ],
-   "t": 1796604788220
-  },
-  "starter-stone-kitten-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 234,
-    "y": 1550,
-    "w": 448,
-    "h": 196
-   },
-   "v": 5,
-   "color": {
-    "hex": "#86847b",
-    "name": "Grey"
-   },
-   "colors": [
-    "#86847b",
-    "#5a5a56"
-   ],
-   "t": 1796604790825
   }
  },
  "failed": {
@@ -45242,6 +44507,123 @@
   ],
   "starter-emerald-green-long-sleeve-scoop-bodysuit": [
    "a body painted green"
+  ],
+  "starter-black-pointed-pumps": [
+   "only the toe caps, again"
+  ],
+  "starter-black-kitten-heels": [
+   "only the toe caps, again"
+  ],
+  "starter-white-pointed-kitten-heels": [
+   "only the toe caps, again"
+  ],
+  "starter-grey-pointed-pumps": [
+   "only the toe caps, again"
+  ],
+  "starter-chocolate-brown-pointed-pumps": [
+   "only the toe caps, again"
+  ],
+  "starter-olive-pointed-pumps": [
+   "only the toe caps, again"
+  ],
+  "starter-gold-pointed-pumps": [
+   "only the toe caps, again"
+  ],
+  "starter-red-kitten-heels": [
+   "only the toe caps, again"
+  ],
+  "starter-silver-kitten-heels": [
+   "only the toe caps, again"
+  ],
+  "starter-gold-kitten-heels": [
+   "only the toe caps, again"
+  ],
+  "starter-burgundy-kitten-heels": [
+   "only the toe caps, again"
+  ],
+  "starter-espresso-kitten-heels": [
+   "only the toe caps, again"
+  ],
+  "starter-stone-kitten-heels": [
+   "only the toe caps, again"
+  ],
+  "starter-black-platform-heels": [
+   "only the toe caps, again"
+  ],
+  "starter-clear-pointed-toe-heels": [
+   "broken cut-out, again"
+  ],
+  "starter-black-mary-janes": [
+   "broken cut-out, again"
+  ],
+  "starter-camel-wool-coat": [
+   "legs and a bag inside the coat, again"
+  ],
+  "starter-chocolate-wool-coat": [
+   "legs and a bag inside the coat, again"
+  ],
+  "starter-multicolor-floral-corset-bodysuit": [
+   "cut out in shreds, again"
+  ],
+  "starter-gold-sequin-mini-dress": [
+   "cut out in shreds, again"
+  ],
+  "starter-gold-sequin-mini-skirt": [
+   "cut out in shreds with legs, again"
+  ],
+  "starter-black-strapless-tube-top": [
+   "drawn with straps, not a tube top, again"
+  ],
+  "starter-taupe-ribbed-maxi-dress": [
+   "a person in it, again"
+  ],
+  "starter-tan-scoop-bodysuit": [
+   "a body painted tan, again"
+  ],
+  "starter-camel-knit-maxi-dress": [
+   "arms in the picture, again"
+  ],
+  "starter-blush-pink-bodycon-midi-dress": [
+   "legs and an arm in the picture, again"
+  ],
+  "starter-champagne-slip-maxi-dress": [
+   "an arm in the picture, again"
+  ],
+  "starter-chocolate-one-shoulder-dress": [
+   "legs and arm bits, again"
+  ],
+  "starter-tan-halter-top": [
+   "arms in the picture, again"
+  ],
+  "starter-champagne-strapless-mini-dress": [
+   "legs and holes, again"
+  ],
+  "starter-butter-yellow-trousers": [
+   "holes, again"
+  ],
+  "starter-cream-tailored-slacks": [
+   "ragged holes, again"
+  ],
+  "starter-brown-leather-blazer": [
+   "matching shorts kept under the blazer, again"
+  ],
+  "starter-taupe-oversized-blazer": [
+   "matching trousers kept under the blazer, again"
+  ],
+  "starter-brown-crescent-bag": [
+   "broken cut-out, again"
+  ],
+  "starter-brown-belt-bag": [
+   "broken cut-out, again"
+  ],
+  "starter-brown-suede-shoulder-bag": [
+   "broken cut-out, again"
+  ],
+  "starter-brown-small-shoulder-bag": [
+   "holes, again"
+  ],
+  "starter-gold-dome-earrings": [
+   "broken cut-out, again"
   ]
  }
 }
