@@ -1,6 +1,7 @@
 // The "stylist": colour-aware outfit matching against Pinterest-style inspo, plus a random OOTD picker.
 import { hexDist, hexOfName, palette } from './color.js';
 import { TYPES, slotOf } from './data.js';
+import { ITEMS as STARTER_ITEMS } from '../starter/items.js';
 
 /** 0-100: how close an item's colour is to the nearest colour in the inspo palette. */
 export function colorScore(item, pal) {
@@ -124,8 +125,10 @@ export function styleMe(items, occasion, wearCounts = {}, weather = {}) {
   const dresses = pool('dress'), tops = pool('top'), bottoms = pool('bottom');
   const active = occasion === 'Workout' || occasion === 'Lounge'; // (the gym or a day at home: separates, comfy shoes, no bag)
   const useDress = dresses.length && (!(tops.length && bottoms.length) || (!active && Math.random() < 0.35));
+  const any = (slot) => items.filter((i) => slotOf(i.type) === slot);
   if (useDress) out.dress = pick(dresses);
-  else { out.top = pick(tops); out.bottom = pick(bottoms); }
+  else { out.top = pick(tops.length ? tops : any('top')); out.bottom = pick(bottoms.length ? bottoms : any('bottom')); } // (nothing tagged for it in one half: any of that half, never a top on its own)
+  if (out.top && !out.bottom) { const d = dresses.length ? dresses : any('dress'); delete out.top; if (d.length) out.dress = pick(d); } // (no bottoms at all yet: a dress, or nothing)
   const wantOuter = band ? band === 'cold' || band === 'cool' || rain >= 50 : Math.random() < 0.5; // layers when it's chilly or wet
   for (const s of ['outer', 'shoes', 'bag']) {
     if (s === 'outer' && !wantOuter && band) continue;
@@ -236,9 +239,38 @@ export function recipeScore(item, piece) {
   const cut = (t) => (NARROW.test(t) ? 'narrow' : WIDE.test(t) ? 'wide' : ''), pc = cut(ptext), ic = cut(itext);
   const shape = pc && ic && pc !== ic ? 0.75 : 1; // skinny trousers are no stand-in for wide-leg ones (nor a pencil skirt for a full one)
   const fabric = STRONG.filter((f) => itext.includes(f) && !ptext.includes(f)).length ? 0.88 : 1; // a satin cami stands in for a plain tank only if nothing plainer fits
-  return Math.round(color * kind * detail * length * shape * fabric);
+  const named = pk.length && !ik.length && item.type === piece.type ? 0.75 : 1; // the pin names a kind (a button-down shirt) and the piece names none (a workout top)
+  const same = normName(item.name) === normName(piece.name) ? 1.08 : 1; // the very piece the pin shows
+  const said = (piece.colors || []).map((c) => normName(c)).filter((c) => c && c.length > 2), word = said.some((c) => ` ${normName(item.name)} `.includes(` ${c} `)) ? 1.15 : 1; // (its name says the pin's colour: tan sandals for tan sandals, not pink ones that photographed close to tan)
+  return Math.min(100, Math.round(color * kind * detail * length * shape * fabric * named * conflicts(ptext, `${itext} ${starterDetail(item)}`.toLowerCase(), piece.type) * same * word));
 }
-const NARROW = /\b(skinny|slim|cigarette|pencil|bodycon|leggings)\b/, WIDE = /\b(wide[- ]leg|flared?|palazzo|barrel|baggy|bootcut|a-line|full)\b/;
+/** A starter piece's description (the wardrobe keeps only its name): "fitted halter-neck bodysuit" for the Black halter bodysuit. */
+const STARTER_DETAIL = new Map(STARTER_ITEMS.map((i) => [i.id, i.detail || '']));
+const starterDetail = (item) => item.detail || STARTER_DETAIL.get(item.starterId) || '';
+const normName = (t) => String(t || '').toLowerCase().replace(/[^a-z]+/g, ' ').trim();
+/** Things a pin's piece says that a stand-in must not contradict: a halter bodysuit is no stand-in for a long-sleeve one, nor linen for leather,
+ *  square-toe mules for pointed heels, flats for heels or a workout top for a shirt. Each group: [what it applies to, multiplier when they differ,
+ *  [name, pattern]...]; a piece naming nothing in a group isn't marked down for it. */
+const CONFLICTS = [
+  [/tops|tanks|bodysuits|dresses|outerwear/, 0.6, ['strapless', /\b(strapless|tube|bandeau)\b/], ['off-shoulder', /off[- ]the[- ]shoulder|off[- ]shoulder/], ['halter', /\bhalter/], ['sleeveless', /\b(sleeveless|tank|cami|camisole|spaghetti|racerback|thin straps)\b/], ['short sleeve', /short[- ]sleeves?|\btee\b|t-shirt|cap sleeves?/], ['long sleeve', /long[- ]sleeves?|turtleneck|mock neck|\bsweater\b|cardigan/]],
+  [/./, 0.65, ['leather', /\b(leather|vinyl|latex|pu)\b/], ['denim', /\b(denim|jeans?)\b/], ['linen', /\blinen\b/], ['satin', /\b(satin|silk)\b/], ['knit', /\b(knit|knitted|sweater|cable)\b/], ['suede', /\bsuede\b/], ['sequin', /\bsequin/], ['lace', /\blace\b/], ['wool', /\b(wool|tweed|boucl[eé])\b/], ['velvet', /\bvelvet\b/], ['cotton poplin', /\bpoplin\b/]],
+  [/skirts|dresses/, 0.7, ['pencil', /\b(pencil|bodycon|column)\b/], ['full', /\b(pleated|a-line|full|flared|circle|tiered|ruffled?)\b/]],
+  [/shoes/, 0.62, ['pointed', /\bpointed/], ['square', /\bsquare[- ]toe/], ['round', /\b(round|almond)[- ]toe/], ['open', /\b(open[- ]toe|peep[- ]toe|sandals?|slides?|thong)\b/]],
+  [/shoes/, 0.6, ['flat', /\b(flats?|ballet|slides?|sneakers?|trainers|loafers?|espadrilles?|moccasins?|flip[- ]flops)\b/], ['heeled', /\b(heels?|heeled|stilettos?|pumps?|kitten|wedges?|platform heels?|block[- ]heel)\b/]],
+  [/shoes/, 0.7, ['ankle', /\b(ankle boots?|booties|chelsea|sock boots?)\b/], ['tall', /\b(knee[- ]high|over[- ]the[- ]knee|thigh[- ]high|riding)\b/], ['mid-calf', /\b(cowboy|western|mid[- ]calf)\b/]],
+  [/./, 0.6, ['workout', /\b(workout|athletic|sports?|gym|yoga|running|training|track)\b/], ['dressy', /\b(blouse|button[- ]down|collared|tailored|satin|silk|sequin)\b/]],
+];
+function conflicts(ptext, itext, type) {
+  let m = 1;
+  for (const [types, mult, ...attrs] of CONFLICTS) {
+    if (!types.test(type)) continue;
+    const pa = attrs.filter(([, re]) => re.test(ptext)).map(([n]) => n), ia = attrs.filter(([, re]) => re.test(itext)).map(([n]) => n);
+    if (pa.length && ia.length && !ia.some((a) => pa.includes(a))) m *= mult;
+    else if (types.source === '.' && attrs[0][0] === 'workout' && ia.includes('workout') && !pa.includes('workout')) m *= mult; // (a workout top for an everyday one)
+  }
+  return m;
+}
+const NARROW = /\b(skinny|slim|cigarette|pencil|bodycon|leggings)\b/, WIDE = /\b(wide[- ]leg|flared?|palazzo|barrel|baggy|bootcut|a-line|full|pleated)\b/;
 const STRONG = ['satin', 'silk', 'sequin', 'leather', 'lace', 'velvet', 'sheer', 'metallic', 'crochet', 'mesh'];
 /** Does a closet piece name the same kind of thing as the pin's piece (heels for heels, a blazer for a blazer)? True when the pin names no kind. */
 const sameKind = (item, piece) => { const pk = garmentKinds(`${piece.name} ${piece.detail || ''}`); return !pk.length || garmentKinds(item.name).some((k) => pk.includes(k)); };
@@ -278,7 +310,7 @@ export function pinLooks(items, pins, { occasion = '', wearCounts = {}, band, ra
     // (shoes, a bag or a coat must be the same kind as the pin's: flats are no stand-in for heeled sandals)
     const all = (bySlot[slot] || []).filter((i) => !taken.has(i.id) && (CORE.includes(slot) || sameKind(i, piece))).map((item) => { const s = recipeScore(item, piece); return { item, s, r: s * fits(item, slot) }; }).sort((a, b) => b.r - a.r);
     if (!all.length) return null;
-    const near = all.filter((x, k) => k < 5 && x.r >= all[0].r - (slot === 'shoes' || slot === 'bag' ? 9 : 5)); // (any of a few pairs of black heels will do)
+    const near = all.filter((x, k) => k < 4 && x.r >= all[0].r - (slot === 'shoes' || slot === 'bag' ? 3 : 2)); // (any of a few equally close pairs of black heels will do, but not a looser match: pink sandals for tan ones)
     return near[Math.min(near.length - 1, Math.floor(random() * near.length))];
   };
   const outerOk = (piece) => band !== 'hot' && (band !== 'warm' || /blazer|cardigan|shacket|denim jacket|vest/i.test(piece.name)); // the pin's coat stays home on a warm day (a blazer can come)

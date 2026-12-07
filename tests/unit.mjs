@@ -7,7 +7,7 @@ import { styleMe, suitsWeather } from '../public/js/stylist.js';
 import { planWeek, packingList } from '../public/js/planner.js';
 import { outfitMeters } from '../public/js/meters.js';
 import { colorName, hexDist, toLab, unhex } from '../public/js/color.js';
-import { wear, wornSlot, slotKeys } from '../public/js/data.js';
+import { wear, wornSlot, slotKeys, takeOff, takeOffAccessories, outfitOf } from '../public/js/data.js';
 
 const it = (id, type, extra = {}) => ({ id, name: id, type, occasions: ['Work / Office'], color: { hex: '#222222' }, createdAt: 0, ...extra });
 const closet = [
@@ -121,11 +121,25 @@ test('several accessories are worn at once, one of each kind; a second pair of e
   for (const a of [acc('hoops', 'earrings'), acc('chain', 'necklace'), acc('watch', 'watch'), acc('cuff', 'bracelet'), acc('shades', 'sunglasses'), acc('hat', 'hat')]) o = wear(o, a);
   assert.deepEqual(o, { top: 't', 'acc:earrings': 'hoops', 'acc:neck': 'chain', 'acc:watch': 'watch', 'acc:bracelet': 'cuff', 'acc:sunglasses': 'shades', 'acc:head': 'hat' });
   o = wear(o, acc('pearls', 'earrings')); assert.equal(o['acc:earrings'], 'pearls');
-  o = wear(o, acc('scarf', 'scarf')); assert.equal(o['acc:neck'], 'scarf', 'a scarf takes the necklace’s place');
+  o = wear(o, acc('scarf', 'scarf')); assert.equal(o['acc:neck'], 'chain'); assert.equal(o['acc:neck~2'], 'scarf', 'a scarf goes on with the necklace');
   o = wear(o, acc('watch', 'watch')); assert.ok(!('acc:watch' in o), 'tapping one again takes just that one off');
   assert.equal(wear({ acc: 'old' }, { id: 'old', type: 'accessories', acc: 'rings' }).acc, undefined, 'an outfit saved before still takes its accessory off');
   assert.equal(wornSlot({ type: 'accessories' }), 'acc:other');
   assert.deepEqual(slotKeys({ 'acc:watch': 1, shoes: 1, top: 1, bag: 1 }), ['top', 'shoes', 'bag', 'acc:watch']);
+});
+
+test('necklaces, bracelets and rings layer; taking one off moves the rest up; all accessories come off at once', () => {
+  const acc = (id, kind) => ({ id, type: 'accessories', acc: kind });
+  let o = { top: 't', bag: 'g' };
+  for (const id of ['n1', 'n2', 'n3']) o = wear(o, acc(id, 'necklace'));
+  assert.deepEqual([o['acc:neck'], o['acc:neck~2'], o['acc:neck~3']], ['n1', 'n2', 'n3']);
+  o = wear(o, acc('n4', 'necklace')); assert.equal(o['acc:neck~3'], 'n4', 'a fourth replaces the top layer');
+  o = wear(o, acc('r1', 'rings')); o = wear(o, acc('r2', 'rings')); assert.equal(o['acc:rings~2'], 'r2', 'a ring on each hand');
+  o = wear(o, acc('n1', 'necklace')); assert.deepEqual([o['acc:neck'], o['acc:neck~2'], o['acc:neck~3']], ['n2', 'n4', undefined], 'tapping one off moves the rest up');
+  assert.deepEqual(takeOff(o, 'n2')['acc:neck'], 'n4');
+  assert.deepEqual(slotKeys({ 'acc:neck~2': 1, 'acc:neck': 1, top: 1 }), ['top', 'acc:neck', 'acc:neck~2']);
+  assert.deepEqual(takeOffAccessories(o), { top: 't', bag: 'g' }, 'All off keeps the clothes and the bag');
+  assert.deepEqual(outfitOf([acc('a', 'bracelet'), acc('b', 'bracelet'), { id: 't', type: 'tops' }, null]), { 'acc:bracelet': 'a', 'acc:bracelet~2': 'b', top: 't' }, 'a saved look with two bracelets keeps both');
 });
 
 test('wear counts', () => assert.deepEqual(wearCountMap([{ itemIds: ['a', 'b'] }, { itemIds: ['a'] }]), { a: 2, b: 1 }));
@@ -270,11 +284,10 @@ test('layers stack as base, clothes, then accessories, and tucking swaps top and
   assert.match(svg, /filter="url\(#gfx-\d+\)"/); assert.match(svg, /<filter id="gfx-\d+"/); // feathered edge and soft shadow
 });
 
-test('a tucked top hides below the bottoms\' own waistband, out to her sides but short of her arms (sleeves stay)', () => {
+test('a tucked top hides below the bottoms\' own waistband right across, so nothing shows beside them at her hips (sleeves are drawn again)', () => {
   const svg = dollSVG({ pack, items: { top: mkItem('t', 'tops', { fit: { base: { tuck: true } } }), bottom: mkItem('b', 'bottoms', { wornBox: { x: 300, y: 690, w: 300, h: 500 } }) }, urls });
-  const [wl, wr] = [pack.points.waistbandL[0] - 30, pack.points.waistbandR[0] + 30];
-  assert.match(svg, new RegExp(`<clipPath id="tuckclip-\\d+" clip-rule="evenodd"><path clip-rule="evenodd" d="M0 0H\\d+V\\d+H0Z M${wl} 706H${wr}V\\d+H${wl}Z"/>`));
-  assert.ok(wl > pack.points.elbowL[0] && wr < pack.points.elbowR[0], 'her arms are outside the cut');
+  assert.match(svg, new RegExp(`<clipPath id="tuckclip-\\d+" clip-rule="evenodd"><path clip-rule="evenodd" d="M0 0H\\d+V\\d+H0Z M0 706H${pack.size[0]}V\\d+H0Z"/>`));
+  assert.ok(pack.points.hipL[0] > 0 && pack.points.hipR[0] < pack.size[0], 'her hips are inside the cut');
 });
 
 test('a tucked top keeps its sleeves: drawn again inside her forearms, elbow to hand, with no id of its own', () => {
@@ -285,17 +298,67 @@ test('a tucked top keeps its sleeves: drawn again inside her forearms, elbow to 
   assert.ok(!/sleeveclip/.test(dollSVG({ pack, items: { top: mkItem('t', 'tops'), bottom: mkItem('b', 'bottoms') }, urls })), 'an untucked top is drawn once');
 });
 
+test('a sleeveless top or bodysuit isn\'t drawn again along her arms (its hips would show beside the bottoms); a sleeved one is, never over her hips', () => {
+  const bottom = mkItem('b', 'bottoms');
+  for (const top of [mkItem('Black cropped tank', 'tanks'), mkItem('White crew bodysuit', 'bodysuits')]) assert.ok(!/sleeveclip/.test(dollSVG({ pack, items: { top, bottom }, urls })), top.name);
+  const svg = dollSVG({ pack, items: { top: mkItem('White long-sleeve shirt', 'tops', { fit: { base: { tuck: true } } }), bottom }, urls });
+  assert.match(svg, /<g clip-path="url\(#sleeveclip-\d+\)" aria-hidden="true"><g clip-path="url\(#hipout-\d+\)">/);
+  assert.match(svg, /<clipPath id="hipout-\d+" clip-rule="evenodd">/);
+});
 test('a tucked top follows the bottoms\' waistband when their outline is known (no gap of skin over a low or curved waistband)', () => {
   const top = new Int16Array(40).fill(-1); for (let x = 5; x < 35; x++) top[x] = 190 - Math.abs(x - 20); // (higher at the sides, lower in the middle)
   const d = tuckCut(pack, null, { k: 4, top }), ys = [...d.matchAll(/(\d+(?:\.\d+)?) (\d+(?:\.\d+)?)/g)].map((m) => [+m[1], +m[2]]);
   const at = (x) => ys.find(([px]) => px === x)?.[1];
   assert.ok(Math.abs(at(80) - (190 * 4 + 12)) <= 8, `the cut sits just inside their top edge in the middle (${at(80)})`);
   assert.ok(at(40) < at(80) - 20, 'and rises with the waistband at the sides');
-  assert.ok(ys.every(([x]) => x >= 5 * 4 && x <= pack.points.waistbandR[0] + 30), 'from the bottoms\' own edge out to just past her waistband, never further');
+  assert.ok(ys.some(([x]) => x === 0) && ys.some(([x]) => x === pack.size[0]), 'right across her, past the bottoms\' own edges (a bodysuit\'s legs mustn\'t show beside them)');
   const svg = dollSVG({ pack, items: { top: mkItem('t', 'tops', { fit: { base: { tuck: true } } }), bottom: mkItem('b', 'bottoms') }, urls, fits: new Map([['t', 'blob:tf'], ['b', 'blob:bf']]), masks: new Map([['b', { k: 4, top }]]) });
   assert.match(svg, /<clipPath id="tuckclip-\d+"[^>]*><path clip-rule="evenodd" d="M0 0H896V1776H0Z M\d+ \d+L/);
 });
 
+test('a belt is drawn as a strap with a buckle: a trouser belt at the waistband, a waist belt at her natural waist', () => {
+  const svgOf = (name) => dollSVG({ pack, items: { acc: mkItem(name, 'accessories', { acc: 'belt', color: { hex: '#3b2a20' } }) }, urls: new Map() });
+  const trouser = svgOf('Black skinny belt'), waist = svgOf('Tan waist belt');
+  assert.match(trouser, /stroke="#3b2a20"/, 'in its colour');
+  assert.match(trouser, new RegExp(`M${pack.points.waistbandL[0] - 6} ${pack.points.waistbandL[1]}Q`), 'from the waistband');
+  assert.match(waist, new RegExp(`M${pack.points.waistL[0] - 6} ${pack.points.waistL[1]}Q`), 'a waist belt sits higher, at her waist');
+  assert.ok(!/<image/.test(trouser.split('class="gar acc')[1] || ''), 'not the coiled photo');
+});
+test('a 2nd necklace hangs lower, a 2nd bracelet sits up the forearm, a 2nd ring goes on the other hand', () => {
+  const u = new Map([['a', 'blob:a'], ['b', 'blob:b']]), meta = new Map([['a', { iw: 100, ih: 100 }], ['b', { iw: 100, ih: 100 }]]);
+  const ys = (kind) => { const svg = dollSVG({ pack, items: { 'acc:neck': mkItem('a', 'accessories', { acc: kind }), 'acc:neck~2': mkItem('b', 'accessories', { acc: kind }) }, urls: u, meta }); return ['a', 'b'].map((id) => +svg.slice(svg.indexOf(`data-id="${id}"`)).match(/<svg x="[-\d.]+" y="([-\d.]+)"/)[1]); };
+  const [y1, y2] = ys('scarf'); assert.ok(y2 > y1 + 20, `a 2nd scarf lower (${y1} → ${y2})`);
+  const two = dollSVG({ pack, items: { 'acc:neck': mkItem('a', 'accessories', { acc: 'necklace', name: 'Gold chain necklace' }), 'acc:neck~2': mkItem('b', 'accessories', { acc: 'necklace', name: 'Gold pendant necklace' }) }, urls: u, meta });
+  const low = (id) => +two.slice(two.indexOf(`data-id="${id}"`)).match(/<path d="M[-\d.]+ [-\d.]+C[-\d.]+ [-\d.]+ [-\d.]+ [-\d.]+ [-\d.]+ ([-\d.]+)S/)[1];
+  assert.ok(low('b') > low('a') + 20, `a 2nd necklace hangs lower (${low('a')} → ${low('b')})`);
+  const cuffs = dollSVG({ pack, items: { 'acc:bracelet': mkItem('a', 'accessories', { acc: 'bracelet' }), 'acc:bracelet~2': mkItem('b', 'accessories', { acc: 'bracelet' }) }, urls: u, meta });
+  const cy = [...cuffs.matchAll(/<g transform="translate\(([\d.]+) ([\d.]+)\) rotate/g)].map((m) => +m[2]); assert.equal(cy.length, 2); assert.ok(cy[1] < cy[0] - 5, 'further up her arm');
+  const rings = dollSVG({ pack, items: { 'acc:rings': mkItem('a', 'accessories', { acc: 'rings' }), 'acc:rings~2': mkItem('b', 'accessories', { acc: 'rings' }) }, urls: u, meta });
+  const rx = ['a', 'b'].map((id) => +rings.slice(rings.indexOf(`data-id="${id}"`)).match(/<svg x="([-\d.]+)"/)[1]); assert.ok(rx[1] < rx[0] - 300, 'the other hand');
+});
+test('sunglasses are drawn front on over her eyes (not an angled photo); a hat photo is placed by its visible part, its brim low on her forehead', () => {
+  const svgOf = (k, name, meta) => dollSVG({ pack, items: { [`acc:${k}`]: mkItem('s', 'accessories', { acc: k, name }) }, urls: new Map([['s', 'blob:s']]), meta });
+  const part = (svg) => svg.slice(svg.indexOf('data-id="s"'));
+  const tort = part(svgOf('sunglasses', 'Tortoiseshell sunglasses'));
+  assert.ok(!/<image /.test(tort.split('</g></g>')[0]), 'not the photo'); assert.match(tort, /stroke="#5a3418"/, 'a tortoiseshell frame'); assert.equal((tort.match(/<rect /g) || []).length, 2, 'two square lenses');
+  assert.match(part(svgOf('sunglasses', 'White cat-eye sunglasses')), /stroke="#f3efe7"[^>]*><path d="M/, 'white cat-eye frames');
+  assert.equal((part(svgOf('sunglasses', 'Black oval sunglasses')).match(/<ellipse /g) || []).length, 2, 'oval lenses');
+  const P = pack.points, hat = part(svgOf('hat', 'Beige bucket hat', new Map([['s', { iw: 1000, ih: 1000, bx: 0.1, by: 0, bw: 0.8, bh: 0.5 }]])));
+  const [, x, y, w, h, vb] = hat.match(/<svg x="([-\d.]+)" y="([-\d.]+)" width="([\d.]+)" height="([\d.]+)" viewBox="([^"]+)"/);
+  assert.equal(vb, '100 0 800 500', 'only the hat, not the empty bottom of its photo'); assert.ok(Math.abs(+w / +h - 1.6) < 0.01);
+  assert.ok(+y + +h > P.hairline[1] + 30 && +y + +h < P.eyes[1] - 10, `the brim comes down over her forehead, above her eyes (${+y + +h})`); assert.ok(Math.abs(+x + +w / 2 - P.head[0]) < 2);
+});
+test('a necklace is drawn hanging round her neck (not its flat product photo): a chain in its metal, a choker high, a coin pendant at the front, pearls as beads', () => {
+  const svgOf = (name, detail = '') => dollSVG({ pack, items: { 'acc:neck': mkItem('n', 'accessories', { acc: 'necklace', name, detail }) }, urls: new Map([['n', 'blob:n']]) });
+  const part = (svg) => svg.slice(svg.indexOf('data-id="n"'));
+  const coin = part(svgOf('Gold coin necklace', 'gold chain necklace with a coin pendant'));
+  assert.ok(!/<image /.test(coin.split('</g>')[0]), 'not the coiled photo'); assert.match(coin, /stroke="#d4a93a"/); assert.match(coin, /<circle /, 'a coin');
+  const depth = (svg) => +part(svg).match(/C[-\d.]+ [-\d.]+ [-\d.]+ [-\d.]+ [-\d.]+ ([-\d.]+)S/)[1];
+  assert.ok(depth(svgOf('Gold choker necklace', 'gold collar choker necklace')) < depth(svgOf('Gold chain necklace', 'gold link chain necklace')) - 25, 'a choker sits high');
+  assert.match(part(svgOf('Pearl necklace', 'single strand pearl necklace')), /stroke-dasharray="0.1 /, 'pearls');
+  assert.equal((part(svgOf('Gold layered necklace', 'three layered fine gold chain necklaces')).match(/stroke="#d4a93a"/g) || []).length, 3, 'three strands');
+  assert.match(part(svgOf('Silver chain necklace', 'silver link chain necklace')), /stroke="#c6c9ce"/);
+});
 test('several accessories are drawn together, each on its own body point', () => {
   const u = new Map([['e', 'blob:e'], ['w', 'blob:w'], ['s', 'blob:s']]), meta = new Map([['e', { iw: 200, ih: 100 }], ['w', { iw: 100, ih: 100 }], ['s', { iw: 300, ih: 100 }]]);
   const svg = dollSVG({ pack, items: { 'acc:earrings': mkItem('e', 'accessories', { acc: 'earrings', name: 'Gold hoops' }), 'acc:watch': mkItem('w', 'accessories', { acc: 'watch' }), 'acc:sunglasses': mkItem('s', 'accessories', { acc: 'sunglasses' }) }, urls: u, meta });
@@ -327,7 +390,8 @@ test('a bag: its own body is found without the strap, it is carried the way its 
   const x = (svg) => +svg.match(/<svg x="([\d.-]+)" y="([\d.-]+)" width="([\d.]+)"/)[1], w = (svg) => +svg.match(/<svg x="[\d.-]+" y="[\d.-]+" width="([\d.]+)"/)[1];
   assert.match(sh, /<g id="fig-(\d+)">[\s\S]*class="basepic"[\s\S]*<\/g><g class="gar acc bag[\s\S]*<use href="#fig-\1" clip-path="url\(#armclip-\1\)"/, 'her arm is drawn again over a shoulder bag (it hangs behind her arm)');
   assert.match(sh, /<use href="#fig-\d+"[^>]*\/><path d="M/, 'and one strap comes over her shoulder in front of her (its other end is behind her arm)');
-  const cl = bag('Black clutch', 'clutch'); assert.doesNotMatch(cl, /<path/, 'a clutch has no strap'); assert.doesNotMatch(cl, /<use /, 'and is held in front of her hand');
+  const cl = bag('Black clutch', 'clutch'); assert.doesNotMatch(cl, /<path/, 'a clutch has no strap'); assert.match(cl, /<g class="gar acc bag[\s\S]*<g clip-path="url\(#handclip-(\d+)\)"[^>]*><use href="#fig-\1" clip-path="url\(#armclip-\1\)"\/><\/g>/, 'her hand is drawn again over a clutch (her fingers close round it)');
+  assert.match(bag('Black top-handle bag', 'handbag'), /<use href="#fig-\d+" clip-path="url\(#armclip-\d+\)"\/>/, 'and over a top-handle bag’s handles');
   assert.ok(Math.abs(x(cl) + w(cl) / 2 - P.handR[0]) < 20, 'a clutch is in her hand');
   assert.ok(w(bag('Red mini crossbody', 'shoulderbag')) < w(bag('Brown leather shoulder bag', 'shoulderbag')), 'a mini bag is smaller');
 });
@@ -578,6 +642,20 @@ test('Style me can use starter pieces but prefers your own', async () => {
   assert.ok(own > 280 && own < 400, `own picked ${own}/400`);
   assert.equal(styleMe([st, b], 'Brunch').top.id, 's', 'a starter piece fills the gap when you have nothing');
 });
+test('Style me never makes a look of a top on its own', async () => {
+  const { styleMe } = await import('../public/js/stylist.js');
+  const t = { id: 't', type: 'tops', occasions: ['Brunch'] }, b = { id: 'b', type: 'bottoms', occasions: ['Work / Office'] }, d = { id: 'd', type: 'dresses', occasions: [] };
+  for (let k = 0; k < 50; k++) { const o = styleMe([t, b], 'Brunch'); assert.equal(o.bottom?.id, 'b', 'a bottom not tagged for it still goes with the top'); }
+  for (let k = 0; k < 20; k++) { const o = styleMe([t, d], 'Brunch'); assert.ok(!o.top && o.dress?.id === 'd', 'no bottoms at all: a dress instead'); }
+  assert.ok(!styleMe([t], 'Brunch').top, 'nothing to go with the top: no look');
+});
+test('a piece made on the model is drawn from its own picture at its place on her (nothing her size is made on opening)', () => {
+  const top = mkItem('t', 'tops'), urls = new Map([['t', 'blob:t']]);
+  const placed = dollSVG({ pack, items: { top }, urls, fits: new Map([['t', 'blob:t']]), places: new Map([['t', { x: 278, y: 290, w: 338, h: 460 }]]) });
+  assert.match(placed, /<image href="blob:t" x="278" y="290" width="338" height="460" preserveAspectRatio="none"/);
+  const full = dollSVG({ pack, items: { top }, urls, fits: new Map([['t', 'blob:fit']]) });
+  assert.match(full, new RegExp(`<image href="blob:fit" x="0" y="0" width="${pack.size[0]}" height="${pack.size[1]}"`));
+});
 test('accessories and bags snap to their body points: earrings split onto both ears, a watch on the wrist', () => {
   const earrings = mkItem('e', 'accessories', { acc: 'earrings' }), meta = new Map([['e', { iw: 200, ih: 100 }], ['w', { iw: 100, ih: 100 }]]);
   const svg = dollSVG({ pack, items: { acc: earrings }, urls: new Map([['e', 'blob:e']]), meta });
@@ -637,7 +715,7 @@ test('pieces made for the model: prompts, the key colour, cleaning a described p
   const { wearPrompt, cleanPiece, parseDescribe, describePrompt } = await import('../lib/ai.js');
   const { starterItem } = await import('../public/starter/items.js');
   const tee = starterItem('starter-black-fitted-tee'), maxi = starterItem('starter-champagne-satin-slip-maxi');
-  assert.match(wearPrompt(tee), /^This is a fashion figure whose body is painted flat green from the neck down, standing on a plain blue background\. Dress her in a black [^.]*\. Nothing else: no other clothing, and everything from the waist down \(no shorts, no trousers, no skirt\) stay bare green, with no marks\. Keep the green body/);
+  assert.match(wearPrompt(tee), /^This is a fashion figure whose body is painted flat green from the neck down, standing on a plain blue background\. Dress her in a black [^.]*\. Nothing else: no other clothing, and everything from the waist down \(no shorts, no trousers, no skirt\) stay bare green, painted flat green like the rest of her body, not skin-coloured, with no marks\. Keep the green body/);
   assert.match(wearPrompt(starterItem('starter-light-wash-wide-leg-jeans'), 'green', 'magenta'), /standing on a plain magenta background\. Dress her in light denim .*no top, no bra.* the magenta background exactly the same/);
   assert.match(wearPrompt(starterItem('starter-camel-wool-coat')), /Dress her in only a camel .*worn open\. Nothing else: .*no trousers/);
   assert.match(wearPrompt(tee, 'magenta'), /painted flat magenta/);
@@ -696,7 +774,7 @@ test('her bare foot shows only inside the shoes, and a sliver of hip outside tro
   const m = bodyCover(pack, { shoes: it('s'), bottom: it('t') }, fits, masks, 1);
   assert.match(m, /<mask id="bodycover-1"/);
   assert.equal((m.match(/<polygon /g) || []).length, 2, 'one outline per foot');
-  assert.ok(m.includes(`y="${config.points.ankleL[1]}"`), 'feet hidden below the ankle except inside the shoes');
+  assert.equal((m.match(/<rect x="[\d.]+" y="1600" width="[\d.]+" height="[\d.]+" fill="#000"\/>/g) || []).length, 2, 'each foot hidden from the top of its shoe down (these shoes start below the ankle), except inside the shoe');
   assert.ok(/<rect x="2\d\d" y="\d+" width="\d+(\.\d)?" height="5" fill="#000"\/>/.test(m), 'hip sliver outside the trousers hidden');
   assert.equal(bodyCover(pack, {}, fits, masks, 1), '', 'nothing worn: her body is untouched');
 });
@@ -866,4 +944,50 @@ test('the wardrobe list: a clash with main joins both sides instead of throwing 
   assert.equal(side.b, 'drop'); assert.equal(side.n, 'ours');
   assert.deepEqual(result.failed, { b: ['taken out on review'] }, 'failed list joined, minus pieces that are in');
   assert.deepEqual(result.blocked, { x: 'twice' });
+});
+
+test('the wardrobe list: an entry one side took off the failed or blocked list stays off', () => {
+  const base = { pieces: {}, failed: { r: ['old'] }, blocked: { r: 'twice', k: 'twice' } };
+  const ours = { pieces: {}, failed: { r: ['old'] }, blocked: { r: 'twice', k: 'twice', z: 'new' } };   // the branch still has the old lists
+  const theirs = { pieces: {}, failed: { r: ['retry with the new drawing instructions'] }, blocked: { k: 'twice' } }; // main unblocked r
+  const { result } = mergeIndex(base, ours, theirs);
+  assert.deepEqual(result.blocked, { k: 'twice', z: 'new' });
+  assert.ok(result.failed.r, 'r stays on the failed list');
+});
+
+test('shoe cut-out regions: ankle shoes start just above the ankle, cowboy boots at mid-calf, knee boots at the knee', async () => {
+  const { regionFor } = await import('../public/js/wear.js');
+  const P = config.points, ankle = Math.min(P.ankleL[1], P.ankleR[1]), knee = Math.min(P.kneeL[1], P.kneeR[1]);
+  const y0 = (name, detail = '') => regionFor('shoes', { points: P, size: config.size }, { name, detail }).y0;
+  assert.equal(y0('Black chelsea boots'), ankle - 50);
+  const cowboy = y0('Cream cowboy boots', 'pointed western cowboy boots');
+  assert.ok(cowboy < ankle - 50 && cowboy > knee, `mid-calf (${knee} < ${cowboy} < ${ankle - 50})`);
+  assert.equal(y0('Tan boots', 'western mid-calf boots'), cowboy);
+  assert.equal(y0('Black over-the-knee boots'), knee - 40);
+});
+
+test('worn prompt: strapless tops say no straps, pumps cover the whole foot, coats keep the legs bare, nothing is skin-coloured', async () => {
+  const { wearPrompt } = await import('../lib/ai.js'), { starterItem } = await import('../public/starter/items.js');
+  const tube = wearPrompt(starterItem('starter-black-tube-top'));
+  assert.match(tube, /strapless: no straps and no sleeves/); assert.match(tube, /not skin-coloured/);
+  assert.doesNotMatch(wearPrompt(starterItem('starter-camel-wool-coat')), /strapless/);
+  assert.match(wearPrompt(starterItem('starter-camel-wool-coat')), /her legs all the way down/);
+  assert.match(wearPrompt({ name: 'Nude kitten heels', type: 'shoes', colors: ['nude'], detail: 'pointed-toe kitten heel pumps' }), /covers her whole foot from the toes to the heel/);
+  assert.doesNotMatch(wearPrompt({ name: 'White running sneakers', type: 'shoes', colors: ['white'], detail: 'lace-up running sneakers' }), /whole foot/);
+  for (const p of [tube, wearPrompt(starterItem('starter-camel-wool-coat'))]) assert.doesNotMatch(p, /mannequin|dress form|\bslip\b/i);
+});
+
+test('pin stand-ins: a halter bodysuit for a halter one (not long-sleeve), pointed heels for pointed (not square-toe mules), leather for leather', async () => {
+  const { recipeScore } = await import('../public/js/stylist.js');
+  const blk = { hex: '#121212' }, it = (id, name, type) => ({ id, starterId: `starter-${id}`, name, type, color: blk });
+  const halter = { name: 'Black halter bodysuit', type: 'bodysuits', colors: ['black'], detail: 'halter neck, fitted' };
+  assert.ok(recipeScore(it('black-halter-bodysuit', 'Black halter bodysuit', 'bodysuits'), halter) > recipeScore(it('black-long-sleeve-wrap-bodysuit', 'Black long-sleeve wrap bodysuit', 'bodysuits'), halter) + 15);
+  const heels = { name: 'Black pointed-toe heels', type: 'shoes', colors: ['black'], detail: 'pointed toe, stiletto heel' };
+  assert.ok(recipeScore(it('black-slingback-heels', 'Black slingback heels', 'shoes'), heels) > recipeScore(it('black-square-toe-mules', 'Black square-toe mules', 'shoes'), heels) + 10);
+  const skirt = { name: 'Black leather midi skirt', type: 'skirts', colors: ['black'], detail: 'high waisted, midi length' };
+  assert.ok(recipeScore(it('black-leather-midi-skirt', 'Black leather midi skirt', 'skirts'), skirt) > recipeScore(it('black-linen-midi-skirt', 'Black linen midi skirt', 'skirts'), skirt) + 15);
+  const shirt = { name: 'Black button-down shirt', type: 'tops', colors: ['black'], detail: 'collared, long sleeves' };
+  assert.ok(recipeScore(it('black-button-down-shirt', 'Black button-down shirt', 'tops'), shirt) > recipeScore(it('black-long-sleeve-workout-top', 'Black long-sleeve workout top', 'tops'), shirt) + 20);
+  const tan = { name: 'Tan heeled sandals', type: 'shoes', colors: ['tan'], detail: 'strappy, block heel' }, near = { hex: '#c08a6a' };
+  assert.ok(recipeScore({ ...it('tan-strappy-heeled-sandals', 'Tan strappy heeled sandals', 'shoes'), color: near }, tan) > recipeScore({ ...it('blush-pink-strappy-heeled-sandals', 'Blush pink strappy heeled sandals', 'shoes'), color: near }, tan), 'the name says tan');
 });

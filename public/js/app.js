@@ -1,6 +1,6 @@
 import { all, get, put, del, uid } from './db.js';
 import { lookCard, shareOrDownload } from './sharecard.js';
-import { OCCASIONS, OCCASION_EMOJI, SEASONS, TYPES, SLOTS, SLOT_LABEL, slotOf, wornSlot, slotLabel, slotKeys, wear } from './data.js';
+import { OCCASIONS, OCCASION_EMOJI, SEASONS, TYPES, SLOTS, SLOT_LABEL, slotOf, wornSlot, slotLabel, slotKeys, wear, takeOff, takeOffAccessories, outfitOf } from './data.js';
 import { SECTIONS, HOTSPOTS, sectionOf, layoutSection, artBox, trackLayout, bindCloset } from './closet.js';
 import { loadImage, toCanvas, removeBackground, canvasToBlob, trimTransparent } from './cutout.js';
 import { palette, colorName } from './color.js';
@@ -45,7 +45,7 @@ const S = {
   items: [], outfits: [], wears: [], inspos: [], profile: null, plans: [], wishlist: [],
   loc: (() => { try { return JSON.parse(store.get('loc', 'null')); } catch { return null; } })(), forecast: null, weatherError: '',
   pack: { days: 3, band: 'auto', moods: [], result: null, checked: new Set() },
-  urls: lazyUrls(), fits: new Map(), fitBoxes: new Map(), bases: new Map(), fitMask: new Map(), fitBlobs: new Map(), fitSig: new Map(), fitPending: new Set(),
+  urls: lazyUrls(), fits: new Map(), fitBoxes: new Map(), bases: new Map(), fitMask: new Map(), fitBlobs: new Map(), fitPlace: new Map(), fitSig: new Map(), fitPending: new Set(),
   view: 'today', planTab: 'week', mood: '', drawer: 'fit', lastTab: '',
   scene: store.get('scene', 'doll') === 'doll' ? 'doll' : 'closet', // 'doll' = Dress up (the mannequin at the mirror); 'closet' = the walk-in closet
   game: (() => { try { return { ...gameInitial(), ...JSON.parse(store.get('game', '{}')) }; } catch { return gameInitial(); } })(),
@@ -101,11 +101,25 @@ function paintSheet(html, title) {
   (prev && m.querySelector('#' + CSS.escape(prev)) || $('#mtitle', m)).focus();
 }
 
+/** Fetch the model's art; tried again a few times, and again when the phone comes back online, so one dropped download doesn't leave her blank. */
+let dollTries = 0;
+function getDoll() {
+  return loadPack().then((p) => {
+    dollPack = p; dollFailed = !p;
+    if (!p && ++dollTries < 4) { setTimeout(getDoll, 1500 * dollTries); dollFailed = false; } // (a moment later, then a bit longer)
+    if (S.view === 'tryon' && S.scene === 'doll') renderTryon(); fillFigures();
+    return p;
+  });
+}
+addEventListener('online', () => { if (!dollPack) { dollTries = 0; getDoll(); } importPreloaded(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !dollPack && dollFailed) { dollTries = 0; getDoll(); } });
+
 async function load() {
   let profiles;
   profiles = await all('profile'); S.profile = profiles[0] || null;
   if (S.profile?.modelBase) setMyBody(url('mymodel', S.profile.modelBase), S.profile.modelAt || 1); // your own model, made with "Make my model"
-  loadPack().then((p) => { dollPack = p; dollFailed = !p; if (S.view === 'tryon' && S.scene === 'doll') renderTryon(); fillFigures(); }); // don't hold up the first screen on the doll's art
+  getDoll(); // don't hold up the first screen on the doll's art
+  try { navigator.storage?.persist?.().catch(() => {}); } catch { /* not offered */ } // (asks the browser not to clear the wardrobe when space runs low)
   [S.items, S.outfits, S.wears, S.inspos, S.plans, S.wishlist] = await Promise.all(['items', 'outfits', 'wears', 'inspos', 'plans', 'wishlist'].map(all));
   if (S.profile?.photo) url('profile', S.profile.photo);
   // starter pieces that aren't Ready never reach the closet or the model: they stay in the database until remade (their batch makes them again)
@@ -137,10 +151,16 @@ function composeWorker() {
   return (id, url, box, size) => dead ? Promise.reject(new Error('worker failed')) : new Promise((ok, no) => { waiting.set(id, [ok, no]); w.postMessage({ id, url: new URL(url, location.href).href, box, size }); setTimeout(() => waiting.has(id) && fail(), 30000); });
 }
 
-async function importPreloaded() {
+let importRunning = null, indexTries = 0;
+/** Add the preloaded wardrobe (one run at a time; the list tried again shortly when it couldn't be fetched). */
+function importPreloaded() {
+  if (!importRunning) importRunning = addPreloaded().then((got) => { importRunning = null; if (got === 'noindex' && ++indexTries < 4) setTimeout(importPreloaded, 4000 * indexTries); }, () => { importRunning = null; });
+  return importRunning;
+}
+async function addPreloaded() {
   if (store.get('hidestarter', '') === '1') return;
   if (!store.get('restore_x_v1', '')) { store.set('starter_removed', '[]'); store.set('preloaded', ''); store.set('restore_x_v1', '1'); } // (the ✕ briefly deleted pieces instead of taking them off: bring them back once)
-  let idx; try { const r = await fetch('/starter/made/index.json', { cache: 'no-cache' }); if (!r.ok) return; idx = await r.json(); } catch { return; }
+  let idx; try { const r = await fetch('/starter/made/index.json', { cache: 'no-cache' }); if (!r.ok) return 'noindex'; idx = await r.json(); } catch { return 'noindex'; }
   if (!idx?.pieces) return;
   // a preloaded piece taken out of the wardrobe on review (now failed or blocked there) leaves the closet too; one you made yours stays
   const withdrawn = S.items.filter((i) => i.preloaded && starter.isStarter(i) && !idx.pieces[i.starterId] && (idx.failed?.[i.starterId] || idx.blocked?.[i.starterId])).map((i) => i.id);
@@ -153,7 +173,6 @@ async function importPreloaded() {
   }
   if (String(idx.version) === store.get('preloaded', '')) return;
   let removed; try { removed = new Set(JSON.parse(store.get('starter_removed', '[]'))); } catch { removed = new Set(); }
-  const pack = dollPack || await loadPack(); if (!pack) return;
   let added = 0, updated = 0;
   let busyUntil = 0;
   const pictures = async (sid, p) => { // the closet picture, and for a piece drawn on her, the piece placed on a picture the size of the model
@@ -274,45 +293,74 @@ async function analyseAll() {
 
 /** slot -> item objects for a {slot: id} map or an id list. */
 function outfitItems(src) {
-  const ids = Array.isArray(src) ? src : Object.values(src);
   const out = {};
-  ids.map(itemById).filter(Boolean).forEach((i) => { out[wornSlot(i)] = i; queueFit(i); });
+  for (const [k, id] of Object.entries(reslot(src))) { const i = itemById(id); if (i) { out[k] = i; queueFit(i); } }
   return out;
+}
+/** A {key: id} map with each piece under the key its category gives now (a piece moved from Bottoms to Tops is worn as a top);
+ * accessory layers keep their order. An id list is put on piece by piece. */
+function reslot(src) {
+  if (Array.isArray(src)) return outfitOf(src.map(itemById));
+  const keep = {}, moved = [];
+  for (const [k, id] of Object.entries(src)) { const i = itemById(id); if (!i) continue; if (k.split('~')[0] === wornSlot(i)) keep[k] = id; else moved.push(i); }
+  return moved.reduce((o, i) => (Object.values(o).includes(i.id) ? o : wear(o, i)), keep);
 }
 
 /** The base picture to show under these items: base.png, or (under a short skirt or dress) base.png with the shorts below the hem hidden. */
 function baseFor(items) {
-  const parts = Object.values(items).filter((i) => (i.type === 'dresses' || i.type === 'skirts') && S.fitBlobs.has(i.id));
+  const parts = Object.values(items).filter((i) => (i.type === 'dresses' || i.type === 'skirts') && (S.fitBlobs.has(i.id) || S.fitPlace.has(i.id)));
   if (!parts.length || !dollPack) return '';
   const key = parts.map((i) => i.id + S.fitSig.get(i.id)).join('|');
   if (S.bases.has(key)) return S.bases.get(key) || '';
   S.bases.set(key, null);
-  baseUnder(dollPack, parts.map((i) => S.fitBlobs.get(i.id))).then((u) => { S.bases.set(key, u); if (u) (S.view === 'tryon' ? mountStage() : render()); }).catch(() => {});
+  Promise.all(parts.map((i) => (S.fitPlace.has(i.id) ? placedCanvas(i) : S.fitBlobs.get(i.id)))).then((list) => baseUnder(dollPack, list)).then((u) => { S.bases.set(key, u); if (u) (S.view === 'tryon' ? mountStage() : render()); }).catch(() => {});
   return '';
 }
 
+/** A piece made on the model, drawn at its place on a picture her size (only where a whole picture is needed: the shorts under a short skirt). */
+async function placedCanvas(item) {
+  const { img, url: u } = await loadImage(item.cutout), b = item.wornBox, c = document.createElement('canvas'); c.width = dollPack.size[0]; c.height = dollPack.size[1];
+  c.getContext('2d').drawImage(img, b.x, b.y, b.w, b.h); URL.revokeObjectURL(u); return c;
+}
+/** The see-through map of a piece made on the model, from its own small picture and its place on her: the same map maskFromBlob makes of
+ *  the picture her size, without making that picture (the slow part of opening the app). */
+async function maskFromPlaced(item) {
+  const { img, url: u } = await loadImage(item.cutout); URL.revokeObjectURL(u);
+  return maskOf(img, (g) => { const b = item.wornBox; g.drawImage(img, b.x / 4, b.y / 4, b.w / 4, b.h / 4); }, dollPack.size[0], dollPack.size[1]);
+}
 /** A quarter-size see-through map of a fitted picture, so a tap picks the piece you touched. */
 async function maskFromBlob(blob) {
   const { img, url: u } = await loadImage(blob); URL.revokeObjectURL(u);
-  const w = Math.round(img.naturalWidth / 4), h = Math.round(img.naturalHeight / 4), c = document.createElement('canvas'); c.width = w; c.height = h;
-  const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0, w, h); const d = g.getImageData(0, 0, w, h).data, data = new Uint8Array(w * h);
+  return maskOf(img, (g, w, h) => g.drawImage(img, 0, 0, w, h), img.naturalWidth, img.naturalHeight);
+}
+function maskOf(img, draw, fullW, fullH) {
+  const w = Math.round(fullW / 4), h = Math.round(fullH / 4), c = document.createElement('canvas'); c.width = w; c.height = h;
+  const g = c.getContext('2d', { willReadFrequently: true }); draw(g, w, h); const d = g.getImageData(0, 0, w, h).data, data = new Uint8Array(w * h);
   let x0 = w, y0 = h, x1 = -1, y1 = -1;
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) if (d[(y * w + x) * 4 + 3] > 40) { data[y * w + x] = 1; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
-  const k = img.naturalWidth / w, top = new Int16Array(w).fill(-1); // (top: the piece's upper edge in each column, where a top tucked into it is cut)
+  const k = fullW / w, top = new Int16Array(w).fill(-1); // (top: the piece's upper edge in each column, where a top tucked into it is cut)
   for (let x = 0; x < w; x++) for (let y = 0; y < h; y++) if (data[y * w + x]) { top[x] = y; break; }
   return { w, h, data, k, top, box: x1 < 0 ? null : { x: x0 * k, y: y0 * k, w: (x1 - x0 + 1) * k, h: (y1 - y0 + 1) * k } };
 }
-
 /** Fit a worn piece to the body in the background (landmarks are suggested the first time and kept on the piece); the figure redraws when it's ready. */
 function queueFit(item) {
   if (!dollPack || !(groupOf(item.type) || item.worn || item.wornLazy) || !item.cutout) return;
   const sig = fitSignature(item, dollPack), key = item.id + sig;
   if (S.fitSig.get(item.id) === sig || S.fitPending.has(key)) return;
   S.fitPending.add(key);
+  if (item.wornLazy && item.wornBox && !item.worn?.size) { // made on the model: its own picture is drawn at its place on her, so nothing her size is made each time the app opens
+    maskFromPlaced(item).then((fm) => {
+      S.fitPending.delete(key); const old = S.fits.get(item.id); if (old && !S.fitPlace.has(item.id)) setTimeout(() => URL.revokeObjectURL(old), 5000);
+      S.fitMask.set(item.id, fm); if (fm.box) S.fitBoxes.set(item.id, fm.box); S.fits.set(item.id, S.urls.get(item.id)); S.fitPlace.set(item.id, item.wornBox); S.fitBlobs.delete(item.id); S.fitSig.set(item.id, sig);
+      clearTimeout(S.fitTimer); S.fitTimer = setTimeout(() => (S.view === 'tryon' ? mountStage() : (S.view === 'plan' && S.planTab === 'diary') || S.view === 'inspo' ? render() : fillFigures(true)), 60);
+    }).catch(() => S.fitPending.delete(key));
+    return;
+  }
   fitItem(item, dollPack).then(async (r) => {
     S.fitPending.delete(key);
     if (!r) return;
-    const old = S.fits.get(item.id); if (old) setTimeout(() => URL.revokeObjectURL(old), 5000); // (after the figure has redrawn with the new one)
+    const old = S.fits.get(item.id); if (old && !S.fitPlace.has(item.id)) setTimeout(() => URL.revokeObjectURL(old), 5000); // (after the figure has redrawn with the new one; a placed piece's is its own picture, still in use)
+    S.fitPlace.delete(item.id);
     const fm = await maskFromBlob(r.blob); S.fitMask.set(item.id, fm); if (fm.box) S.fitBoxes.set(item.id, fm.box); S.fits.set(item.id, r.url); S.fitBlobs.set(item.id, r.blob); S.fitSig.set(item.id, sig);
     if (!item.marks && r.marks) { item.marks = r.marks; S.fitSig.set(item.id, fitSignature(item, dollPack)); await put('items', item, { sync: true }); } // (worked out, not an edit: it mustn't win over an edit from another device)
     clearTimeout(S.fitTimer); S.fitTimer = setTimeout(() => (S.view === 'tryon' ? mountStage() : (S.view === 'plan' && S.planTab === 'diary') || S.view === 'inspo' ? render() : fillFigures(true)), 60); // (elsewhere only the model pictures change, so nothing else on the page is redrawn)
@@ -328,7 +376,7 @@ const hairMarks = () => { // your own "Adjust fit" landmarks, per style (dropped
 const myHair = () => hairOf(dollPack, S.hairStyle, S.hairColor, hairMarks());
 /** Model pictures drawn before the model's art had loaded (Today's looks) are filled in once it has, without redrawing the page. */
 function fillFigures(all = false) { if (dollPack) document.querySelectorAll('[data-fig]').forEach((el) => { if (all || !el.firstElementChild) el.innerHTML = figure(el.dataset.fig.split(','), 'mini', el.dataset.tuck ? { tuck: el.dataset.tuck === '1' } : {}); }); }
-function figure(src, cls = '', { tuck = null } = {}) { return dollPack ? dollSVG({ pack: dollPack, items: outfitItems(src), urls: S.urls, hair: myHair(), fits: S.fits, base: baseFor(outfitItems(src)), fitBoxes: S.fitBoxes, masks: S.fitMask, meta: S.meta, cls, tuck }) : ''; }
+function figure(src, cls = '', { tuck = null } = {}) { return dollPack ? dollSVG({ pack: dollPack, items: outfitItems(src), urls: S.urls, hair: myHair(), fits: S.fits, places: S.fitPlace, base: baseFor(outfitItems(src)), fitBoxes: S.fitBoxes, masks: S.fitMask, meta: S.meta, cls, tuck }) : ''; }
 const hanger = '<svg class="hang" aria-hidden="true" viewBox="0 0 44 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M22 2a4 4 0 1 1 3 6.5L22 10 3 16h38L22 10"/></svg>';
 
 /* ───────────────────────── router ───────────────────────── */
@@ -1052,9 +1100,9 @@ function stageHTML() {
     const items = outfitItems(S.outfit), done = aiFor(items);
     return `<img class="myphoto" src="${done ? S.ai.image : url('profile')}" alt="${done ? `Your photo wearing ${Object.values(items).map((i) => i.name).join(', ')}` : 'Your photo'}">`;
   }
-  if (dollFailed) return '<p class="muted dollhint" role="alert">The model picture couldn’t load. Check your connection and reload.</p>';
+  if (dollFailed) return '<p class="muted dollhint" role="alert">The model picture couldn’t load. Check your connection, then <button class="ghost sm" data-act="dollretry">Try again</button></p>';
   if (!dollPack) return '<p class="muted dollhint" role="status">Getting the model ready…</p>';
-  return dollSVG({ pack: dollPack, items: outfitItems(S.outfit), urls: S.urls, hair: myHair(), fits: S.fits, base: baseFor(outfitItems(S.outfit)), fitBoxes: S.fitBoxes, masks: S.fitMask, meta: S.meta, debug: S.dbgPts, selected: S.adjust && Object.values(S.outfit).includes(S.adjust) ? S.adjust : '' });
+  return dollSVG({ pack: dollPack, items: outfitItems(S.outfit), urls: S.urls, hair: myHair(), fits: S.fits, places: S.fitPlace, base: baseFor(outfitItems(S.outfit)), fitBoxes: S.fitBoxes, masks: S.fitMask, meta: S.meta, debug: S.dbgPts, selected: S.adjust && Object.values(S.outfit).includes(S.adjust) ? S.adjust : '' });
 }
 function mountStage() { if (S.scene === 'closet' && S.view === 'tryon') return wicRefresh(); const el = $('#stage'); if (el) el.innerHTML = stageHTML(); }
 const refreshStage = mountStage;
@@ -1305,7 +1353,7 @@ function wicPanel(sec, W, H, x) {
     inner = layoutSection(sec, list.map((i) => ({ id: i.id, ar: itemRatio(i) }))).map((p) => { const it = itemById(p.id);
       return `${p.hanger ? `<span class="wic-hanger" aria-hidden="true" style="left:${pct(p.hanger[0], iw)};top:${pct(p.hanger[1] - 6, ih)}"></span>` : ''}<button class="wic-item ${worn.has(it.id) ? 'worn' : ''} ${S.picking && S.pick.includes(it.id) ? 'picked' : ''} ${starter.isStarter(it) ? 'is-starter' : ''}" style="left:${pct(p.x, iw)};top:${pct(p.y, ih)};width:${pct(p.w, iw)};height:${pct(p.h, ih)}" data-act="wicitem" data-id="${it.id}" aria-label="${esc(it.name)}${worn.has(it.id) ? ' (in your outfit)' : ''}"><img src="${url(it.id)}" alt="" draggable="false"></button>`; }).join('');
   } else if (sec.k === 'mirror') {
-    const fig = dollPack ? dollSVG({ pack: dollPack, items: outfitItems(S.outfit), urls: S.urls, hair: myHair(), fits: S.fits, base: baseFor(outfitItems(S.outfit)), fitBoxes: S.fitBoxes, masks: S.fitMask, meta: S.meta, cls: 'wic-doll', label: 'You, in the mirror' }) : '';
+    const fig = dollPack ? dollSVG({ pack: dollPack, items: outfitItems(S.outfit), urls: S.urls, hair: myHair(), fits: S.fits, places: S.fitPlace, base: baseFor(outfitItems(S.outfit)), fitBoxes: S.fitBoxes, masks: S.fitMask, meta: S.meta, cls: 'wic-doll', label: 'You, in the mirror' }) : '';
     inner = `<button class="wic-mirrorfig" data-act="wicmirror" aria-label="Open the mirror to try it on">${fig}</button>`;
   }
   const n = list.length;
@@ -1401,7 +1449,7 @@ function finderHTML() {
   const nf = (FIND.color !== 'all') + (FIND.occ !== 'all'), any = FIND.q || FIND.type !== 'all' || nf;
   const tile = (i) => `<div class="tile"><button class="pick ${on.has(i.id) ? 'on' : ''}" aria-pressed="${on.has(i.id)}" data-act="wear" data-id="${i.id}"><img src="${url(i.id)}" alt="" loading="lazy" draggable="false"><span>${esc(i.name)}</span></button>${on.has(i.id) ? `<button class="tile-x" data-act="unwear" data-id="${i.id}" aria-label="Take ${esc(i.name)} off"><span aria-hidden="true">✕</span></button>` : ''}</div>`;
   // one carousel per kind of piece (swipe sideways through tops, then the next row is bottoms...)
-  const rows = Object.entries(TYPES).map(([k, t]) => { const l = list.filter((i) => i.type === k); return l.length ? `<section class="car" aria-label="${t.label}"><h3 class="car-h"><span aria-hidden="true">${t.emoji}</span> ${t.label} <small>${l.length}</small><span class="car-nav"><button class="car-btn car-grid" data-act="cargrid" data-v="${k}" aria-label="See all ${t.label} on one page">${GRID_ICON}</button><button class="car-btn" data-act="carl" aria-label="Back through ${t.label}">‹</button><button class="car-btn" data-act="carr" aria-label="More ${t.label}">›</button></span></h3><div class="car-row" data-type="${k}">${l.map(tile).join('')}</div></section>` : ''; }).join('');
+  const rows = Object.entries(TYPES).map(([k, t]) => { const l = list.filter((i) => i.type === k); return l.length ? `<section class="car" aria-label="${t.label}"><h3 class="car-h"><span aria-hidden="true">${t.emoji}</span> ${t.label} <small>${l.length}</small>${t.slot === 'acc' ? accOffHTML() : ''}<span class="car-nav"><button class="car-btn car-grid" data-act="cargrid" data-v="${k}" aria-label="See all ${t.label} on one page">${GRID_ICON}</button><button class="car-btn" data-act="carl" aria-label="Back through ${t.label}">‹</button><button class="car-btn" data-act="carr" aria-label="More ${t.label}">›</button></span></h3><div class="car-row" data-type="${k}">${l.map(tile).join('')}</div></section>` : ''; }).join('');
   return `<section class="finder" aria-label="Your wardrobe">
     <div class="findbar"><input type="search" id="fq" aria-label="Search your wardrobe" placeholder="Search: satin, black, work, linen…" value="${esc(FIND.q)}" autocomplete="off">
       <button class="ghost ${S.fOpen ? 'on' : ''}" data-act="ftoggle" aria-expanded="${!!S.fOpen}" aria-controls="ffilters">Filters${nf ? ` · ${nf}` : ''}</button>${any ? '<button class="ghost" data-act="fclear">Clear</button>' : ''}</div>
@@ -1414,11 +1462,16 @@ function finderHTML() {
     ${S.items.length ? `${rows}${list.length ? '' : '<p class="muted">Nothing matches. Try fewer filters.</p>'}` : emptyCloset()}
   </section>`;
 }
+/** On the accessories row: how many are on her, and a button that takes them all off at once (tap pieces to put several on). */
+function accOffHTML() {
+  const n = Object.keys(S.outfit).filter((k) => k.startsWith('acc') && S.outfit[k]).length;
+  return n ? `<button class="chip accoff" data-act="accoff" aria-label="Take all ${n} accessories off">${n} on · <span aria-hidden="true">✕</span> All off</button>` : '';
+}
 const GRID_ICON = '<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z"/></svg>';
 /** One kind of piece (tops, dresses…) as a grid filling the page: everything that matches the finder, tap one to put it on. */
 function gridHTML(type) {
   const t = TYPES[type], list = findPieces().filter((i) => i.type === type), on = new Set(Object.values(S.outfit));
-  return `<div class="pgrid-head"><p class="muted">${list.length} piece${list.length === 1 ? '' : 's'}${FIND.q || FIND.color !== 'all' || FIND.occ !== 'all' ? ' matching your search' : ''} · tap one to put it on</p><button class="ghost" data-act="gridclose">Done</button></div>
+  return `<div class="pgrid-head"><p class="muted">${list.length} piece${list.length === 1 ? '' : 's'}${FIND.q || FIND.color !== 'all' || FIND.occ !== 'all' ? ' matching your search' : ''} · tap one to put it on${t.slot === 'acc' ? ', or several' : ''}</p>${t.slot === 'acc' ? accOffHTML() : ''}<button class="ghost" data-act="gridclose">Done</button></div>
     <div class="pgrid">${list.map((i) => `<div class="tile"><button class="pick ${on.has(i.id) ? 'on' : ''}" aria-pressed="${on.has(i.id)}" data-act="gridwear" data-id="${i.id}"><img src="${url(i.id)}" alt="" loading="lazy" draggable="false"><span>${esc(i.name)}</span></button>${on.has(i.id) ? `<button class="tile-x" data-act="gridoff" data-id="${i.id}" aria-label="Take ${esc(i.name)} off"><span aria-hidden="true">✕</span></button>` : ''}</div>`).join('') || '<p class="muted">Nothing here yet.</p>'}</div>`;
 }
 function openGrid(type) {
@@ -1622,10 +1675,10 @@ async function dollCanvas() {
   if (!dollOn() || !dollPack) return null;
   const items = outfitItems(S.outfit), urls = new Map();
   const fits = new Map();
-  for (const it of Object.values(items)) { urls.set(it.id, await blobToData(it.cutout)); if (S.fitBlobs.has(it.id)) fits.set(it.id, await blobToData(S.fitBlobs.get(it.id))); }
+  for (const it of Object.values(items)) { urls.set(it.id, await blobToData(it.cutout)); if (S.fitPlace.has(it.id)) fits.set(it.id, urls.get(it.id)); else if (S.fitBlobs.has(it.id)) fits.set(it.id, await blobToData(S.fitBlobs.get(it.id))); }
   const bodyFile = dollPack.layers.body, baseData = await blobToData(await (await fetch(baseFor(items) || dollPack.files[bodyFile])).blob()); // an SVG drawn as an image can't fetch files either
   let hair = myHair(); if (hair) hair = { ...hair, href: await blobToData(await (await fetch(hair.href)).blob()) }; // (an SVG drawn as an image can't fetch files)
-  const svg = dollSVG({ pack: { ...dollPack, files: { ...dollPack.files, [bodyFile]: baseData } }, items, urls, fits, hair });
+  const svg = dollSVG({ pack: { ...dollPack, files: { ...dollPack.files, [bodyFile]: baseData } }, items, urls, fits, places: S.fitPlace, hair });
   const img = new Image(); img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   try { await img.decode(); } catch { return null; }
   const [, , w, h] = dollPack.view, c = document.createElement('canvas'); c.width = w; c.height = h; c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
@@ -1861,6 +1914,7 @@ async function handleClick(e) {
     case 'pickmode': S.picking = !S.picking; S.pick = []; return renderCloset();
     case 'cftoggle': S.cfOpen = !S.cfOpen; return renderCloset();
     case 'cgrid': S.closetGrid = v; S.gridN = GRID_PAGE; renderCloset(); return window.scrollTo({ top: 0 });
+    case 'dollretry': dollTries = 0; dollFailed = false; renderTryon(); getDoll(); return importPreloaded();
     case 'cgridmore': S.gridN = (S.gridN || GRID_PAGE) + GRID_PAGE * 2; return renderCloset();
     case 'cgridclose': S.closetGrid = null; return renderCloset();
     case 'pickcancel': S.picking = false; S.pick = []; return S.view === 'tryon' && S.scene === 'closet' ? wicRefresh() : renderCloset();
@@ -1924,13 +1978,16 @@ async function handleClick(e) {
     case 'display': if (S.profile) { S.profile.display = v; await put('profile', S.profile); } return renderTryon();
     case 'setup': return openModelModal();
     case 'clear': S.outfit = {}; return renderTryon();
+    case 'accoff': { // every accessory off at once (the grid, if open, stays open)
+      S.outfit = takeOffAccessories(S.outfit); if (S.adjust && !Object.values(S.outfit).includes(S.adjust)) S.adjust = Object.values(S.outfit).at(-1) || null;
+      if (S.grid) paintSheet(gridHTML(S.grid), $('#mtitle').innerHTML); return renderTryon(); }
     case 'fcolor': S.filter.color = v; return renderCloset();
     case 'foccas': S.filter.occ = v; return renderCloset();
     case 'ftyp': FIND.type = v; FIND.more = 0; return refreshFinder();
     case 'fcol': FIND.color = v; FIND.more = 0; return refreshFinder();
     case 'focc': FIND.occ = v; FIND.more = 0; return refreshFinder();
     case 'unwear': { // the ✕ on a piece you're wearing takes it off the model (it stays in your wardrobe)
-      for (const k of Object.keys(S.outfit)) if (S.outfit[k] === id) delete S.outfit[k];
+      S.outfit = takeOff(S.outfit, id);
       if (S.adjust === id) S.adjust = Object.values(S.outfit).at(-1) || null;
       return renderTryon();
     }

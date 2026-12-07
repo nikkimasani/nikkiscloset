@@ -5,7 +5,8 @@
 //   node scripts/merge-index.mjs <base.json> <ours.json> <theirs.json> > index.json      (ours = the wardrobe branch, theirs = main)
 //
 // Each piece: kept by both, the newer drawing (its t) wins; kept by one side only, it stays if that side made or remade it, and goes if
-// the other side took out the drawing they both had. Failed and blocked lists are joined, minus pieces that are in the result.
+// the other side took out the drawing they both had. Failed and blocked lists are joined, minus pieces that are in the result and entries
+// one side took off a list since they split (main moving blocked pieces back to failed must not be undone by the branch's old list).
 // Also writes to stderr, one per line, which side's picture each kept piece uses ("ours <id>" / "theirs <id>") and the pieces dropped
 // ("drop <id>"), so the workflow can settle clashing .webp files the same way.
 import { readFileSync } from 'node:fs';
@@ -20,7 +21,12 @@ export function mergeIndex(base, ours, theirs) {
     else if (o) { if (!same(o, b)) { pieces[id] = o; side[id] = 'ours'; } else side[id] = 'drop'; } // (main took out the drawing both had)
     else if (t) { if (!same(t, b)) { pieces[id] = t; side[id] = 'theirs'; } else side[id] = 'drop'; } // (the branch took it out)
   }
-  const join = (k) => { const out = { ...(theirs?.[k] || {}), ...(ours?.[k] || {}) }; for (const id of Object.keys(pieces)) delete out[id]; return out; };
+  const join = (k) => {
+    const out = { ...(theirs?.[k] || {}), ...(ours?.[k] || {}) };
+    for (const id of Object.keys(base?.[k] || {})) if (!(id in (ours?.[k] || {})) || !(id in (theirs?.[k] || {}))) delete out[id]; // one side took it off the list: it stays off
+    for (const id of Object.keys(pieces)) delete out[id];
+    return out;
+  };
   return { result: { version: Math.max(ours?.version || 0, theirs?.version || 0, Date.now()), pieces, failed: join('failed'), blocked: join('blocked') }, side };
 }
 

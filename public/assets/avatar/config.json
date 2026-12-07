@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 12,
   "id": "base",
   "name": "Base model",
   "about": "base.png is shown exactly as it is, at its own proportions. Nothing here draws the body. The numbers below are only coordinates laid over the picture, in the picture's own pixels (896 x 1776), so clothes know where to go. Turn on the debug overlay (Customize > Anchors) to see them on the picture, then edit them here. The armpit, crotch, waistband and arm points are where a garment's matching landmarks (neckline, armpits, crotch, hems, sleeve ends) are warped to; the body's outline for the 'widen to the body' pass is read from base.png's own transparency.",
@@ -143,6 +143,14 @@
     "necklace": [
       448,
       332
+    ],
+    "neckBaseL": [
+      392,
+      300
+    ],
+    "neckBaseR": [
+      504,
+      300
     ],
     "handL": [
       166,
@@ -783,6 +791,11 @@
     },
     "necklace": {
       "at": "necklace",
+      "draw": "chain",
+      "from": [
+        "neckBaseL",
+        "neckBaseR"
+      ],
       "w": 150,
       "anchor": [
         0.5,
@@ -828,6 +841,10 @@
     },
     "sunglasses": {
       "at": "eyes",
+      "draw": "shades",
+      "gap": 72,
+      "lw": 60,
+      "lh": 40,
       "w": 138,
       "anchor": [
         0.5,
@@ -835,11 +852,37 @@
       ]
     },
     "hat": {
-      "at": "head",
-      "w": 230,
+      "at": "hairline",
+      "off": [
+        0,
+        50
+      ],
+      "w": 250,
       "anchor": [
         0.5,
-        0.72
+        1.0
+      ],
+      "variants": [
+        {
+          "match": "beret",
+          "w": 205,
+          "off": [
+            10,
+            34
+          ],
+          "anchor": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "match": "cap|baseball",
+          "w": 190,
+          "off": [
+            0,
+            40
+          ]
+        }
       ]
     },
     "headband": {
@@ -861,10 +904,28 @@
     },
     "belt": {
       "at": "belt",
+      "draw": "strap",
+      "from": [
+        "waistbandL",
+        "waistbandR"
+      ],
+      "t": 16,
+      "sag": 10,
       "w": 337,
       "anchor": [
         0.5,
         0.5
+      ],
+      "variants": [
+        {
+          "match": "waist|wide|corset|obi|cinch",
+          "from": [
+            "waistL",
+            "waistR"
+          ],
+          "t": 30,
+          "sag": 6
+        }
       ]
     },
     "scarf": {
@@ -872,7 +933,7 @@
       "w": 150,
       "anchor": [
         0.5,
-        0.15
+        0.06
       ]
     },
     "handbag": {

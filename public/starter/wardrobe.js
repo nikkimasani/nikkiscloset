@@ -589,6 +589,8 @@ const STAPLES = {
   accessories: [
     ['silk scarf', 'accessories', 'all', 'WB', 'silk square scarf', 'navy, burgundy, ivory, chocolate brown, light blue, blush pink, olive'],
     ['leather belt', 'accessories', 'all', 'WC', 'leather belt with a gold buckle', 'black, chocolate brown, tan, white, burgundy, cream'],
+    ['waist belt', 'accessories', 'all', 'WD', 'wide leather waist belt with a gold buckle, worn over dresses and blazers', 'black, chocolate brown, tan, camel, cream, burgundy'],
+    ['skinny belt', 'accessories', 'all', 'WC', 'skinny leather trouser belt with a small gold buckle', 'black, chocolate brown, tan, white'],
     ['cat-eye sunglasses', 'accessories', 'warm', 'CB', 'cat-eye sunglasses with dark lenses', 'black, red, cream, chocolate brown'],
     ['claw clip', 'accessories', 'all', 'C', 'large hair claw clip', 'tortoiseshell=brown, cream, white, blush pink, gold'],
     ['headband', 'accessories', 'all', 'B', 'padded headband', 'black, chocolate brown, navy, burgundy, blush pink, olive'],
