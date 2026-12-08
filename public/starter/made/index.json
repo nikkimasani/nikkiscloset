@@ -1,5 +1,5 @@
 {
- "version": 1796691266648,
+ "version": 1796728669349,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -44129,6 +44129,103 @@
     "#4b4b47"
    ],
    "t": 1796691255407
+  },
+  "starter-white-denim-bootcut-jeans": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 654,
+    "w": 452,
+    "h": 1052
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f6f6f8",
+    "name": "White"
+   },
+   "colors": [
+    "#f6f6f8",
+    "#c8c6ca"
+   ],
+   "t": 1796728629960
+  },
+  "starter-camel-polo-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 194,
+    "y": 236,
+    "w": 524,
+    "h": 1468
+   },
+   "v": 5,
+   "color": {
+    "hex": "#a86a44",
+    "name": "Tan"
+   },
+   "colors": [
+    "#a86a44",
+    "#784935"
+   ],
+   "t": 1796728634611
+  },
+  "starter-oatmeal-polo-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 132,
+    "y": 262,
+    "w": 630,
+    "h": 1444
+   },
+   "v": 5,
+   "color": {
+    "hex": "#a88b74",
+    "name": "Camel"
+   },
+   "colors": [
+    "#a88b74",
+    "#daa986",
+    "#785947"
+   ],
+   "t": 1796728640421
+  },
+  "starter-chocolate-brown-v-neck-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 134,
+    "y": 290,
+    "w": 626,
+    "h": 694
+   },
+   "v": 5,
+   "color": {
+    "hex": "#452b24",
+    "name": "Brown"
+   },
+   "colors": [
+    "#452b24",
+    "#190c06"
+   ],
+   "t": 1796728645953
+  },
+  "starter-white-wedge-sandals": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 1534,
+    "w": 466,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f7f8f9",
+    "name": "White"
+   },
+   "colors": [
+    "#f7f8f9",
+    "#b97757",
+    "#c9c9c7"
+   ],
+   "t": 1796728652403
   }
  },
  "failed": {
@@ -44432,9 +44529,6 @@
   "starter-white-cargo-pants": [
    "retry with the new drawing instructions (was blocked: torn side, blue cast, twice)"
   ],
-  "starter-white-denim-bootcut-jeans": [
-   "retry with the new drawing instructions (was blocked: feet kept, twice)"
-  ],
   "starter-beige-bike-shorts": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece, twice)"
   ],
@@ -44650,7 +44744,7 @@
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-light-blue-pointed-pumps": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (36cbdb95-5990-4568-ae00-bfc82a35221e)"
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (1eb57019-796f-479f-8ef6-d48b110f926a)"
   ],
   "starter-brown-crossbody-chain-bag": [
    "a white or grey body shape (a dress form?)"
@@ -44666,15 +44760,6 @@
   "starter-brown-leather-bucket-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-chocolate-brown-v-neck-cardigan": [
-   "retry with the new drawing instructions (was blocked: a person in it (skin at the neckline))"
-  ],
-  "starter-camel-polo-midi-dress": [
-   "retry with the new drawing instructions (was blocked: bare forearms and neck left in the picture)"
-  ],
-  "starter-oatmeal-polo-midi-dress": [
-   "retry with the new drawing instructions (was blocked: legs below the hem and a ragged side)"
   ],
   "starter-blush-pink-v-neck-cardigan": [
    "retry with the new drawing instructions (was blocked: a person in it (skin at the neckline))"
@@ -44768,11 +44853,8 @@
   "starter-pink-tweed-jacket": [
    "drawn without sleeves"
   ],
-  "starter-white-wedge-sandals": [
-   "bare feet in the sandals"
-  ],
   "starter-cream-wedge-sandals": [
-   "bare feet in the sandals"
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8f2eb041-ca70-47d7-8ade-937ad9afcd45)"
   ],
   "starter-espresso-wedge-sandals": [
    "bare feet in the sandals"

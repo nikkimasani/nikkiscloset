@@ -1,4 +1,4 @@
-60 made this run · 2385 of 3152 in the wardrobe · 205 failed · stopped: today's share of the free Cloudflare allowance is used (8871 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+5 made this run · 2354 of 3152 in the wardrobe · 204 failed · stopped: today's share of the free Cloudflare allowance is used (8989 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-straw-beach-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
@@ -94,7 +94,6 @@ starter-stone-flare-leggings: retry with the new drawing instructions (was block
 starter-stone-leather-pants: retry with the new drawing instructions (was blocked: stone texture, torn side, twice)
 starter-stone-joggers: retry with the new drawing instructions (was blocked: torn side, twice)
 starter-white-cargo-pants: retry with the new drawing instructions (was blocked: torn side, blue cast, twice)
-starter-white-denim-bootcut-jeans: retry with the new drawing instructions (was blocked: feet kept, twice)
 starter-beige-bike-shorts: retry with the new drawing instructions (was blocked: legs kept with the piece, twice)
 starter-beige-linen-shorts: retry with the new drawing instructions (was blocked: legs kept with the piece, twice)
 starter-oatmeal-bike-shorts: retry with the new drawing instructions (was blocked: legs kept with the piece, twice)
@@ -166,14 +165,11 @@ starter-olive-hobo-bag: more than the item in the picture (text, a hanger or a p
 starter-brown-leather-belt: a white patch at the top or bottom edge (a form’s neck or stand?)
 starter-tortoiseshell-claw-clip: a white or grey body shape (a dress form?)
 starter-brown-oversized-sunglasses: more than the item in the picture (text, a hanger or a prop?)
-starter-light-blue-pointed-pumps: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (36cbdb95-5990-4568-ae00-bfc82a35221e)
+starter-light-blue-pointed-pumps: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (1eb57019-796f-479f-8ef6-d48b110f926a)
 starter-brown-crossbody-chain-bag: a white or grey body shape (a dress form?)
 starter-gold-pendant-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?)
 starter-gold-layered-necklace: more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?)
 starter-brown-leather-bucket-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-chocolate-brown-v-neck-cardigan: retry with the new drawing instructions (was blocked: a person in it (skin at the neckline))
-starter-camel-polo-midi-dress: retry with the new drawing instructions (was blocked: bare forearms and neck left in the picture)
-starter-oatmeal-polo-midi-dress: retry with the new drawing instructions (was blocked: legs below the hem and a ragged side)
 starter-blush-pink-v-neck-cardigan: retry with the new drawing instructions (was blocked: a person in it (skin at the neckline))
 starter-black-mini-shift-dress: retry with the new drawing instructions (was blocked: hands at the sides)
 starter-camel-trench-coat: retry with the new drawing instructions (was blocked: a person in it (legs))
@@ -204,3 +200,6 @@ starter-chocolate-brown-halter-midi-dress: arms in the picture
 starter-grey-halter-midi-dress: arms in the picture
 starter-navy-tweed-jacket: drawn without sleeves
 starter-pink-tweed-jacket: drawn without sleeves
+starter-cream-wedge-sandals: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8f2eb041-ca70-47d7-8ade-937ad9afcd45)
+starter-espresso-wedge-sandals: bare feet in the sandals
+starter-stone-wedge-sandals: bare feet in the sandals
