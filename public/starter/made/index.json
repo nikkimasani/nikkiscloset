@@ -1,5 +1,5 @@
 {
- "version": 1796777539906,
+ "version": 1796777539907,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -44149,84 +44149,6 @@
    ],
    "t": 1796728629960
   },
-  "starter-camel-polo-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 194,
-    "y": 236,
-    "w": 524,
-    "h": 1468
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a86a44",
-    "name": "Tan"
-   },
-   "colors": [
-    "#a86a44",
-    "#784935"
-   ],
-   "t": 1796728634611
-  },
-  "starter-oatmeal-polo-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 132,
-    "y": 262,
-    "w": 630,
-    "h": 1444
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a88b74",
-    "name": "Camel"
-   },
-   "colors": [
-    "#a88b74",
-    "#daa986",
-    "#785947"
-   ],
-   "t": 1796728640421
-  },
-  "starter-chocolate-brown-v-neck-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 134,
-    "y": 290,
-    "w": 626,
-    "h": 694
-   },
-   "v": 5,
-   "color": {
-    "hex": "#452b24",
-    "name": "Brown"
-   },
-   "colors": [
-    "#452b24",
-    "#190c06"
-   ],
-   "t": 1796728645953
-  },
-  "starter-white-wedge-sandals": {
-   "kind": "worn",
-   "box": {
-    "x": 212,
-    "y": 1534,
-    "w": 466,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f7f8f9",
-    "name": "White"
-   },
-   "colors": [
-    "#f7f8f9",
-    "#b97757",
-    "#c9c9c7"
-   ],
-   "t": 1796728652403
-  },
   "starter-ecru-denim-bootcut-jeans": {
    "kind": "worn",
    "box": {
@@ -44246,44 +44168,6 @@
    ],
    "t": 1796777215642
   },
-  "starter-black-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 216,
-    "y": 294,
-    "w": 472,
-    "h": 982
-   },
-   "v": 5,
-   "color": {
-    "hex": "#171717",
-    "name": "Black"
-   },
-   "colors": [
-    "#171717"
-   ],
-   "t": 1796777219077
-  },
-  "starter-camel-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 210,
-    "y": 300,
-    "w": 480,
-    "h": 1270
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e98544",
-    "name": "Orange"
-   },
-   "colors": [
-    "#e98544",
-    "#a97967",
-    "#b86838"
-   ],
-   "t": 1796777224326
-  },
   "starter-blush-pink-v-neck-cardigan": {
    "kind": "worn",
    "box": {
@@ -44302,44 +44186,6 @@
     "#d88989"
    ],
    "t": 1796777228798
-  },
-  "starter-cream-wedge-sandals": {
-   "kind": "worn",
-   "box": {
-    "x": 208,
-    "y": 1640,
-    "w": 476,
-    "h": 106
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d6d6b8",
-    "name": "Cream"
-   },
-   "colors": [
-    "#d6d6b8",
-    "#997855"
-   ],
-   "t": 1796777234372
-  },
-  "starter-espresso-wedge-sandals": {
-   "kind": "worn",
-   "box": {
-    "x": 210,
-    "y": 1560,
-    "w": 472,
-    "h": 184
-   },
-   "v": 5,
-   "color": {
-    "hex": "#090803",
-    "name": "Black"
-   },
-   "colors": [
-    "#090803",
-    "#b97759"
-   ],
-   "t": 1796777236911
   },
   "starter-black-tube-top": {
    "kind": "worn",
@@ -44378,45 +44224,6 @@
    ],
    "t": 1796777268774
   },
-  "starter-chocolate-brown-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 208,
-    "y": 296,
-    "w": 480,
-    "h": 1274
-   },
-   "v": 5,
-   "color": {
-    "hex": "#452322",
-    "name": "Black"
-   },
-   "colors": [
-    "#452322",
-    "#c8856b"
-   ],
-   "t": 1796777272155
-  },
-  "starter-stone-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 134,
-    "y": 236,
-    "w": 626,
-    "h": 1470
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b88a75",
-    "name": "Tan"
-   },
-   "colors": [
-    "#b88a75",
-    "#040401",
-    "#debba2"
-   ],
-   "t": 1796777275793
-  },
   "starter-camel-trench-coat": {
    "kind": "worn",
    "box": {
@@ -44435,27 +44242,6 @@
     "#99633a"
    ],
    "t": 1796777279290
-  },
-  "starter-stone-wedge-sandals": {
-   "kind": "worn",
-   "box": {
-    "x": 202,
-    "y": 1612,
-    "w": 480,
-    "h": 134
-   },
-   "v": 5,
-   "color": {
-    "hex": "#7a7562",
-    "name": "Grey"
-   },
-   "colors": [
-    "#7a7562",
-    "#785a3b",
-    "#2b2319",
-    "#a38764"
-   ],
-   "t": 1796777285138
   },
   "starter-chocolate-brown-riding-boots": {
    "kind": "worn",
@@ -44486,42 +44272,16 @@
    },
    "v": 5,
    "color": {
-    "hex": "#a66b36",
+    "hex": "#b1753e",
     "name": "Tan"
    },
    "colors": [
-    "#a66b36",
-    "#774b27"
+    "#b1753e",
+    "#a26a38",
+    "#c0854e",
+    "#7e5533"
    ],
-   "t": 1796777291271
-  },
-  "starter-brown-leather-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#462b27",
-    "name": "Black"
-   },
-   "colors": [
-    "#462b27",
-    "#685758",
-    "#191515"
-   ],
-   "t": 1796777306256
-  },
-  "starter-tortoiseshell-claw-clip": {
-   "kind": "photo",
-   "color": {
-    "hex": "#030101",
-    "name": "Black"
-   },
-   "colors": [
-    "#030101",
-    "#4a4547",
-    "#f7a802",
-    "#260403",
-    "#7b7675"
-   ],
-   "t": 1796777310726
+   "t": 1796777706198
   },
   "starter-white-tube-top": {
    "kind": "worn",
@@ -44559,60 +44319,6 @@
    ],
    "t": 1796777318388
   },
-  "starter-espresso-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 216,
-    "y": 290,
-    "w": 468,
-    "h": 910
-   },
-   "v": 5,
-   "color": {
-    "hex": "#35241c",
-    "name": "Black"
-   },
-   "colors": [
-    "#35241c"
-   ],
-   "t": 1796777321532
-  },
-  "starter-mocha-mini-shift-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 208,
-    "y": 306,
-    "w": 480,
-    "h": 730
-   },
-   "v": 5,
-   "color": {
-    "hex": "#462c25",
-    "name": "Brown"
-   },
-   "colors": [
-    "#462c25"
-   ],
-   "t": 1796777325041
-  },
-  "starter-black-tailored-wool-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 118,
-    "y": 240,
-    "w": 658,
-    "h": 1202
-   },
-   "v": 5,
-   "color": {
-    "hex": "#0a0a09",
-    "name": "Black"
-   },
-   "colors": [
-    "#0a0a09"
-   ],
-   "t": 1796777328190
-  },
   "starter-tan-clogs": {
    "kind": "worn",
    "box": {
@@ -44632,25 +44338,6 @@
     "#281a0b"
    ],
    "t": 1796777331218
-  },
-  "starter-black-clogs": {
-   "kind": "worn",
-   "box": {
-    "x": 166,
-    "y": 1534,
-    "w": 540,
-    "h": 212
-   },
-   "v": 5,
-   "color": {
-    "hex": "#0b0a09",
-    "name": "Black"
-   },
-   "colors": [
-    "#0b0a09",
-    "#393835"
-   ],
-   "t": 1796777335838
   },
   "starter-chocolate-brown-clogs": {
    "kind": "worn",
@@ -44727,24 +44414,6 @@
    ],
    "t": 1796777372036
   },
-  "starter-camel-cami-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 192,
-    "y": 312,
-    "w": 528,
-    "h": 1048
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b8894b",
-    "name": "Tan"
-   },
-   "colors": [
-    "#b8894b"
-   ],
-   "t": 1796777376672
-  },
   "starter-cream-tailored-wool-coat": {
    "kind": "worn",
    "box": {
@@ -44801,49 +44470,19 @@
    ],
    "t": 1796777388947
   },
-  "starter-diamond-stud-earrings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#969699",
-    "name": "Grey"
-   },
-   "colors": [
-    "#969699",
-    "#f6f7f7",
-    "#c7c7c7",
-    "#686868"
-   ],
-   "t": 1796777403176
-  },
   "starter-gold-layered-necklace": {
    "kind": "photo",
    "color": {
-    "hex": "#fbfafa",
-    "name": "White"
+    "hex": "#dbbe90",
+    "name": "Gold"
    },
    "colors": [
-    "#fbfafa"
+    "#dbbe90",
+    "#ecd4ab",
+    "#f8e8ca",
+    "#bb975e"
    ],
-   "t": 1796777409769
-  },
-  "starter-beige-tube-top": {
-   "kind": "worn",
-   "box": {
-    "x": 274,
-    "y": 294,
-    "w": 340,
-    "h": 396
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c9ad98",
-    "name": "Beige"
-   },
-   "colors": [
-    "#c9ad98",
-    "#887b67"
-   ],
-   "t": 1796777417785
+   "t": 1796777706323
   },
   "starter-stone-joggers": {
    "kind": "worn",
@@ -44864,63 +44503,6 @@
     "#a4a7a9"
    ],
    "t": 1796777421695
-  },
-  "starter-chocolate-brown-cami-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 204,
-    "y": 318,
-    "w": 506,
-    "h": 1118
-   },
-   "v": 5,
-   "color": {
-    "hex": "#3a2424",
-    "name": "Black"
-   },
-   "colors": [
-    "#3a2424"
-   ],
-   "t": 1796777424985
-  },
-  "starter-grey-cami-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 220,
-    "y": 314,
-    "w": 460,
-    "h": 1172
-   },
-   "v": 5,
-   "color": {
-    "hex": "#868b94",
-    "name": "Grey"
-   },
-   "colors": [
-    "#868b94",
-    "#565b65"
-   ],
-   "t": 1796777429255
-  },
-  "starter-taupe-tailored-wool-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 126,
-    "y": 246,
-    "w": 642,
-    "h": 1048
-   },
-   "v": 5,
-   "color": {
-    "hex": "#857b77",
-    "name": "Grey"
-   },
-   "colors": [
-    "#857b77",
-    "#544c4a",
-    "#090908"
-   ],
-   "t": 1796777432515
   },
   "starter-white-training-sneakers": {
    "kind": "worn",
@@ -44961,36 +44543,6 @@
    ],
    "t": 1796777440152
   },
-  "starter-gold-signet-ring": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fef9d4",
-    "name": "Cream"
-   },
-   "colors": [
-    "#fef9d4"
-   ],
-   "t": 1796777459004
-  },
-  "starter-camel-tube-top": {
-   "kind": "worn",
-   "box": {
-    "x": 254,
-    "y": 418,
-    "w": 376,
-    "h": 352
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c87a4d",
-    "name": "Tan"
-   },
-   "colors": [
-    "#c87a4d",
-    "#985837"
-   ],
-   "t": 1796777462634
-  },
   "starter-cream-leather-pants": {
    "kind": "worn",
    "box": {
@@ -45008,64 +44560,6 @@
     "#ede8d7"
    ],
    "t": 1796777465483
-  },
-  "starter-rust-cami-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 158,
-    "y": 370,
-    "w": 556,
-    "h": 1286
-   },
-   "v": 5,
-   "color": {
-    "hex": "#993426",
-    "name": "Rust"
-   },
-   "colors": [
-    "#993426",
-    "#56160d"
-   ],
-   "t": 1796777469014
-  },
-  "starter-mocha-cami-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 186,
-    "y": 366,
-    "w": 516,
-    "h": 1340
-   },
-   "v": 5,
-   "color": {
-    "hex": "#694439",
-    "name": "Brown"
-   },
-   "colors": [
-    "#694439",
-    "#3c221a"
-   ],
-   "t": 1796777472162
-  },
-  "starter-olive-tailored-wool-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 118,
-    "y": 238,
-    "w": 664,
-    "h": 1464
-   },
-   "v": 5,
-   "color": {
-    "hex": "#4c542b",
-    "name": "Olive"
-   },
-   "colors": [
-    "#4c542b",
-    "#070803",
-    "#262b12"
-   ],
-   "t": 1796777475386
   },
   "starter-blush-pink-training-sneakers": {
    "kind": "worn",
@@ -45095,17 +44589,16 @@
    },
    "v": 5,
    "color": {
-    "hex": "#98b7a5",
+    "hex": "#94b2a0",
     "name": "Sage"
    },
    "colors": [
-    "#98b7a5",
-    "#2a3936",
-    "#6a8975",
-    "#d6dbe5",
-    "#d5aba5"
+    "#94b2a0",
+    "#86a38f",
+    "#4f6559",
+    "#a9c1b6"
    ],
-   "t": 1796777480135
+   "t": 1796777706345
   },
   "starter-cream-fuzzy-slide-slippers": {
    "kind": "worn",
@@ -45125,43 +44618,6 @@
     "#e4edf6"
    ],
    "t": 1796777483034
-  },
-  "starter-chocolate-brown-tube-top": {
-   "kind": "worn",
-   "box": {
-    "x": 266,
-    "y": 426,
-    "w": 354,
-    "h": 336
-   },
-   "v": 5,
-   "color": {
-    "hex": "#552d27",
-    "name": "Brown"
-   },
-   "colors": [
-    "#552d27",
-    "#28140c"
-   ],
-   "t": 1796777506884
-  },
-  "starter-stone-leather-pants": {
-   "kind": "worn",
-   "box": {
-    "x": 228,
-    "y": 866,
-    "w": 394,
-    "h": 686
-   },
-   "v": 5,
-   "color": {
-    "hex": "#0b1717",
-    "name": "Black"
-   },
-   "colors": [
-    "#0b1717"
-   ],
-   "t": 1796777510197
   },
   "starter-white-halter-midi-dress": {
    "kind": "worn",
@@ -45796,6 +45252,9 @@
   ],
   "starter-black-training-sneakers": [
    "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (4d69f4a5-ca52-4e0e-b2dd-d95cfbf883a5)"
+  ],
+  "starter-black-clogs": [
+   "cut out in shreds"
   ]
  },
  "blocked": {
@@ -46137,6 +45596,93 @@
   ],
   "starter-champagne-sequin-mini-dress": [
    "hair and arms in the picture"
+  ],
+  "starter-camel-polo-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-oatmeal-polo-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-chocolate-brown-v-neck-cardigan": [
+   "matching leggings kept under the cardigan"
+  ],
+  "starter-white-wedge-sandals": [
+   "bare feet in the sandals"
+  ],
+  "starter-black-mini-shift-dress": [
+   "arm bits and torn hem"
+  ],
+  "starter-camel-mini-shift-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-cream-wedge-sandals": [
+   "bare feet in the sandals"
+  ],
+  "starter-espresso-wedge-sandals": [
+   "bare feet in the sandals"
+  ],
+  "starter-chocolate-brown-mini-shift-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-stone-mini-shift-dress": [
+   "only arms and legs"
+  ],
+  "starter-stone-wedge-sandals": [
+   "cut out in shreds"
+  ],
+  "starter-brown-leather-belt": [
+   "cut out in shreds"
+  ],
+  "starter-tortoiseshell-claw-clip": [
+   "cut out in shreds"
+  ],
+  "starter-espresso-mini-shift-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-mocha-mini-shift-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-black-tailored-wool-coat": [
+   "a bag inside the coat"
+  ],
+  "starter-camel-cami-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-diamond-stud-earrings": [
+   "grey shadow under the earrings"
+  ],
+  "starter-beige-tube-top": [
+   "drawn with straps, not a tube top"
+  ],
+  "starter-chocolate-brown-cami-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-grey-cami-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-taupe-tailored-wool-coat": [
+   "legs inside the coat"
+  ],
+  "starter-gold-signet-ring": [
+   "cut out in shreds"
+  ],
+  "starter-camel-tube-top": [
+   "arm bits at the sides"
+  ],
+  "starter-rust-cami-midi-dress": [
+   "big holes"
+  ],
+  "starter-mocha-cami-midi-dress": [
+   "big holes"
+  ],
+  "starter-olive-tailored-wool-coat": [
+   "a bag inside the coat"
+  ],
+  "starter-chocolate-brown-tube-top": [
+   "arm bits at the sides"
+  ],
+  "starter-stone-leather-pants": [
+   "cut out in shreds"
   ]
  }
 }
