@@ -1,5 +1,5 @@
 {
- "version": 1796728669349,
+ "version": 1796777539906,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -44226,6 +44226,1055 @@
     "#c9c9c7"
    ],
    "t": 1796728652403
+  },
+  "starter-ecru-denim-bootcut-jeans": {
+   "kind": "worn",
+   "box": {
+    "x": 220,
+    "y": 632,
+    "w": 454,
+    "h": 972
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e9d8c6",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e9d8c6",
+    "#bca795"
+   ],
+   "t": 1796777215642
+  },
+  "starter-black-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 294,
+    "w": 472,
+    "h": 982
+   },
+   "v": 5,
+   "color": {
+    "hex": "#171717",
+    "name": "Black"
+   },
+   "colors": [
+    "#171717"
+   ],
+   "t": 1796777219077
+  },
+  "starter-camel-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 210,
+    "y": 300,
+    "w": 480,
+    "h": 1270
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e98544",
+    "name": "Orange"
+   },
+   "colors": [
+    "#e98544",
+    "#a97967",
+    "#b86838"
+   ],
+   "t": 1796777224326
+  },
+  "starter-blush-pink-v-neck-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 134,
+    "y": 290,
+    "w": 626,
+    "h": 596
+   },
+   "v": 5,
+   "color": {
+    "hex": "#fab7b8",
+    "name": "Blush"
+   },
+   "colors": [
+    "#fab7b8",
+    "#d88989"
+   ],
+   "t": 1796777228798
+  },
+  "starter-cream-wedge-sandals": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 1640,
+    "w": 476,
+    "h": 106
+   },
+   "v": 5,
+   "color": {
+    "hex": "#d6d6b8",
+    "name": "Cream"
+   },
+   "colors": [
+    "#d6d6b8",
+    "#997855"
+   ],
+   "t": 1796777234372
+  },
+  "starter-espresso-wedge-sandals": {
+   "kind": "worn",
+   "box": {
+    "x": 210,
+    "y": 1560,
+    "w": 472,
+    "h": 184
+   },
+   "v": 5,
+   "color": {
+    "hex": "#090803",
+    "name": "Black"
+   },
+   "colors": [
+    "#090803",
+    "#b97759"
+   ],
+   "t": 1796777236911
+  },
+  "starter-black-tube-top": {
+   "kind": "worn",
+   "box": {
+    "x": 266,
+    "y": 306,
+    "w": 344,
+    "h": 448
+   },
+   "v": 5,
+   "color": {
+    "hex": "#1c1b19",
+    "name": "Black"
+   },
+   "colors": [
+    "#1c1b19"
+   ],
+   "t": 1796777265912
+  },
+  "starter-white-cargo-pants": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 660,
+    "w": 480,
+    "h": 982
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e8e9e9",
+    "name": "White"
+   },
+   "colors": [
+    "#e8e9e9",
+    "#b7b7b9"
+   ],
+   "t": 1796777268774
+  },
+  "starter-chocolate-brown-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 296,
+    "w": 480,
+    "h": 1274
+   },
+   "v": 5,
+   "color": {
+    "hex": "#452322",
+    "name": "Black"
+   },
+   "colors": [
+    "#452322",
+    "#c8856b"
+   ],
+   "t": 1796777272155
+  },
+  "starter-stone-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 134,
+    "y": 236,
+    "w": 626,
+    "h": 1470
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b88a75",
+    "name": "Tan"
+   },
+   "colors": [
+    "#b88a75",
+    "#040401",
+    "#debba2"
+   ],
+   "t": 1796777275793
+  },
+  "starter-camel-trench-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 242,
+    "w": 650,
+    "h": 992
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c98a54",
+    "name": "Tan"
+   },
+   "colors": [
+    "#c98a54",
+    "#99633a"
+   ],
+   "t": 1796777279290
+  },
+  "starter-stone-wedge-sandals": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1612,
+    "w": 480,
+    "h": 134
+   },
+   "v": 5,
+   "color": {
+    "hex": "#7a7562",
+    "name": "Grey"
+   },
+   "colors": [
+    "#7a7562",
+    "#785a3b",
+    "#2b2319",
+    "#a38764"
+   ],
+   "t": 1796777285138
+  },
+  "starter-chocolate-brown-riding-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 1254,
+    "w": 482,
+    "h": 492
+   },
+   "v": 5,
+   "color": {
+    "hex": "#391b14",
+    "name": "Black"
+   },
+   "colors": [
+    "#391b14",
+    "#674a45"
+   ],
+   "t": 1796777288563
+  },
+  "starter-tan-riding-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 1168,
+    "w": 478,
+    "h": 578
+   },
+   "v": 5,
+   "color": {
+    "hex": "#a66b36",
+    "name": "Tan"
+   },
+   "colors": [
+    "#a66b36",
+    "#774b27"
+   ],
+   "t": 1796777291271
+  },
+  "starter-brown-leather-belt": {
+   "kind": "photo",
+   "color": {
+    "hex": "#462b27",
+    "name": "Black"
+   },
+   "colors": [
+    "#462b27",
+    "#685758",
+    "#191515"
+   ],
+   "t": 1796777306256
+  },
+  "starter-tortoiseshell-claw-clip": {
+   "kind": "photo",
+   "color": {
+    "hex": "#030101",
+    "name": "Black"
+   },
+   "colors": [
+    "#030101",
+    "#4a4547",
+    "#f7a802",
+    "#260403",
+    "#7b7675"
+   ],
+   "t": 1796777310726
+  },
+  "starter-white-tube-top": {
+   "kind": "worn",
+   "box": {
+    "x": 290,
+    "y": 398,
+    "w": 320,
+    "h": 306
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f9f9fb",
+    "name": "White"
+   },
+   "colors": [
+    "#f9f9fb"
+   ],
+   "t": 1796777315047
+  },
+  "starter-espresso-cargo-pants": {
+   "kind": "worn",
+   "box": {
+    "x": 218,
+    "y": 676,
+    "w": 458,
+    "h": 972
+   },
+   "v": 5,
+   "color": {
+    "hex": "#473829",
+    "name": "Brown"
+   },
+   "colors": [
+    "#473829"
+   ],
+   "t": 1796777318388
+  },
+  "starter-espresso-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 290,
+    "w": 468,
+    "h": 910
+   },
+   "v": 5,
+   "color": {
+    "hex": "#35241c",
+    "name": "Black"
+   },
+   "colors": [
+    "#35241c"
+   ],
+   "t": 1796777321532
+  },
+  "starter-mocha-mini-shift-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 306,
+    "w": 480,
+    "h": 730
+   },
+   "v": 5,
+   "color": {
+    "hex": "#462c25",
+    "name": "Brown"
+   },
+   "colors": [
+    "#462c25"
+   ],
+   "t": 1796777325041
+  },
+  "starter-black-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 118,
+    "y": 240,
+    "w": 658,
+    "h": 1202
+   },
+   "v": 5,
+   "color": {
+    "hex": "#0a0a09",
+    "name": "Black"
+   },
+   "colors": [
+    "#0a0a09"
+   ],
+   "t": 1796777328190
+  },
+  "starter-tan-clogs": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1590,
+    "w": 492,
+    "h": 156
+   },
+   "v": 5,
+   "color": {
+    "hex": "#a97842",
+    "name": "Tan"
+   },
+   "colors": [
+    "#a97842",
+    "#573b25",
+    "#281a0b"
+   ],
+   "t": 1796777331218
+  },
+  "starter-black-clogs": {
+   "kind": "worn",
+   "box": {
+    "x": 166,
+    "y": 1534,
+    "w": 540,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#0b0a09",
+    "name": "Black"
+   },
+   "colors": [
+    "#0b0a09",
+    "#393835"
+   ],
+   "t": 1796777335838
+  },
+  "starter-chocolate-brown-clogs": {
+   "kind": "worn",
+   "box": {
+    "x": 214,
+    "y": 1534,
+    "w": 470,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#482615",
+    "name": "Brown"
+   },
+   "colors": [
+    "#482615",
+    "#463537"
+   ],
+   "t": 1796777339103
+  },
+  "starter-cream-tube-top": {
+   "kind": "worn",
+   "box": {
+    "x": 290,
+    "y": 304,
+    "w": 322,
+    "h": 450
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f9f4d9",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f9f4d9",
+    "#bdb8a4"
+   ],
+   "t": 1796777365633
+  },
+  "starter-ecru-cargo-pants": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 648,
+    "w": 474,
+    "h": 962
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e6e6d9",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e6e6d9",
+    "#b8b8a8"
+   ],
+   "t": 1796777368650
+  },
+  "starter-black-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 182,
+    "y": 384,
+    "w": 566,
+    "h": 1072
+   },
+   "v": 5,
+   "color": {
+    "hex": "#151513",
+    "name": "Black"
+   },
+   "colors": [
+    "#151513"
+   ],
+   "t": 1796777372036
+  },
+  "starter-camel-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 192,
+    "y": 312,
+    "w": 528,
+    "h": 1048
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b8894b",
+    "name": "Tan"
+   },
+   "colors": [
+    "#b8894b"
+   ],
+   "t": 1796777376672
+  },
+  "starter-cream-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 132,
+    "y": 248,
+    "w": 648,
+    "h": 1074
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f9f4eb",
+    "name": "White"
+   },
+   "colors": [
+    "#f9f4eb",
+    "#c7b6aa"
+   ],
+   "t": 1796777381284
+  },
+  "starter-white-platform-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1570,
+    "w": 488,
+    "h": 176
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f6f9fa",
+    "name": "White"
+   },
+   "colors": [
+    "#f6f9fa",
+    "#b9c5c9"
+   ],
+   "t": 1796777384236
+  },
+  "starter-cream-platform-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 206,
+    "y": 1584,
+    "w": 478,
+    "h": 162
+   },
+   "v": 5,
+   "color": {
+    "hex": "#eae4c7",
+    "name": "Cream"
+   },
+   "colors": [
+    "#eae4c7"
+   ],
+   "t": 1796777388947
+  },
+  "starter-diamond-stud-earrings": {
+   "kind": "photo",
+   "color": {
+    "hex": "#969699",
+    "name": "Grey"
+   },
+   "colors": [
+    "#969699",
+    "#f6f7f7",
+    "#c7c7c7",
+    "#686868"
+   ],
+   "t": 1796777403176
+  },
+  "starter-gold-layered-necklace": {
+   "kind": "photo",
+   "color": {
+    "hex": "#fbfafa",
+    "name": "White"
+   },
+   "colors": [
+    "#fbfafa"
+   ],
+   "t": 1796777409769
+  },
+  "starter-beige-tube-top": {
+   "kind": "worn",
+   "box": {
+    "x": 274,
+    "y": 294,
+    "w": 340,
+    "h": 396
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c9ad98",
+    "name": "Beige"
+   },
+   "colors": [
+    "#c9ad98",
+    "#887b67"
+   ],
+   "t": 1796777417785
+  },
+  "starter-stone-joggers": {
+   "kind": "worn",
+   "box": {
+    "x": 220,
+    "y": 674,
+    "w": 454,
+    "h": 938
+   },
+   "v": 5,
+   "color": {
+    "hex": "#75797b",
+    "name": "Grey"
+   },
+   "colors": [
+    "#75797b",
+    "#45494a",
+    "#a4a7a9"
+   ],
+   "t": 1796777421695
+  },
+  "starter-chocolate-brown-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 318,
+    "w": 506,
+    "h": 1118
+   },
+   "v": 5,
+   "color": {
+    "hex": "#3a2424",
+    "name": "Black"
+   },
+   "colors": [
+    "#3a2424"
+   ],
+   "t": 1796777424985
+  },
+  "starter-grey-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 220,
+    "y": 314,
+    "w": 460,
+    "h": 1172
+   },
+   "v": 5,
+   "color": {
+    "hex": "#868b94",
+    "name": "Grey"
+   },
+   "colors": [
+    "#868b94",
+    "#565b65"
+   ],
+   "t": 1796777429255
+  },
+  "starter-taupe-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 246,
+    "w": 642,
+    "h": 1048
+   },
+   "v": 5,
+   "color": {
+    "hex": "#857b77",
+    "name": "Grey"
+   },
+   "colors": [
+    "#857b77",
+    "#544c4a",
+    "#090908"
+   ],
+   "t": 1796777432515
+  },
+  "starter-white-training-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 212,
+    "y": 1576,
+    "w": 478,
+    "h": 170
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e7e9e9",
+    "name": "White"
+   },
+   "colors": [
+    "#e7e9e9",
+    "#babab7"
+   ],
+   "t": 1796777434918
+  },
+  "starter-grey-training-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 1576,
+    "w": 494,
+    "h": 170
+   },
+   "v": 5,
+   "color": {
+    "hex": "#888888",
+    "name": "Grey"
+   },
+   "colors": [
+    "#888888",
+    "#fbfbfb",
+    "#595959"
+   ],
+   "t": 1796777440152
+  },
+  "starter-gold-signet-ring": {
+   "kind": "photo",
+   "color": {
+    "hex": "#fef9d4",
+    "name": "Cream"
+   },
+   "colors": [
+    "#fef9d4"
+   ],
+   "t": 1796777459004
+  },
+  "starter-camel-tube-top": {
+   "kind": "worn",
+   "box": {
+    "x": 254,
+    "y": 418,
+    "w": 376,
+    "h": 352
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c87a4d",
+    "name": "Tan"
+   },
+   "colors": [
+    "#c87a4d",
+    "#985837"
+   ],
+   "t": 1796777462634
+  },
+  "starter-cream-leather-pants": {
+   "kind": "worn",
+   "box": {
+    "x": 224,
+    "y": 660,
+    "w": 452,
+    "h": 950
+   },
+   "v": 5,
+   "color": {
+    "hex": "#ede8d7",
+    "name": "Cream"
+   },
+   "colors": [
+    "#ede8d7"
+   ],
+   "t": 1796777465483
+  },
+  "starter-rust-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 158,
+    "y": 370,
+    "w": 556,
+    "h": 1286
+   },
+   "v": 5,
+   "color": {
+    "hex": "#993426",
+    "name": "Rust"
+   },
+   "colors": [
+    "#993426",
+    "#56160d"
+   ],
+   "t": 1796777469014
+  },
+  "starter-mocha-cami-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 186,
+    "y": 366,
+    "w": 516,
+    "h": 1340
+   },
+   "v": 5,
+   "color": {
+    "hex": "#694439",
+    "name": "Brown"
+   },
+   "colors": [
+    "#694439",
+    "#3c221a"
+   ],
+   "t": 1796777472162
+  },
+  "starter-olive-tailored-wool-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 118,
+    "y": 238,
+    "w": 664,
+    "h": 1464
+   },
+   "v": 5,
+   "color": {
+    "hex": "#4c542b",
+    "name": "Olive"
+   },
+   "colors": [
+    "#4c542b",
+    "#070803",
+    "#262b12"
+   ],
+   "t": 1796777475386
+  },
+  "starter-blush-pink-training-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 210,
+    "y": 1572,
+    "w": 478,
+    "h": 174
+   },
+   "v": 5,
+   "color": {
+    "hex": "#faa7b5",
+    "name": "Pink"
+   },
+   "colors": [
+    "#faa7b5"
+   ],
+   "t": 1796777477463
+  },
+  "starter-sage-green-training-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1534,
+    "w": 494,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#98b7a5",
+    "name": "Sage"
+   },
+   "colors": [
+    "#98b7a5",
+    "#2a3936",
+    "#6a8975",
+    "#d6dbe5",
+    "#d5aba5"
+   ],
+   "t": 1796777480135
+  },
+  "starter-cream-fuzzy-slide-slippers": {
+   "kind": "worn",
+   "box": {
+    "x": 168,
+    "y": 1558,
+    "w": 558,
+    "h": 188
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e7e4c8",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e7e4c8",
+    "#e4edf6"
+   ],
+   "t": 1796777483034
+  },
+  "starter-chocolate-brown-tube-top": {
+   "kind": "worn",
+   "box": {
+    "x": 266,
+    "y": 426,
+    "w": 354,
+    "h": 336
+   },
+   "v": 5,
+   "color": {
+    "hex": "#552d27",
+    "name": "Brown"
+   },
+   "colors": [
+    "#552d27",
+    "#28140c"
+   ],
+   "t": 1796777506884
+  },
+  "starter-stone-leather-pants": {
+   "kind": "worn",
+   "box": {
+    "x": 228,
+    "y": 866,
+    "w": 394,
+    "h": 686
+   },
+   "v": 5,
+   "color": {
+    "hex": "#0b1717",
+    "name": "Black"
+   },
+   "colors": [
+    "#0b1717"
+   ],
+   "t": 1796777510197
+  },
+  "starter-white-halter-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 270,
+    "w": 452,
+    "h": 1148
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f7f8fb",
+    "name": "White"
+   },
+   "colors": [
+    "#f7f8fb"
+   ],
+   "t": 1796777514076
+  },
+  "starter-cream-halter-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 220,
+    "y": 274,
+    "w": 442,
+    "h": 1168
+   },
+   "v": 5,
+   "color": {
+    "hex": "#faf6e7",
+    "name": "Cream"
+   },
+   "colors": [
+    "#faf6e7",
+    "#cbc9c4"
+   ],
+   "t": 1796777518257
+  },
+  "starter-olive-cropped-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 128,
+    "y": 260,
+    "w": 648,
+    "h": 626
+   },
+   "v": 5,
+   "color": {
+    "hex": "#55593a",
+    "name": "Olive"
+   },
+   "colors": [
+    "#55593a",
+    "#272916"
+   ],
+   "t": 1796777520993
+  },
+  "starter-grey-fuzzy-slide-slippers": {
+   "kind": "worn",
+   "box": {
+    "x": 172,
+    "y": 1554,
+    "w": 556,
+    "h": 190
+   },
+   "v": 5,
+   "color": {
+    "hex": "#75797a",
+    "name": "Grey"
+   },
+   "colors": [
+    "#75797a",
+    "#a4aaaa",
+    "#2a2a22"
+   ],
+   "t": 1796777524049
+  },
+  "starter-blush-pink-fuzzy-slide-slippers": {
+   "kind": "worn",
+   "box": {
+    "x": 186,
+    "y": 1544,
+    "w": 528,
+    "h": 202
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f686ba",
+    "name": "Pink"
+   },
+   "colors": [
+    "#f686ba"
+   ],
+   "t": 1796777526660
+  },
+  "starter-chocolate-brown-fuzzy-slide-slippers": {
+   "kind": "worn",
+   "box": {
+    "x": 188,
+    "y": 1552,
+    "w": 516,
+    "h": 194
+   },
+   "v": 5,
+   "color": {
+    "hex": "#180a06",
+    "name": "Black"
+   },
+   "colors": [
+    "#180a06",
+    "#391b13"
+   ],
+   "t": 1796777529665
   }
  },
  "failed": {
@@ -44242,14 +45291,18 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-dainty-gold-necklace": [
-   "item is missing or tiny"
-  ],
-  "starter-tan-straw-top-handle-bag": [
+   "item is missing or tiny",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
+  "starter-tan-straw-top-handle-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "colour doesn’t look straw"
+  ],
   "starter-silver-link-watch": [
-   "a white or grey body shape (a dress form?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-gold-mini-bag": [
    "retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))"
@@ -44268,9 +45321,6 @@
   "starter-black-satin-pajama-shirt": [
    "it added shorts or trousers to the top"
   ],
-  "starter-diamond-stud-earrings": [
-   "more than the item in the picture (text, a hanger or a prop?)"
-  ],
   "starter-cream-waist-belt": [
    "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
@@ -44282,6 +45332,7 @@
    "it added shorts or trousers to the top"
   ],
   "starter-woven-straw-tote": [
+   "more than the item in the picture (text, a hanger or a prop?)",
    "colour doesn’t look straw"
   ],
   "starter-beige-shoulder-bag": [
@@ -44295,16 +45346,19 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-straw-sun-hat": [
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white or grey body shape (a dress form?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-shoulder-bag": [
    "item is missing or tiny",
-   "skin-coloured areas (a person or a body form?)",
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-silver-shoulder-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-silk-scarf": [
    "more than the item in the picture (text, a hanger or a prop?)",
@@ -44319,20 +45373,7 @@
    "a white or grey body shape (a dress form?)"
   ],
   "starter-blush-pink-top-handle-bag": [
-   "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)"
-  ],
-  "starter-black-tube-top": [
-   "it added shorts or trousers to the top"
-  ],
-  "starter-white-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
-  ],
-  "starter-cream-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
-  ],
-  "starter-chocolate-brown-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-grey-tube-top": [
    "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
@@ -44362,12 +45403,6 @@
    "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
   ],
   "starter-ecru-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
-  ],
-  "starter-beige-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
-  ],
-  "starter-camel-tube-top": [
    "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
   ],
   "starter-butter-yellow-baby-tee": [
@@ -44475,20 +45510,11 @@
   "starter-chocolate-brown-linen-shorts": [
    "retry with the new drawing instructions (was blocked: legs kept with the shorts, twice)"
   ],
-  "starter-cream-leather-pants": [
-   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
-  ],
   "starter-cream-linen-shorts": [
    "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
   ],
   "starter-ecru-bike-shorts": [
    "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
-  ],
-  "starter-ecru-cargo-pants": [
-   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
-  ],
-  "starter-ecru-denim-bootcut-jeans": [
-   "retry with the new drawing instructions (was blocked: feet kept, holes, twice)"
   ],
   "starter-ecru-flare-leggings": [
    "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
@@ -44505,9 +45531,6 @@
   "starter-ecru-satin-pants": [
    "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
   ],
-  "starter-espresso-cargo-pants": [
-   "retry with the new drawing instructions (was blocked: broken: mostly missing, twice)"
-  ],
   "starter-lavender-scoop-bodysuit": [
    "retry with the new drawing instructions (was blocked: hole at the strap, torn hem, twice)"
   ],
@@ -44519,15 +45542,6 @@
   ],
   "starter-stone-flare-leggings": [
    "retry with the new drawing instructions (was blocked: broken: mostly missing, twice)"
-  ],
-  "starter-stone-leather-pants": [
-   "retry with the new drawing instructions (was blocked: stone texture, torn side, twice)"
-  ],
-  "starter-stone-joggers": [
-   "retry with the new drawing instructions (was blocked: torn side, twice)"
-  ],
-  "starter-white-cargo-pants": [
-   "retry with the new drawing instructions (was blocked: torn side, blue cast, twice)"
   ],
   "starter-beige-bike-shorts": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece, twice)"
@@ -44661,9 +45675,6 @@
   "starter-oatmeal-linen-blazer": [
    "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
-  "starter-olive-cropped-blazer": [
-   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
-  ],
   "starter-olive-linen-blazer": [
    "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
   ],
@@ -44731,109 +45742,36 @@
    "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-olive-hobo-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-brown-leather-belt": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-tortoiseshell-claw-clip": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-brown-oversized-sunglasses": [
-   "more than the item in the picture (text, a hanger or a prop?)"
-  ],
-  "starter-light-blue-pointed-pumps": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (1eb57019-796f-479f-8ef6-d48b110f926a)"
-  ],
-  "starter-brown-crossbody-chain-bag": [
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-gold-pendant-necklace": [
-   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
-  "starter-gold-layered-necklace": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white or grey body shape (a dress form?)"
+  "starter-light-blue-pointed-pumps": [
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (4e39cad9-bea0-454d-b411-158086dc168f)"
+  ],
+  "starter-brown-crossbody-chain-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)"
+  ],
+  "starter-gold-pendant-necklace": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-brown-leather-bucket-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-blush-pink-v-neck-cardigan": [
-   "retry with the new drawing instructions (was blocked: a person in it (skin at the neckline))"
-  ],
-  "starter-black-mini-shift-dress": [
-   "retry with the new drawing instructions (was blocked: hands at the sides)"
-  ],
-  "starter-camel-trench-coat": [
-   "retry with the new drawing instructions (was blocked: a person in it (legs))"
-  ],
-  "starter-camel-mini-shift-dress": [
-   "retry with the new drawing instructions (was blocked: legs below the hem and hands at the sides)"
-  ],
-  "starter-chocolate-brown-mini-shift-dress": [
-   "retry with the new drawing instructions (was blocked: legs below the hem)"
-  ],
   "starter-tennis-bracelet": [
-   "retry with the new drawing instructions (was blocked: a grey tray under the bracelet)"
-  ],
-  "starter-gold-signet-ring": [
-   "retry with the new drawing instructions (was blocked: broken cut-out, no ring)"
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-champagne-satin-pajama-shirt": [
    "retry with the new drawing instructions (was blocked: holes across the shoulders and chest)"
-  ],
-  "starter-espresso-mini-shift-dress": [
-   "retry with the new drawing instructions (was blocked: bits of the arms or hands left at the sides)"
-  ],
-  "starter-black-tailored-wool-coat": [
-   "retry with the new drawing instructions (was blocked: legs inside the coat)"
-  ],
-  "starter-stone-mini-shift-dress": [
-   "retry with the new drawing instructions (was blocked: ragged sides)"
-  ],
-  "starter-mocha-mini-shift-dress": [
-   "retry with the new drawing instructions (was blocked: bits of the arms or hands left at the sides)"
-  ],
-  "starter-cream-tailored-wool-coat": [
-   "retry with the new drawing instructions (was blocked: ragged edge with holes)"
-  ],
-  "starter-black-cami-midi-dress": [
-   "retry with the new drawing instructions (was blocked: bits of the arms or hands left at the sides)"
-  ],
-  "starter-camel-cami-midi-dress": [
-   "retry with the new drawing instructions (was blocked: legs and hands in the picture)"
-  ],
-  "starter-taupe-tailored-wool-coat": [
-   "retry with the new drawing instructions (was blocked: a hand at the hem)"
-  ],
-  "starter-chocolate-brown-cami-midi-dress": [
-   "retry with the new drawing instructions (was blocked: legs below the hem)"
-  ],
-  "starter-grey-cami-midi-dress": [
-   "retry with the new drawing instructions (was blocked: legs and bits of the arms)"
-  ],
-  "starter-olive-tailored-wool-coat": [
-   "retry with the new drawing instructions (was blocked: legs and a bag inside the coat)"
   ],
   "starter-chocolate-brown-leather-belt": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-mocha-cami-midi-dress": [
-   "bits of the arms or hands left at the sides"
-  ],
-  "starter-rust-cami-midi-dress": [
-   "arm bits and holes"
-  ],
-  "starter-white-halter-midi-dress": [
-   "arms in the picture"
-  ],
-  "starter-cream-halter-midi-dress": [
-   "arms in the picture"
   ],
   "starter-beige-halter-midi-dress": [
    "arms in the picture"
@@ -44853,14 +45791,11 @@
   "starter-pink-tweed-jacket": [
    "drawn without sleeves"
   ],
-  "starter-cream-wedge-sandals": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8f2eb041-ca70-47d7-8ade-937ad9afcd45)"
+  "starter-black-platform-sneakers": [
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (95aeea71-8a91-4390-991d-e3330e1259c0)"
   ],
-  "starter-espresso-wedge-sandals": [
-   "bare feet in the sandals"
-  ],
-  "starter-stone-wedge-sandals": [
-   "bare feet in the sandals"
+  "starter-black-training-sneakers": [
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (4d69f4a5-ca52-4e0e-b2dd-d95cfbf883a5)"
   ]
  },
  "blocked": {
