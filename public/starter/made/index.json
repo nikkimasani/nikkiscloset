@@ -1,5 +1,5 @@
 {
- "version": 1796777539907,
+ "version": 1796777539908,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -44187,24 +44187,6 @@
    ],
    "t": 1796777228798
   },
-  "starter-black-tube-top": {
-   "kind": "worn",
-   "box": {
-    "x": 266,
-    "y": 306,
-    "w": 344,
-    "h": 448
-   },
-   "v": 5,
-   "color": {
-    "hex": "#1c1b19",
-    "name": "Black"
-   },
-   "colors": [
-    "#1c1b19"
-   ],
-   "t": 1796777265912
-  },
   "starter-white-cargo-pants": {
    "kind": "worn",
    "box": {
@@ -44357,25 +44339,6 @@
     "#463537"
    ],
    "t": 1796777339103
-  },
-  "starter-cream-tube-top": {
-   "kind": "worn",
-   "box": {
-    "x": 290,
-    "y": 304,
-    "w": 322,
-    "h": 450
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f9f4d9",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f9f4d9",
-    "#bdb8a4"
-   ],
-   "t": 1796777365633
   },
   "starter-ecru-cargo-pants": {
    "kind": "worn",
@@ -45683,6 +45646,12 @@
   ],
   "starter-stone-leather-pants": [
    "cut out in shreds"
+  ],
+  "starter-black-tube-top": [
+   "drawn with straps, not a tube top"
+  ],
+  "starter-cream-tube-top": [
+   "drawn with straps, not a tube top"
   ]
  }
 }
