@@ -1,4 +1,4 @@
-57 made this run · 2411 of 3152 in the wardrobe · 164 failed · stopped: today's share of the free Cloudflare allowance is used (8824 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+7 made this run · 2386 of 3152 in the wardrobe · 158 failed · stopped: today's share of the free Cloudflare allowance is used (8821 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-straw-beach-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
@@ -73,7 +73,6 @@ starter-cream-linen-shorts: retry with the new drawing instructions (was blocked
 starter-ecru-bike-shorts: retry with the new drawing instructions (was blocked: light colour torn against skin, twice)
 starter-ecru-flare-leggings: retry with the new drawing instructions (was blocked: light colour torn against skin, twice)
 starter-ecru-knit-pants: retry with the new drawing instructions (was blocked: light colour torn against skin, twice)
-starter-ecru-leather-pants: retry with the new drawing instructions (was blocked: light colour torn against skin, twice)
 starter-ecru-linen-shorts: retry with the new drawing instructions (was blocked: light colour torn against skin, twice)
 starter-ecru-satin-pants: retry with the new drawing instructions (was blocked: light colour torn against skin, twice)
 starter-lavender-scoop-bodysuit: retry with the new drawing instructions (was blocked: hole at the strap, torn hem, twice)
@@ -141,25 +140,20 @@ starter-rust-a-line-midi-skirt: retry with the new drawing instructions (was blo
 starter-sage-green-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
 starter-chocolate-brown-leather-blazer: retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))
 starter-light-blue-linen-blazer: retry with the new drawing instructions (was blocked: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (6732480f-4b13-4f81-b21a-9c19f909e4)
-starter-oatmeal-cropped-blazer: retry with the new drawing instructions (was blocked: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (9c74b3d8-fbf1-4b31-bfc1-f01fd5420c)
 starter-ecru-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-espresso-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-mocha-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-stone-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-olive-hobo-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-brown-oversized-sunglasses: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
-starter-light-blue-pointed-pumps: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (4e39cad9-bea0-454d-b411-158086dc168f)
 starter-brown-crossbody-chain-bag: more than the item in the picture (text, a hanger or a prop?)
 starter-gold-pendant-necklace: a white patch at the top or bottom edge (a form’s neck or stand?)
 starter-brown-leather-bucket-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-tennis-bracelet: a white or grey body shape (a dress form?)
 starter-champagne-satin-pajama-shirt: retry with the new drawing instructions (was blocked: holes across the shoulders and chest)
 starter-chocolate-brown-leather-belt: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-beige-halter-midi-dress: arms in the picture
-starter-camel-halter-midi-dress: arms in the picture
 starter-chocolate-brown-halter-midi-dress: arms in the picture
 starter-grey-halter-midi-dress: arms in the picture
 starter-navy-tweed-jacket: drawn without sleeves
 starter-pink-tweed-jacket: drawn without sleeves
-starter-black-platform-sneakers: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (95aeea71-8a91-4390-991d-e3330e1259c0)
 starter-black-training-sneakers: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (4d69f4a5-ca52-4e0e-b2dd-d95cfbf883a5)

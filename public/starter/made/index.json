@@ -1,5 +1,5 @@
 {
- "version": 1796777539908,
+ "version": 1796817663049,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -44694,6 +44694,141 @@
     "#391b13"
    ],
    "t": 1796777529665
+  },
+  "starter-ecru-leather-pants": {
+   "kind": "worn",
+   "box": {
+    "x": 230,
+    "y": 650,
+    "w": 436,
+    "h": 980
+   },
+   "v": 5,
+   "color": {
+    "hex": "#d6cbb3",
+    "name": "Beige"
+   },
+   "colors": [
+    "#d6cbb3",
+    "#a79b86"
+   ],
+   "t": 1796817587767
+  },
+  "starter-beige-halter-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 258,
+    "w": 452,
+    "h": 1276
+   },
+   "v": 5,
+   "color": {
+    "hex": "#d3bdaa",
+    "name": "Beige"
+   },
+   "colors": [
+    "#d3bdaa",
+    "#857a68",
+    "#291c0a",
+    "#78662c"
+   ],
+   "t": 1796817591685
+  },
+  "starter-camel-halter-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 236,
+    "w": 644,
+    "h": 1470
+   },
+   "v": 5,
+   "color": {
+    "hex": "#d7a986",
+    "name": "Camel"
+   },
+   "colors": [
+    "#d7a986",
+    "#a87659",
+    "#744b3a"
+   ],
+   "t": 1796817596352
+  },
+  "starter-oatmeal-cropped-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 120,
+    "y": 262,
+    "w": 652,
+    "h": 660
+   },
+   "v": 5,
+   "color": {
+    "hex": "#a89577",
+    "name": "Camel"
+   },
+   "colors": [
+    "#a89577",
+    "#7a6b54",
+    "#131413"
+   ],
+   "t": 1796817601171
+  },
+  "starter-light-blue-pointed-pumps": {
+   "kind": "worn",
+   "box": {
+    "x": 226,
+    "y": 1556,
+    "w": 456,
+    "h": 190
+   },
+   "v": 5,
+   "color": {
+    "hex": "#64d9f9",
+    "name": "Light Blue"
+   },
+   "colors": [
+    "#64d9f9"
+   ],
+   "t": 1796817604227
+  },
+  "starter-black-clogs": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 1534,
+    "w": 462,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#050605",
+    "name": "Black"
+   },
+   "colors": [
+    "#050605",
+    "#383737"
+   ],
+   "t": 1796817606794
+  },
+  "starter-black-platform-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1534,
+    "w": 484,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#161616",
+    "name": "Black"
+   },
+   "colors": [
+    "#161616"
+   ],
+   "t": 1796817609965
   }
  },
  "failed": {
@@ -44941,9 +45076,6 @@
   "starter-ecru-knit-pants": [
    "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
   ],
-  "starter-ecru-leather-pants": [
-   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
-  ],
   "starter-ecru-linen-shorts": [
    "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
   ],
@@ -45145,9 +45277,6 @@
   "starter-light-blue-linen-blazer": [
    "retry with the new drawing instructions (was blocked: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (6732480f-4b13-4f81-b21a-9c19f909e4)"
   ],
-  "starter-oatmeal-cropped-blazer": [
-   "retry with the new drawing instructions (was blocked: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (9c74b3d8-fbf1-4b31-bfc1-f01fd5420c)"
-  ],
   "starter-ecru-linen-midi-skirt": [
    "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
@@ -45167,9 +45296,6 @@
   "starter-brown-oversized-sunglasses": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-light-blue-pointed-pumps": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (4e39cad9-bea0-454d-b411-158086dc168f)"
   ],
   "starter-brown-crossbody-chain-bag": [
    "more than the item in the picture (text, a hanger or a prop?)"
@@ -45192,12 +45318,6 @@
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-beige-halter-midi-dress": [
-   "arms in the picture"
-  ],
-  "starter-camel-halter-midi-dress": [
-   "arms in the picture"
-  ],
   "starter-chocolate-brown-halter-midi-dress": [
    "arms in the picture"
   ],
@@ -45210,14 +45330,8 @@
   "starter-pink-tweed-jacket": [
    "drawn without sleeves"
   ],
-  "starter-black-platform-sneakers": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (95aeea71-8a91-4390-991d-e3330e1259c0)"
-  ],
   "starter-black-training-sneakers": [
    "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (4d69f4a5-ca52-4e0e-b2dd-d95cfbf883a5)"
-  ],
-  "starter-black-clogs": [
-   "cut out in shreds"
   ]
  },
  "blocked": {
