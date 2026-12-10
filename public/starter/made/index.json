@@ -1,5 +1,5 @@
 {
- "version": 1796864001224,
+ "version": 1796914367431,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -44977,14 +44977,103 @@
     "#b8363a"
    ],
    "t": 1796863992729
+  },
+  "starter-cream-linen-shorts": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 664,
+    "w": 482,
+    "h": 378
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e9e7d6",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e9e7d6",
+    "#bbb49b"
+   ],
+   "t": 1796914312273
+  },
+  "starter-olive-halter-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 240,
+    "y": 278,
+    "w": 430,
+    "h": 1072
+   },
+   "v": 5,
+   "color": {
+    "hex": "#5b6338",
+    "name": "Olive"
+   },
+   "colors": [
+    "#5b6338"
+   ],
+   "t": 1796914315688
+  },
+  "starter-champagne-halter-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 134,
+    "y": 238,
+    "w": 600,
+    "h": 1468
+   },
+   "v": 5,
+   "color": {
+    "hex": "#fbf4eb",
+    "name": "White"
+   },
+   "colors": [
+    "#fbf4eb",
+    "#b99679",
+    "#dbc7b6",
+    "#96694a"
+   ],
+   "t": 1796914319326
+  },
+  "starter-navy-tweed-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 240,
+    "w": 638,
+    "h": 654
+   },
+   "v": 5,
+   "color": {
+    "hex": "#262557",
+    "name": "Navy"
+   },
+   "colors": [
+    "#262557",
+    "#0d0b26",
+    "#020206"
+   ],
+   "t": 1796914322726
+  },
+  "starter-straw-beach-tote": {
+   "kind": "photo",
+   "color": {
+    "hex": "#67686a",
+    "name": "Charcoal"
+   },
+   "colors": [
+    "#67686a",
+    "#b7b7b7",
+    "#e9d5a9",
+    "#c6a878",
+    "#353535"
+   ],
+   "t": 1796914348920
   }
  },
  "failed": {
   "starter-beige-quilted-crossbody": [
-   "skin-coloured areas (a person or a body form?)",
-   "a light piece on a form: the form could not be removed automatically"
-  ],
-  "starter-straw-beach-tote": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
@@ -45183,9 +45272,6 @@
   "starter-chocolate-brown-linen-shorts": [
    "retry with the new drawing instructions (was blocked: legs kept with the shorts, twice)"
   ],
-  "starter-cream-linen-shorts": [
-   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
-  ],
   "starter-ecru-linen-shorts": [
    "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
   ],
@@ -45367,7 +45453,8 @@
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-brown-oversized-sunglasses": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "colour doesn’t look brown"
   ],
   "starter-tennis-bracelet": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
@@ -45377,17 +45464,8 @@
   "starter-champagne-satin-pajama-shirt": [
    "retry with the new drawing instructions (was blocked: holes across the shoulders and chest)"
   ],
-  "starter-navy-tweed-jacket": [
-   "drawn without sleeves"
-  ],
   "starter-tan-leather-belt": [
    "skin-coloured areas (a person or a body form?)"
-  ],
-  "starter-olive-halter-midi-dress": [
-   "arm bits at the sides"
-  ],
-  "starter-champagne-halter-midi-dress": [
-   "a person in it"
   ],
   "starter-burgundy-halter-midi-dress": [
    "arm bits at the sides"

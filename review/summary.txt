@@ -1,6 +1,5 @@
-50 made this run · 2436 of 3152 in the wardrobe · 128 failed · stopped: today's share of the free Cloudflare allowance is used (8803 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+5 made this run · 2400 of 3152 in the wardrobe · 136 failed · stopped: today's share of the free Cloudflare allowance is used (8802 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-straw-beach-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-beige-structured-tote: more than the item in the picture (text, a hanger or a prop?)
 starter-dainty-gold-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-tan-straw-top-handle-bag: colour doesn’t look straw
@@ -61,7 +60,6 @@ starter-camel-square-neck-tank-bodysuit: retry with the new drawing instructions
 starter-lavender-square-neck-tank-bodysuit: retry with the new drawing instructions (was blocked: taken out on review: torn, holes, twice)
 starter-beige-tailored-vest: it added shorts or trousers to the top
 starter-chocolate-brown-linen-shorts: retry with the new drawing instructions (was blocked: legs kept with the shorts, twice)
-starter-cream-linen-shorts: retry with the new drawing instructions (was blocked: light colour torn against skin, twice)
 starter-ecru-linen-shorts: retry with the new drawing instructions (was blocked: light colour torn against skin, twice)
 starter-lavender-scoop-bodysuit: retry with the new drawing instructions (was blocked: hole at the strap, torn hem, twice)
 starter-oatmeal-linen-shorts: retry with the new drawing instructions (was blocked: legs kept with the shorts, twice)
@@ -122,8 +120,18 @@ starter-espresso-linen-midi-skirt: retry with the new drawing instructions (was 
 starter-mocha-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-stone-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-olive-hobo-bag: more than the item in the picture (text, a hanger or a prop?)
-starter-brown-oversized-sunglasses: a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-brown-oversized-sunglasses: more than the item in the picture (text, a hanger or a prop?); colour doesn’t look brown
 starter-tennis-bracelet: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
 starter-champagne-satin-pajama-shirt: retry with the new drawing instructions (was blocked: holes across the shoulders and chest)
-starter-navy-tweed-jacket: drawn without sleeves
 starter-tan-leather-belt: skin-coloured areas (a person or a body form?)
+starter-burgundy-halter-midi-dress: arm bits at the sides
+starter-black-t-shirt-dress: arm bits at the sides
+starter-beige-t-shirt-dress: arm bits at the sides
+starter-camel-t-shirt-dress: arms and legs in the picture
+starter-chocolate-brown-t-shirt-dress: arm bits at the sides
+starter-grey-t-shirt-dress: arm bits at the sides
+starter-white-leather-belt: grey shadow under the belt
+starter-burgundy-leather-belt: cut out in shreds
+starter-navy-t-shirt-dress: arm bits at the sides
+starter-olive-t-shirt-dress: arm bits at the sides
+starter-cream-leather-belt: grey backdrop and holes
