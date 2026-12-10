@@ -1,5 +1,5 @@
 {
- "version": 1796777539908,
+ "version": 1796864001224,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -44694,6 +44694,289 @@
     "#391b13"
    ],
    "t": 1796777529665
+  },
+  "starter-black-clogs": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 1534,
+    "w": 462,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#050605",
+    "name": "Black"
+   },
+   "colors": [
+    "#050605",
+    "#383737"
+   ],
+   "t": 1796817606794
+  },
+  "starter-black-platform-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 1534,
+    "w": 484,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#161616",
+    "name": "Black"
+   },
+   "colors": [
+    "#161616"
+   ],
+   "t": 1796817609965
+  },
+  "starter-ecru-satin-pants": {
+   "kind": "worn",
+   "box": {
+    "x": 188,
+    "y": 658,
+    "w": 522,
+    "h": 1032
+   },
+   "v": 5,
+   "color": {
+    "hex": "#cbc4b7",
+    "name": "Silver"
+   },
+   "colors": [
+    "#cbc4b7",
+    "#f2f1eb",
+    "#a8947c"
+   ],
+   "t": 1796863644358
+  },
+  "starter-beige-linen-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 138,
+    "y": 260,
+    "w": 618,
+    "h": 690
+   },
+   "v": 5,
+   "color": {
+    "hex": "#d9c7b6",
+    "name": "Beige"
+   },
+   "colors": [
+    "#d9c7b6",
+    "#a89787"
+   ],
+   "t": 1796863657093
+  },
+  "starter-black-training-sneakers": {
+   "kind": "worn",
+   "box": {
+    "x": 192,
+    "y": 1534,
+    "w": 518,
+    "h": 212
+   },
+   "v": 5,
+   "color": {
+    "hex": "#161818",
+    "name": "Black"
+   },
+   "colors": [
+    "#161818",
+    "#121313",
+    "#090a0a",
+    "#4c4f4f"
+   ],
+   "t": 1796864137418
+  },
+  "starter-red-halter-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 214,
+    "y": 276,
+    "w": 466,
+    "h": 1162
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c80012",
+    "name": "Red"
+   },
+   "colors": [
+    "#c80012",
+    "#850003"
+   ],
+   "t": 1796863697831
+  },
+  "starter-sage-green-linen-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 108,
+    "y": 262,
+    "w": 696,
+    "h": 692
+   },
+   "v": 5,
+   "color": {
+    "hex": "#a6baa5",
+    "name": "Sage"
+   },
+   "colors": [
+    "#a6baa5",
+    "#7a8975",
+    "#4a5745"
+   ],
+   "t": 1796863701281
+  },
+  "starter-emerald-green-halter-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 206,
+    "y": 272,
+    "w": 466,
+    "h": 1152
+   },
+   "v": 5,
+   "color": {
+    "hex": "#00a86a",
+    "name": "Green"
+   },
+   "colors": [
+    "#00a86a",
+    "#01653b",
+    "#01391a"
+   ],
+   "t": 1796863734843
+  },
+  "starter-white-t-shirt-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 208,
+    "y": 290,
+    "w": 490,
+    "h": 1040
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f4f5f5",
+    "name": "White"
+   },
+   "colors": [
+    "#f4f5f5"
+   ],
+   "t": 1796863824150
+  },
+  "starter-cream-t-shirt-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 198,
+    "y": 292,
+    "w": 502,
+    "h": 1048
+   },
+   "v": 5,
+   "color": {
+    "hex": "#ede3d7",
+    "name": "Cream"
+   },
+   "colors": [
+    "#ede3d7",
+    "#aa9894"
+   ],
+   "t": 1796863828480
+  },
+  "starter-olive-silk-scarf": {
+   "kind": "photo",
+   "color": {
+    "hex": "#98954b",
+    "name": "Olive"
+   },
+   "colors": [
+    "#98954b",
+    "#696627",
+    "#2a2603",
+    "#0b0900"
+   ],
+   "t": 1796864137418
+  },
+  "starter-silver-shoulder-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#e6e6e6",
+    "name": "White"
+   },
+   "colors": [
+    "#e6e6e6",
+    "#b8b8b8"
+   ],
+   "t": 1796863937690
+  },
+  "starter-ecru-bike-shorts": {
+   "kind": "worn",
+   "box": {
+    "x": 232,
+    "y": 656,
+    "w": 446,
+    "h": 382
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e7dcc2",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e7dcc2",
+    "#b6ad94"
+   ],
+   "t": 1796863964356
+  },
+  "starter-pink-tweed-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 120,
+    "y": 252,
+    "w": 654,
+    "h": 634
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e79ba6",
+    "name": "Pink"
+   },
+   "colors": [
+    "#e79ba6",
+    "#f2a9b4",
+    "#f9b6c0",
+    "#c4777e"
+   ],
+   "t": 1796864137418
+  },
+  "starter-olive-top-handle-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#4c3d25",
+    "name": "Brown"
+   },
+   "colors": [
+    "#4c3d25",
+    "#837b69"
+   ],
+   "t": 1796863985392
+  },
+  "starter-red-top-handle-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#9c000a",
+    "name": "Red"
+   },
+   "colors": [
+    "#9c000a",
+    "#b8363a"
+   ],
+   "t": 1796863992729
   }
  },
  "failed": {
@@ -44706,8 +44989,7 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-structured-tote": [
-   "skin-coloured areas (a person or a body form?)",
-   "a light piece on a form: the form could not be removed automatically"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-dainty-gold-necklace": [
    "item is missing or tiny",
@@ -44715,7 +44997,6 @@
    "a white or grey body shape (a dress form?)"
   ],
   "starter-tan-straw-top-handle-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "colour doesn’t look straw"
   ],
   "starter-silver-link-watch": [
@@ -44733,9 +45014,7 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-silver-mini-chain-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-black-satin-pajama-shirt": [
    "it added shorts or trousers to the top"
@@ -44752,7 +45031,9 @@
   ],
   "starter-woven-straw-tote": [
    "more than the item in the picture (text, a hanger or a prop?)",
-   "colour doesn’t look straw"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "colour doesn’t look straw",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-beige-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
@@ -44765,55 +45046,28 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-straw-sun-hat": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white or grey body shape (a dress form?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-shoulder-bag": [
    "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
+   "skin-coloured areas (a person or a body form?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-silver-shoulder-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
-  ],
   "starter-blush-pink-silk-scarf": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-olive-silk-scarf": [
-   "more than the item in the picture (text, a hanger or a prop?)"
-  ],
-  "starter-chocolate-brown-silk-scarf": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
   "starter-blush-pink-top-handle-bag": [
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
-  "starter-grey-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
-  ],
-  "starter-navy-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
-  ],
-  "starter-olive-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
-  ],
   "starter-red-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+   "it added shorts or trousers to the top"
   ],
   "starter-blush-pink-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
-  ],
-  "starter-oatmeal-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
-  ],
-  "starter-stone-tube-top": [
-   "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (9e7d3333-37d1-4850-80a2-d480fc89aec4)"
   ],
   "starter-espresso-tube-top": [
    "retry with the new drawing instructions (was blocked: drawn with straps or sleeves, not a tube top, three nights running)"
@@ -44932,22 +45186,7 @@
   "starter-cream-linen-shorts": [
    "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
   ],
-  "starter-ecru-bike-shorts": [
-   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
-  ],
-  "starter-ecru-flare-leggings": [
-   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
-  ],
-  "starter-ecru-knit-pants": [
-   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
-  ],
-  "starter-ecru-leather-pants": [
-   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
-  ],
   "starter-ecru-linen-shorts": [
-   "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
-  ],
-  "starter-ecru-satin-pants": [
    "retry with the new drawing instructions (was blocked: light colour torn against skin, twice)"
   ],
   "starter-lavender-scoop-bodysuit": [
@@ -44956,19 +45195,7 @@
   "starter-oatmeal-linen-shorts": [
    "retry with the new drawing instructions (was blocked: legs kept with the shorts, twice)"
   ],
-  "starter-stone-bike-shorts": [
-   "retry with the new drawing instructions (was blocked: stone-wall texture, not fabric, twice)"
-  ],
-  "starter-stone-flare-leggings": [
-   "retry with the new drawing instructions (was blocked: broken: mostly missing, twice)"
-  ],
-  "starter-beige-bike-shorts": [
-   "retry with the new drawing instructions (was blocked: legs kept with the piece, twice)"
-  ],
   "starter-beige-linen-shorts": [
-   "retry with the new drawing instructions (was blocked: legs kept with the piece, twice)"
-  ],
-  "starter-oatmeal-bike-shorts": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece, twice)"
   ],
   "starter-beige-bermuda-shorts": [
@@ -45085,24 +45312,6 @@
   "starter-taupe-pencil-skirt": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
-  "starter-beige-linen-blazer": [
-   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
-  ],
-  "starter-chocolate-brown-linen-blazer": [
-   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
-  ],
-  "starter-oatmeal-linen-blazer": [
-   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
-  ],
-  "starter-olive-linen-blazer": [
-   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
-  ],
-  "starter-stone-linen-blazer": [
-   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); matching shorts or trousers kept under the jacket (left out by review))"
-  ],
-  "starter-sage-green-linen-blazer": [
-   "retry with the new drawing instructions (was blocked: matching shorts or trousers kept under the jacket (left out by review); bare skin kept inside the jacket (left out by review))"
-  ],
   "starter-butter-yellow-a-line-midi-skirt": [
    "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
   ],
@@ -45142,12 +45351,6 @@
   "starter-chocolate-brown-leather-blazer": [
    "retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))"
   ],
-  "starter-light-blue-linen-blazer": [
-   "retry with the new drawing instructions (was blocked: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (6732480f-4b13-4f81-b21a-9c19f909e4)"
-  ],
-  "starter-oatmeal-cropped-blazer": [
-   "retry with the new drawing instructions (was blocked: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (9c74b3d8-fbf1-4b31-bfc1-f01fd5420c)"
-  ],
   "starter-ecru-linen-midi-skirt": [
    "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
@@ -45161,63 +45364,63 @@
    "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-olive-hobo-bag": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-brown-oversized-sunglasses": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-light-blue-pointed-pumps": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (4e39cad9-bea0-454d-b411-158086dc168f)"
-  ],
-  "starter-brown-crossbody-chain-bag": [
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
-  "starter-gold-pendant-necklace": [
+  "starter-brown-oversized-sunglasses": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
-  "starter-brown-leather-bucket-bag": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
   "starter-tennis-bracelet": [
-   "a white or grey body shape (a dress form?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-champagne-satin-pajama-shirt": [
    "retry with the new drawing instructions (was blocked: holes across the shoulders and chest)"
   ],
-  "starter-chocolate-brown-leather-belt": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-beige-halter-midi-dress": [
-   "arms in the picture"
-  ],
-  "starter-camel-halter-midi-dress": [
-   "arms in the picture"
-  ],
-  "starter-chocolate-brown-halter-midi-dress": [
-   "arms in the picture"
-  ],
-  "starter-grey-halter-midi-dress": [
-   "arms in the picture"
-  ],
   "starter-navy-tweed-jacket": [
    "drawn without sleeves"
   ],
-  "starter-pink-tweed-jacket": [
-   "drawn without sleeves"
+  "starter-tan-leather-belt": [
+   "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-black-platform-sneakers": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (95aeea71-8a91-4390-991d-e3330e1259c0)"
+  "starter-olive-halter-midi-dress": [
+   "arm bits at the sides"
   ],
-  "starter-black-training-sneakers": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (4d69f4a5-ca52-4e0e-b2dd-d95cfbf883a5)"
+  "starter-champagne-halter-midi-dress": [
+   "a person in it"
   ],
-  "starter-black-clogs": [
+  "starter-burgundy-halter-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-black-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-beige-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-camel-t-shirt-dress": [
+   "arms and legs in the picture"
+  ],
+  "starter-chocolate-brown-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-grey-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-white-leather-belt": [
+   "grey shadow under the belt"
+  ],
+  "starter-burgundy-leather-belt": [
    "cut out in shreds"
+  ],
+  "starter-navy-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-olive-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-cream-leather-belt": [
+   "grey backdrop and holes"
   ]
  },
  "blocked": {
@@ -45652,6 +45855,90 @@
   ],
   "starter-cream-tube-top": [
    "drawn with straps, not a tube top"
+  ],
+  "starter-beige-halter-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-camel-halter-midi-dress": [
+   "only arms and legs"
+  ],
+  "starter-oatmeal-cropped-blazer": [
+   "something dark inside the blazer"
+  ],
+  "starter-light-blue-pointed-pumps": [
+   "only the toe caps"
+  ],
+  "starter-chocolate-brown-halter-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-grey-halter-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-gold-pendant-necklace": [
+   "only a white strip"
+  ],
+  "starter-grey-tube-top": [
+   "not a tube top (straps or sleeves)"
+  ],
+  "starter-navy-tube-top": [
+   "not a tube top (straps or sleeves)"
+  ],
+  "starter-stone-flare-leggings": [
+   "stone texture, not fabric"
+  ],
+  "starter-olive-linen-blazer": [
+   "matching trousers kept under the blazer"
+  ],
+  "starter-olive-tube-top": [
+   "not a tube top (straps or sleeves)"
+  ],
+  "starter-chocolate-brown-linen-blazer": [
+   "a body and shorts under the blazer"
+  ],
+  "starter-brown-crossbody-chain-bag": [
+   "cut out in shreds"
+  ],
+  "starter-chocolate-brown-silk-scarf": [
+   "cut out in shreds"
+  ],
+  "starter-beige-bike-shorts": [
+   "legs in the picture"
+  ],
+  "starter-light-blue-linen-blazer": [
+   "matching trousers kept under the blazer"
+  ],
+  "starter-brown-leather-bucket-bag": [
+   "cut out in shreds"
+  ],
+  "starter-oatmeal-bike-shorts": [
+   "legs in the picture"
+  ],
+  "starter-oatmeal-linen-blazer": [
+   "matching trousers kept under the blazer"
+  ],
+  "starter-chocolate-brown-leather-belt": [
+   "cut out in shreds"
+  ],
+  "starter-oatmeal-tube-top": [
+   "not a tube top (straps or sleeves)"
+  ],
+  "starter-stone-bike-shorts": [
+   "stone texture, not fabric"
+  ],
+  "starter-stone-linen-blazer": [
+   "matching trousers kept under the blazer"
+  ],
+  "starter-stone-tube-top": [
+   "not a tube top (straps or sleeves)"
+  ],
+  "starter-ecru-knit-pants": [
+   "torn wedges in the legs"
+  ],
+  "starter-ecru-leather-pants": [
+   "torn wedges in the legs"
+  ],
+  "starter-ecru-flare-leggings": [
+   "torn wedges in the legs"
   ]
  }
 }
