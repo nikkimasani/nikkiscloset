@@ -1,5 +1,5 @@
 {
- "version": 1796864001223,
+ "version": 1796864001224,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -44695,25 +44695,6 @@
    ],
    "t": 1796777529665
   },
-  "starter-ecru-leather-pants": {
-   "kind": "worn",
-   "box": {
-    "x": 230,
-    "y": 650,
-    "w": 436,
-    "h": 980
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d6cbb3",
-    "name": "Beige"
-   },
-   "colors": [
-    "#d6cbb3",
-    "#a79b86"
-   ],
-   "t": 1796817587767
-  },
   "starter-black-clogs": {
    "kind": "worn",
    "box": {
@@ -44811,25 +44792,6 @@
    ],
    "t": 1796864137418
   },
-  "starter-ecru-knit-pants": {
-   "kind": "worn",
-   "box": {
-    "x": 174,
-    "y": 662,
-    "w": 536,
-    "h": 1044
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e5dcc8",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e5dcc8",
-    "#b8a998"
-   ],
-   "t": 1796863691207
-  },
   "starter-red-halter-midi-dress": {
    "kind": "worn",
    "box": {
@@ -44888,24 +44850,6 @@
     "#01391a"
    ],
    "t": 1796863734843
-  },
-  "starter-ecru-flare-leggings": {
-   "kind": "worn",
-   "box": {
-    "x": 192,
-    "y": 662,
-    "w": 506,
-    "h": 1028
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d6cbb5",
-    "name": "Beige"
-   },
-   "colors": [
-    "#d6cbb5"
-   ],
-   "t": 1796863768554
   },
   "starter-white-t-shirt-dress": {
    "kind": "worn",
@@ -45986,6 +45930,15 @@
   ],
   "starter-stone-tube-top": [
    "not a tube top (straps or sleeves)"
+  ],
+  "starter-ecru-knit-pants": [
+   "torn wedges in the legs"
+  ],
+  "starter-ecru-leather-pants": [
+   "torn wedges in the legs"
+  ],
+  "starter-ecru-flare-leggings": [
+   "torn wedges in the legs"
   ]
  }
 }
