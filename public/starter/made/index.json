@@ -1,5 +1,5 @@
 {
- "version": 1796950334859,
+ "version": 1796950334860,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -44997,45 +44997,6 @@
    ],
    "t": 1796914312273
   },
-  "starter-olive-halter-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 240,
-    "y": 278,
-    "w": 430,
-    "h": 1072
-   },
-   "v": 5,
-   "color": {
-    "hex": "#5b6338",
-    "name": "Olive"
-   },
-   "colors": [
-    "#5b6338"
-   ],
-   "t": 1796914315688
-  },
-  "starter-champagne-halter-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 134,
-    "y": 238,
-    "w": 600,
-    "h": 1468
-   },
-   "v": 5,
-   "color": {
-    "hex": "#fbf4eb",
-    "name": "White"
-   },
-   "colors": [
-    "#fbf4eb",
-    "#b99679",
-    "#dbc7b6",
-    "#96694a"
-   ],
-   "t": 1796914319326
-  },
   "starter-navy-tweed-jacket": {
    "kind": "worn",
    "box": {
@@ -45059,74 +45020,16 @@
   "starter-straw-beach-tote": {
    "kind": "photo",
    "color": {
-    "hex": "#67686a",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#67686a",
-    "#b7b7b7",
-    "#e9d5a9",
-    "#c6a878",
-    "#353535"
-   ],
-   "t": 1796914348920
-  },
-  "starter-beige-linen-shorts": {
-   "kind": "worn",
-   "box": {
-    "x": 226,
-    "y": 658,
-    "w": 458,
-    "h": 880
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d7cab7",
+    "hex": "#ab8b5e",
     "name": "Beige"
    },
    "colors": [
-    "#d7cab7",
-    "#a88469",
-    "#885946"
+    "#ab8b5e",
+    "#efdbaf",
+    "#d3b88b",
+    "#6d4b2b"
    ],
-   "t": 1796950015885
-  },
-  "starter-burgundy-halter-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 194,
-    "y": 268,
-    "w": 502,
-    "h": 1156
-   },
-   "v": 5,
-   "color": {
-    "hex": "#560c24",
-    "name": "Burgundy"
-   },
-   "colors": [
-    "#560c24",
-    "#28010c"
-   ],
-   "t": 1796950020063
-  },
-  "starter-black-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 198,
-    "y": 290,
-    "w": 510,
-    "h": 1056
-   },
-   "v": 5,
-   "color": {
-    "hex": "#161515",
-    "name": "Black"
-   },
-   "colors": [
-    "#161515"
-   ],
-   "t": 1796950023672
+   "t": 1796950463860
   },
   "starter-grey-tweed-jacket": {
    "kind": "worn",
@@ -45167,26 +45070,6 @@
    ],
    "t": 1796950053762
   },
-  "starter-chocolate-brown-linen-shorts": {
-   "kind": "worn",
-   "box": {
-    "x": 210,
-    "y": 646,
-    "w": 468,
-    "h": 926
-   },
-   "v": 5,
-   "color": {
-    "hex": "#482b2a",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#482b2a",
-    "#a97a64",
-    "#7a5b55"
-   ],
-   "t": 1796950056309
-  },
   "starter-beige-t-shirt-dress": {
    "kind": "worn",
    "box": {
@@ -45204,25 +45087,6 @@
     "#dcc7b3"
    ],
    "t": 1796950060036
-  },
-  "starter-camel-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 184,
-    "y": 302,
-    "w": 516,
-    "h": 1086
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a9744a",
-    "name": "Tan"
-   },
-   "colors": [
-    "#a9744a",
-    "#795638"
-   ],
-   "t": 1796950063429
   },
   "starter-beige-tweed-jacket": {
    "kind": "worn",
@@ -45243,136 +45107,6 @@
    ],
    "t": 1796950067631
   },
-  "starter-blush-pink-tube-top": {
-   "kind": "worn",
-   "box": {
-    "x": 282,
-    "y": 422,
-    "w": 334,
-    "h": 484
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d798a7",
-    "name": "Pink"
-   },
-   "colors": [
-    "#d798a7",
-    "#a7878b"
-   ],
-   "t": 1796950098299
-  },
-  "starter-oatmeal-linen-shorts": {
-   "kind": "worn",
-   "box": {
-    "x": 196,
-    "y": 656,
-    "w": 490,
-    "h": 630
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d6c5a9",
-    "name": "Beige"
-   },
-   "colors": [
-    "#d6c5a9",
-    "#aa9679",
-    "#8b7447",
-    "#644a26"
-   ],
-   "t": 1796950101190
-  },
-  "starter-chocolate-brown-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 200,
-    "y": 292,
-    "w": 508,
-    "h": 1362
-   },
-   "v": 5,
-   "color": {
-    "hex": "#492c2a",
-    "name": "Brown"
-   },
-   "colors": [
-    "#492c2a"
-   ],
-   "t": 1796950104669
-  },
-  "starter-grey-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 206,
-    "y": 298,
-    "w": 486,
-    "h": 1128
-   },
-   "v": 5,
-   "color": {
-    "hex": "#757a87",
-    "name": "Grey"
-   },
-   "colors": [
-    "#757a87"
-   ],
-   "t": 1796950108943
-  },
-  "starter-oatmeal-tweed-jacket": {
-   "kind": "worn",
-   "box": {
-    "x": 128,
-    "y": 254,
-    "w": 630,
-    "h": 730
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b9a38c",
-    "name": "Beige"
-   },
-   "colors": [
-    "#b9a38c",
-    "#8a7865",
-    "#584939",
-    "#292319"
-   ],
-   "t": 1796950112561
-  },
-  "starter-silver-mini-chain-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e8e9e8",
-    "name": "White"
-   },
-   "colors": [
-    "#e8e9e8",
-    "#a7a8a7",
-    "#787978",
-    "#484848"
-   ],
-   "t": 1796950125358
-  },
-  "starter-espresso-tube-top": {
-   "kind": "worn",
-   "box": {
-    "x": 126,
-    "y": 282,
-    "w": 638,
-    "h": 604
-   },
-   "v": 5,
-   "color": {
-    "hex": "#552501",
-    "name": "Brown"
-   },
-   "colors": [
-    "#552501",
-    "#290b00"
-   ],
-   "t": 1796950138636
-  },
   "starter-ecru-linen-shorts": {
    "kind": "worn",
    "box": {
@@ -45391,44 +45125,6 @@
     "#a59b88"
    ],
    "t": 1796950142239
-  },
-  "starter-navy-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 200,
-    "y": 294,
-    "w": 490,
-    "h": 1064
-   },
-   "v": 5,
-   "color": {
-    "hex": "#191c57",
-    "name": "Navy"
-   },
-   "colors": [
-    "#191c57",
-    "#120d29"
-   ],
-   "t": 1796950145692
-  },
-  "starter-olive-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 194,
-    "y": 290,
-    "w": 506,
-    "h": 1110
-   },
-   "v": 5,
-   "color": {
-    "hex": "#666948",
-    "name": "Olive"
-   },
-   "colors": [
-    "#666948",
-    "#373a24"
-   ],
-   "t": 1796950148700
   },
   "starter-stone-tweed-jacket": {
    "kind": "worn",
@@ -45471,26 +45167,6 @@
    ],
    "t": 1796950175148
   },
-  "starter-beige-bermuda-shorts": {
-   "kind": "worn",
-   "box": {
-    "x": 220,
-    "y": 658,
-    "w": 458,
-    "h": 912
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c9b9a8",
-    "name": "Beige"
-   },
-   "colors": [
-    "#c9b9a8",
-    "#a6694a",
-    "#784935"
-   ],
-   "t": 1796950178487
-  },
   "starter-sage-green-t-shirt-dress": {
    "kind": "worn",
    "box": {
@@ -45528,80 +45204,6 @@
    ],
    "t": 1796950185719
   },
-  "starter-espresso-tweed-jacket": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 256,
-    "w": 466,
-    "h": 728
-   },
-   "v": 5,
-   "color": {
-    "hex": "#362c23",
-    "name": "Black"
-   },
-   "colors": [
-    "#362c23",
-    "#5c5348",
-    "#090502"
-   ],
-   "t": 1796950188188
-  },
-  "starter-burgundy-leather-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#7b3538",
-    "name": "Burgundy"
-   },
-   "colors": [
-    "#7b3538",
-    "#280301",
-    "#583636",
-    "#986768",
-    "#0a0000"
-   ],
-   "t": 1796950209545
-  },
-  "starter-ecru-tube-top": {
-   "kind": "worn",
-   "box": {
-    "x": 298,
-    "y": 298,
-    "w": 312,
-    "h": 396
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f3e8d3",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f3e8d3",
-    "#c8b798"
-   ],
-   "t": 1796950217041
-  },
-  "starter-chocolate-brown-bermuda-shorts": {
-   "kind": "worn",
-   "box": {
-    "x": 200,
-    "y": 648,
-    "w": 496,
-    "h": 922
-   },
-   "v": 5,
-   "color": {
-    "hex": "#57352b",
-    "name": "Brown"
-   },
-   "colors": [
-    "#57352b",
-    "#ba8a64",
-    "#2a1408"
-   ],
-   "t": 1796950220434
-  },
   "starter-oatmeal-t-shirt-dress": {
    "kind": "worn",
    "box": {
@@ -45620,24 +45222,6 @@
     "#755c4c"
    ],
    "t": 1796950224282
-  },
-  "starter-stone-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 182,
-    "y": 288,
-    "w": 526,
-    "h": 1096
-   },
-   "v": 5,
-   "color": {
-    "hex": "#75767a",
-    "name": "Grey"
-   },
-   "colors": [
-    "#75767a"
-   ],
-   "t": 1796950228336
   },
   "starter-mocha-tweed-jacket": {
    "kind": "worn",
@@ -45714,62 +45298,6 @@
    ],
    "t": 1796950255262
   },
-  "starter-oatmeal-bermuda-shorts": {
-   "kind": "worn",
-   "box": {
-    "x": 210,
-    "y": 654,
-    "w": 476,
-    "h": 948
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d6bca3",
-    "name": "Beige"
-   },
-   "colors": [
-    "#d6bca3",
-    "#a7755b",
-    "#774938"
-   ],
-   "t": 1796950258912
-  },
-  "starter-espresso-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 214,
-    "y": 292,
-    "w": 490,
-    "h": 1152
-   },
-   "v": 5,
-   "color": {
-    "hex": "#473925",
-    "name": "Brown"
-   },
-   "colors": [
-    "#473925"
-   ],
-   "t": 1796950262808
-  },
-  "starter-mocha-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 200,
-    "y": 292,
-    "w": 500,
-    "h": 1022
-   },
-   "v": 5,
-   "color": {
-    "hex": "#3a2923",
-    "name": "Black"
-   },
-   "colors": [
-    "#3a2923"
-   ],
-   "t": 1796950266731
-  },
   "starter-ecru-tweed-jacket": {
    "kind": "worn",
    "box": {
@@ -45800,25 +45328,6 @@
     "#6a524c"
    ],
    "t": 1796950285015
-  },
-  "starter-mocha-oversized-tee": {
-   "kind": "worn",
-   "box": {
-    "x": 120,
-    "y": 282,
-    "w": 658,
-    "h": 764
-   },
-   "v": 5,
-   "color": {
-    "hex": "#69443d",
-    "name": "Brown"
-   },
-   "colors": [
-    "#69443d",
-    "#27130d"
-   ],
-   "t": 1796950298548
   },
   "starter-ecru-denim-denim-midi-skirt": {
    "kind": "worn",
@@ -45876,24 +45385,6 @@
    ],
    "t": 1796950308255
   },
-  "starter-black-long-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 120,
-    "y": 304,
-    "w": 648,
-    "h": 680
-   },
-   "v": 5,
-   "color": {
-    "hex": "#151513",
-    "name": "Black"
-   },
-   "colors": [
-    "#151513"
-   ],
-   "t": 1796950314931
-  },
   "starter-cream-tote-bag": {
    "kind": "photo",
    "color": {
@@ -45917,30 +45408,6 @@
     "#252a3a"
    ],
    "t": 1796950324483
-  },
-  "starter-burgundy-waist-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#191315",
-    "name": "Black"
-   },
-   "colors": [
-    "#191315"
-   ],
-   "t": 1796950330092
-  },
-  "starter-chocolate-brown-skinny-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#573833",
-    "name": "Brown"
-   },
-   "colors": [
-    "#573833",
-    "#877976",
-    "#2a1713"
-   ],
-   "t": 1796950334859
   }
  },
  "failed": {
@@ -46296,6 +45763,30 @@
   ],
   "starter-camel-waist-belt": [
    "skin-coloured areas (a person or a body form?)"
+  ],
+  "starter-oatmeal-tweed-jacket": [
+   "matching trousers kept under the jacket"
+  ],
+  "starter-espresso-tweed-jacket": [
+   "arm bits at the sides"
+  ],
+  "starter-stone-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-espresso-t-shirt-dress": [
+   "big holes"
+  ],
+  "starter-mocha-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-black-long-cardigan": [
+   "a body under the cardigan"
+  ],
+  "starter-burgundy-waist-belt": [
+   "only a dark band"
+  ],
+  "starter-chocolate-brown-skinny-belt": [
+   "cut out in shreds"
   ]
  },
  "blocked": {
@@ -46814,6 +46305,69 @@
   ],
   "starter-ecru-flare-leggings": [
    "torn wedges in the legs"
+  ],
+  "starter-olive-halter-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-champagne-halter-midi-dress": [
+   "a person in it"
+  ],
+  "starter-beige-linen-shorts": [
+   "legs in the picture"
+  ],
+  "starter-burgundy-halter-midi-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-black-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-chocolate-brown-linen-shorts": [
+   "legs in the picture"
+  ],
+  "starter-camel-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-blush-pink-tube-top": [
+   "not a tube top (straps, sleeves or a flap)"
+  ],
+  "starter-oatmeal-linen-shorts": [
+   "legs with holes"
+  ],
+  "starter-chocolate-brown-t-shirt-dress": [
+   "arm bits and legs"
+  ],
+  "starter-grey-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-silver-mini-chain-bag": [
+   "fur and a grey shadow in the bag"
+  ],
+  "starter-espresso-tube-top": [
+   "not a tube top (straps, sleeves or a flap)"
+  ],
+  "starter-navy-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-olive-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-beige-bermuda-shorts": [
+   "legs in the picture"
+  ],
+  "starter-burgundy-leather-belt": [
+   "cut out in shreds"
+  ],
+  "starter-ecru-tube-top": [
+   "not a tube top (straps, sleeves or a flap)"
+  ],
+  "starter-chocolate-brown-bermuda-shorts": [
+   "legs in the picture"
+  ],
+  "starter-oatmeal-bermuda-shorts": [
+   "legs in the picture"
+  ],
+  "starter-mocha-oversized-tee": [
+   "holes, an arm and shorts"
   ]
  }
 }
