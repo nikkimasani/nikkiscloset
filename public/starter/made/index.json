@@ -1,5 +1,5 @@
 {
- "version": 1796950334860,
+ "version": 1796950334861,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -45298,25 +45298,6 @@
    ],
    "t": 1796950255262
   },
-  "starter-ecru-tweed-jacket": {
-   "kind": "worn",
-   "box": {
-    "x": 228,
-    "y": 242,
-    "w": 442,
-    "h": 632
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f3ebd9",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f3ebd9",
-    "#c6bba8"
-   ],
-   "t": 1796950270839
-  },
   "starter-chocolate-brown-tote-bag": {
    "kind": "photo",
    "color": {
@@ -45787,6 +45768,9 @@
   ],
   "starter-chocolate-brown-skinny-belt": [
    "cut out in shreds"
+  ],
+  "starter-ecru-tweed-jacket": [
+   "sleeves missing, drawn as a vest"
   ]
  },
  "blocked": {
