@@ -1,5 +1,5 @@
 {
- "version": 1796950334861,
+ "version": 1797004156176,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -45389,11 +45389,89 @@
     "#252a3a"
    ],
    "t": 1796950324483
+  },
+  "starter-ecru-denim-denim-mini-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 236,
+    "y": 642,
+    "w": 438,
+    "h": 380
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f2ebd5",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f2ebd5",
+    "#c5b79a"
+   ],
+   "t": 1797004102800
+  },
+  "starter-stone-t-shirt-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 188,
+    "y": 292,
+    "w": 514,
+    "h": 1022
+   },
+   "v": 5,
+   "color": {
+    "hex": "#7b8487",
+    "name": "Grey"
+   },
+   "colors": [
+    "#7b8487",
+    "#56595a"
+   ],
+   "t": 1797004117540
+  },
+  "starter-espresso-t-shirt-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 194,
+    "y": 294,
+    "w": 510,
+    "h": 1236
+   },
+   "v": 5,
+   "color": {
+    "hex": "#37281c",
+    "name": "Black"
+   },
+   "colors": [
+    "#37281c"
+   ],
+   "t": 1797004124196
+  },
+  "starter-oatmeal-tweed-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 242,
+    "w": 650,
+    "h": 742
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c6a888",
+    "name": "Beige"
+   },
+   "colors": [
+    "#c6a888",
+    "#866b55",
+    "#352519",
+    "#060602"
+   ],
+   "t": 1797004129514
   }
  },
  "failed": {
   "starter-beige-quilted-crossbody": [
    "skin-coloured areas (a person or a body form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-structured-tote": [
@@ -45567,9 +45645,6 @@
   "starter-chocolate-brown-leather-mini-skirt": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
   ],
-  "starter-ecru-denim-denim-mini-skirt": [
-   "retry with the new drawing instructions (was blocked: pink cast on ecru, again)"
-  ],
   "starter-beige-knit-midi-skirt": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece, again)"
   ],
@@ -45718,7 +45793,8 @@
    "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-olive-hobo-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-brown-oversized-sunglasses": [
    "more than the item in the picture (text, a hanger or a prop?)",
@@ -45745,17 +45821,8 @@
   "starter-camel-waist-belt": [
    "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-oatmeal-tweed-jacket": [
-   "matching trousers kept under the jacket"
-  ],
   "starter-espresso-tweed-jacket": [
    "arm bits at the sides"
-  ],
-  "starter-stone-t-shirt-dress": [
-   "arm bits at the sides"
-  ],
-  "starter-espresso-t-shirt-dress": [
-   "big holes"
   ],
   "starter-mocha-t-shirt-dress": [
    "arm bits at the sides"

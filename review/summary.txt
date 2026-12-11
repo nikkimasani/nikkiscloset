@@ -1,5 +1,5 @@
-49 made this run · 2449 of 3152 in the wardrobe · 112 failed · stopped: today's share of the free Cloudflare allowance is used (8929 of 9000 neurons; the rest is kept for the app) (the next run carries on)
-starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
+4 made this run · 2423 of 3152 in the wardrobe · 117 failed · stopped: today's share of the free Cloudflare allowance is used (8984 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-dainty-gold-necklace: item is missing or tiny
 starter-tan-straw-top-handle-bag: item is missing or tiny; colour doesn’t look straw
@@ -53,7 +53,6 @@ starter-lavender-square-neck-tank-bodysuit: retry with the new drawing instructi
 starter-beige-tailored-vest: it added shorts or trousers to the top
 starter-lavender-scoop-bodysuit: retry with the new drawing instructions (was blocked: hole at the strap, torn hem, twice)
 starter-chocolate-brown-leather-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece, again)
-starter-ecru-denim-denim-mini-skirt: retry with the new drawing instructions (was blocked: pink cast on ecru, again)
 starter-beige-knit-midi-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece, again)
 starter-camel-knit-midi-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece, again)
 starter-chocolate-brown-wrap-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece, again)
@@ -103,7 +102,7 @@ starter-ecru-linen-midi-skirt: retry with the new drawing instructions (was bloc
 starter-espresso-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-mocha-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-stone-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-olive-hobo-bag: more than the item in the picture (text, a hanger or a prop?)
+starter-olive-hobo-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-brown-oversized-sunglasses: more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?)
 starter-tennis-bracelet: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
 starter-champagne-satin-pajama-shirt: retry with the new drawing instructions (was blocked: holes across the shoulders and chest)
@@ -111,3 +110,9 @@ starter-tan-leather-belt: skin-coloured areas (a person or a body form?)
 starter-white-leather-belt: more than the item in the picture (text, a hanger or a prop?); a light piece on a form: the form could not be removed automatically
 starter-tan-tote-bag: skin-coloured areas (a person or a body form?)
 starter-camel-waist-belt: skin-coloured areas (a person or a body form?)
+starter-espresso-tweed-jacket: arm bits at the sides
+starter-mocha-t-shirt-dress: arm bits at the sides
+starter-black-long-cardigan: a body under the cardigan
+starter-burgundy-waist-belt: only a dark band
+starter-chocolate-brown-skinny-belt: cut out in shreds
+starter-ecru-tweed-jacket: sleeves missing, drawn as a vest
