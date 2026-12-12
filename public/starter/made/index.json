@@ -1,5 +1,5 @@
 {
- "version": 1797036764662,
+ "version": 1797036764663,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -45409,64 +45409,6 @@
    ],
    "t": 1797004102800
   },
-  "starter-stone-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 188,
-    "y": 292,
-    "w": 514,
-    "h": 1022
-   },
-   "v": 5,
-   "color": {
-    "hex": "#7b8487",
-    "name": "Grey"
-   },
-   "colors": [
-    "#7b8487",
-    "#56595a"
-   ],
-   "t": 1797004117540
-  },
-  "starter-espresso-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 194,
-    "y": 294,
-    "w": 510,
-    "h": 1236
-   },
-   "v": 5,
-   "color": {
-    "hex": "#37281c",
-    "name": "Black"
-   },
-   "colors": [
-    "#37281c"
-   ],
-   "t": 1797004124196
-  },
-  "starter-oatmeal-tweed-jacket": {
-   "kind": "worn",
-   "box": {
-    "x": 126,
-    "y": 242,
-    "w": 650,
-    "h": 742
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c6a888",
-    "name": "Beige"
-   },
-   "colors": [
-    "#c6a888",
-    "#866b55",
-    "#352519",
-    "#060602"
-   ],
-   "t": 1797004129514
-  },
   "starter-chocolate-brown-leather-mini-skirt": {
    "kind": "worn",
    "box": {
@@ -45477,34 +45419,16 @@
    },
    "v": 5,
    "color": {
-    "hex": "#442519",
+    "hex": "#3b2015",
     "name": "Brown"
    },
    "colors": [
-    "#442519",
-    "#a7855a",
-    "#796966",
-    "#190a04"
+    "#3b2015",
+    "#482e25",
+    "#2b160e",
+    "#786762"
    ],
-   "t": 1797036400423
-  },
-  "starter-mocha-t-shirt-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 190,
-    "y": 294,
-    "w": 514,
-    "h": 1048
-   },
-   "v": 5,
-   "color": {
-    "hex": "#452e2b",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#452e2b"
-   ],
-   "t": 1797036404003
+   "t": 1797036902100
   },
   "starter-white-pleated-midi-dress": {
    "kind": "worn",
@@ -45525,58 +45449,6 @@
    ],
    "t": 1797036409057
   },
-  "starter-espresso-tweed-jacket": {
-   "kind": "worn",
-   "box": {
-    "x": 112,
-    "y": 240,
-    "w": 672,
-    "h": 726
-   },
-   "v": 5,
-   "color": {
-    "hex": "#4b4437",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#4b4437",
-    "#050501",
-    "#736b5a"
-   ],
-   "t": 1797036413293
-  },
-  "starter-olive-hobo-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#554827",
-    "name": "Brown"
-   },
-   "colors": [
-    "#554827",
-    "#2c2514",
-    "#83765a"
-   ],
-   "t": 1797036427678
-  },
-  "starter-butter-yellow-oversized-button-down": {
-   "kind": "worn",
-   "box": {
-    "x": 118,
-    "y": 266,
-    "w": 658,
-    "h": 744
-   },
-   "v": 5,
-   "color": {
-    "hex": "#faeba6",
-    "name": "Beige"
-   },
-   "colors": [
-    "#faeba6",
-    "#fbd878"
-   ],
-   "t": 1797036448792
-  },
   "starter-tan-leather-midi-skirt": {
    "kind": "worn",
    "box": {
@@ -45587,16 +45459,16 @@
    },
    "v": 5,
    "color": {
-    "hex": "#a97c54",
+    "hex": "#b2865d",
     "name": "Tan"
    },
    "colors": [
-    "#a97c54",
-    "#c4aa97",
-    "#785637",
-    "#3d221a"
+    "#b2865d",
+    "#aa7d54",
+    "#bf9f85",
+    "#85613e"
    ],
-   "t": 1797036452177
+   "t": 1797036902169
   },
   "starter-cream-pleated-midi-dress": {
    "kind": "worn",
@@ -45618,26 +45490,6 @@
    ],
    "t": 1797036455435
   },
-  "starter-beige-pleated-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 128,
-    "y": 304,
-    "w": 638,
-    "h": 1402
-   },
-   "v": 5,
-   "color": {
-    "hex": "#dac6b6",
-    "name": "Beige"
-   },
-   "colors": [
-    "#dac6b6",
-    "#66483a",
-    "#967967"
-   ],
-   "t": 1797036458458
-  },
   "starter-ecru-tweed-jacket": {
    "kind": "worn",
    "box": {
@@ -45655,7 +45507,7 @@
     "#ebe5d4",
     "#aba39a"
    ],
-   "t": 1797036463125
+   "t": 1797036902988
   },
   "starter-tennis-bracelet": {
    "kind": "photo",
@@ -45750,17 +45602,16 @@
   "starter-leopard-silk-scarf": {
    "kind": "photo",
    "color": {
-    "hex": "#fefefe",
-    "name": "White"
+    "hex": "#371a0b",
+    "name": "Brown"
    },
    "colors": [
-    "#fefefe",
-    "#371806",
-    "#d37d35",
-    "#875926",
-    "#562808"
+    "#371a0b",
+    "#ae6e33",
+    "#d59457",
+    "#6f4019"
    ],
-   "t": 1797036529710
+   "t": 1797036902748
   },
   "starter-espresso-pussy-bow-blouse": {
    "kind": "worn",
@@ -45780,7 +45631,7 @@
     "#38231c",
     "#080501"
    ],
-   "t": 1797036541757
+   "t": 1797036902988
   },
   "starter-camel-pleated-midi-skirt": {
    "kind": "worn",
@@ -45792,15 +45643,16 @@
    },
    "v": 5,
    "color": {
-    "hex": "#c5a666",
+    "hex": "#bc9c5f",
     "name": "Camel"
    },
    "colors": [
-    "#c5a666",
-    "#381906",
-    "#8a6737"
+    "#bc9c5f",
+    "#c5a767",
+    "#a6844b",
+    "#543315"
    ],
-   "t": 1797036545561
+   "t": 1797036902311
   },
   "starter-grey-pleated-midi-dress": {
    "kind": "worn",
@@ -45876,7 +45728,7 @@
     "#694745",
     "#a67977"
    ],
-   "t": 1797036588188
+   "t": 1797036902988
   },
   "starter-olive-pleated-midi-dress": {
    "kind": "worn",
@@ -45948,18 +45800,6 @@
    ],
    "t": 1797036622253
   },
-  "starter-white-leather-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#a8a8a8",
-    "name": "Grey"
-   },
-   "colors": [
-    "#a8a8a8",
-    "#eaeae9"
-   ],
-   "t": 1797036629662
-  },
   "starter-ecru-pussy-bow-blouse": {
    "kind": "worn",
    "box": {
@@ -45990,16 +45830,16 @@
    },
    "v": 5,
    "color": {
-    "hex": "#b9a794",
+    "hex": "#aa9987",
     "name": "Beige"
    },
    "colors": [
-    "#b9a794",
-    "#86786b",
-    "#361a19",
-    "#784737"
+    "#aa9987",
+    "#b6a491",
+    "#c4b29d",
+    "#8b7d6f"
    ],
-   "t": 1797036643176
+   "t": 1797036902483
   },
   "starter-emerald-green-pleated-midi-dress": {
    "kind": "worn",
@@ -46101,15 +45941,16 @@
    },
    "v": 5,
    "color": {
-    "hex": "#bb7345",
+    "hex": "#bc7344",
     "name": "Tan"
    },
    "colors": [
-    "#bb7345",
-    "#b48a75",
-    "#875838"
+    "#bc7344",
+    "#b66e40",
+    "#c0794b",
+    "#a26137"
    ],
-   "t": 1797036683368
+   "t": 1797036902621
   },
   "starter-stone-pleated-midi-dress": {
    "kind": "worn",
@@ -46149,84 +45990,6 @@
     "#060201"
    ],
    "t": 1797036689731
-  },
-  "starter-camel-long-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 134,
-    "y": 236,
-    "w": 634,
-    "h": 748
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c88955",
-    "name": "Tan"
-   },
-   "colors": [
-    "#c88955",
-    "#e7b489"
-   ],
-   "t": 1797036692974
-  },
-  "starter-black-satin-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#161515",
-    "name": "Black"
-   },
-   "colors": [
-    "#161515"
-   ],
-   "t": 1797036696015
-  },
-  "starter-burgundy-waist-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e84646",
-    "name": "Red"
-   },
-   "colors": [
-    "#e84646",
-    "#a91619",
-    "#fefdfd",
-    "#680203",
-    "#480103"
-   ],
-   "t": 1797036710338
-  },
-  "starter-chocolate-brown-skinny-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#583c34",
-    "name": "Brown"
-   },
-   "colors": [
-    "#583c34",
-    "#291a14"
-   ],
-   "t": 1797036717618
-  },
-  "starter-espresso-cowl-neck-top": {
-   "kind": "worn",
-   "box": {
-    "x": 130,
-    "y": 252,
-    "w": 634,
-    "h": 758
-   },
-   "v": 5,
-   "color": {
-    "hex": "#080502",
-    "name": "Black"
-   },
-   "colors": [
-    "#080502",
-    "#d89678",
-    "#563b35",
-    "#85645b"
-   ],
-   "t": 1797036720562
   },
   "starter-oatmeal-knit-midi-skirt": {
    "kind": "worn",
@@ -46285,48 +46048,6 @@
    ],
    "t": 1797036730721
   },
-  "starter-chocolate-brown-long-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 130,
-    "y": 238,
-    "w": 644,
-    "h": 746
-   },
-   "v": 5,
-   "color": {
-    "hex": "#462b28",
-    "name": "Black"
-   },
-   "colors": [
-    "#462b28"
-   ],
-   "t": 1797036734196
-  },
-  "starter-silver-satin-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#b7b6b9",
-    "name": "Silver"
-   },
-   "colors": [
-    "#b7b6b9",
-    "#888787",
-    "#e8e8e8"
-   ],
-   "t": 1797036740092
-  },
-  "starter-gold-satin-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#ebc477",
-    "name": "Camel"
-   },
-   "colors": [
-    "#ebc477"
-   ],
-   "t": 1797036745796
-  },
   "starter-white-skinny-belt": {
    "kind": "photo",
    "color": {
@@ -46376,24 +46097,6 @@
     "#aa9a96"
    ],
    "t": 1797036760986
-  },
-  "starter-black-backless-maxi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 212,
-    "y": 314,
-    "w": 470,
-    "h": 1392
-   },
-   "v": 5,
-   "color": {
-    "hex": "#0a0a09",
-    "name": "Black"
-   },
-   "colors": [
-    "#0a0a09"
-   ],
-   "t": 1797036764662
   }
  },
  "failed": {
@@ -46691,6 +46394,27 @@
   "starter-champagne-satin-clutch": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a form: the form could not be removed automatically"
+  ],
+  "starter-beige-pleated-midi-dress": [
+   "legs and bits below the hem"
+  ],
+  "starter-camel-long-cardigan": [
+   "a person in the cardigan"
+  ],
+  "starter-black-satin-clutch": [
+   "two bags in the picture"
+  ],
+  "starter-chocolate-brown-long-cardigan": [
+   "a body under the cardigan"
+  ],
+  "starter-silver-satin-clutch": [
+   "cut out in shreds"
+  ],
+  "starter-gold-satin-clutch": [
+   "cut out in shreds"
+  ],
+  "starter-black-backless-maxi-dress": [
+   "arm bits at the sides"
   ]
  },
  "blocked": {
@@ -47272,6 +46996,39 @@
   ],
   "starter-mocha-oversized-tee": [
    "holes, an arm and shorts"
+  ],
+  "starter-stone-t-shirt-dress": [
+   "cut out in shreds"
+  ],
+  "starter-espresso-t-shirt-dress": [
+   "arm bits and legs"
+  ],
+  "starter-oatmeal-tweed-jacket": [
+   "a skirt and blue patches under the jacket"
+  ],
+  "starter-mocha-t-shirt-dress": [
+   "arm bits at the sides"
+  ],
+  "starter-espresso-tweed-jacket": [
+   "something dark inside the jacket"
+  ],
+  "starter-olive-hobo-bag": [
+   "big holes"
+  ],
+  "starter-butter-yellow-oversized-button-down": [
+   "big holes"
+  ],
+  "starter-white-leather-belt": [
+   "grey backdrop under the belt"
+  ],
+  "starter-burgundy-waist-belt": [
+   "cut out in shreds"
+  ],
+  "starter-chocolate-brown-skinny-belt": [
+   "cut out in shreds"
+  ],
+  "starter-espresso-cowl-neck-top": [
+   "arms in the picture"
   ]
  }
 }
