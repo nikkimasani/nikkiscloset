@@ -1,5 +1,5 @@
 {
- "version": 1797036764663,
+ "version": 1797087945031,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -46097,12 +46097,86 @@
     "#aa9a96"
    ],
    "t": 1797036760986
+  },
+  "starter-grey-pleated-midi-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 162,
+    "y": 640,
+    "w": 582,
+    "h": 802
+   },
+   "v": 5,
+   "color": {
+    "hex": "#77787b",
+    "name": "Grey"
+   },
+   "colors": [
+    "#77787b",
+    "#464649"
+   ],
+   "t": 1797087904419
+  },
+  "starter-beige-pleated-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 142,
+    "y": 304,
+    "w": 618,
+    "h": 1250
+   },
+   "v": 5,
+   "color": {
+    "hex": "#d9c6b4",
+    "name": "Beige"
+   },
+   "colors": [
+    "#d9c6b4",
+    "#775948",
+    "#ab9686"
+   ],
+   "t": 1797087909564
+  },
+  "starter-black-backless-maxi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 312,
+    "w": 482,
+    "h": 1394
+   },
+   "v": 5,
+   "color": {
+    "hex": "#080808",
+    "name": "Black"
+   },
+   "colors": [
+    "#080808"
+   ],
+   "t": 1797087913711
+  },
+  "starter-camel-long-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 118,
+    "y": 278,
+    "w": 672,
+    "h": 706
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c78858",
+    "name": "Tan"
+   },
+   "colors": [
+    "#c78858"
+   ],
+   "t": 1797087919085
   }
  },
  "failed": {
   "starter-beige-quilted-crossbody": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-beige-structured-tote": [
@@ -46268,9 +46342,6 @@
   "starter-ecru-wide-leg-trousers": [
    "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
   ],
-  "starter-grey-pleated-midi-skirt": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (bbdb91b4-140d-402b-bf5a-d6b8a5af6e55)"
-  ],
   "starter-lavender-straight-trousers": [
    "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
   ],
@@ -46377,7 +46448,7 @@
    "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-brown-oversized-sunglasses": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "colour doesn’t look brown"
   ],
   "starter-champagne-satin-pajama-shirt": [
    "retry with the new drawing instructions (was blocked: holes across the shoulders and chest)"
@@ -46395,12 +46466,6 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-beige-pleated-midi-dress": [
-   "legs and bits below the hem"
-  ],
-  "starter-camel-long-cardigan": [
-   "a person in the cardigan"
-  ],
   "starter-black-satin-clutch": [
    "two bags in the picture"
   ],
@@ -46412,9 +46477,6 @@
   ],
   "starter-gold-satin-clutch": [
    "cut out in shreds"
-  ],
-  "starter-black-backless-maxi-dress": [
-   "arm bits at the sides"
   ]
  },
  "blocked": {

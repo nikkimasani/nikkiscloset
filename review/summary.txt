@@ -1,5 +1,5 @@
-52 made this run · 2475 of 3152 in the wardrobe · 93 failed · stopped: today's share of the free Cloudflare allowance is used (8839 of 9000 neurons; the rest is kept for the app) (the next run carries on)
-starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
+4 made this run · 2461 of 3152 in the wardrobe · 96 failed · stopped: today's share of the free Cloudflare allowance is used (8873 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+starter-beige-quilted-crossbody: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-dainty-gold-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?)
 starter-tan-straw-top-handle-bag: colour doesn’t look straw
@@ -50,7 +50,6 @@ starter-pink-tweed-mini-skirt: retry with the new drawing instructions (was bloc
 starter-cream-maxi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin, again)
 starter-ecru-maxi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin, again)
 starter-ecru-wide-leg-trousers: retry with the new drawing instructions (was blocked: torn edge against skin, again)
-starter-grey-pleated-midi-skirt: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (bbdb91b4-140d-402b-bf5a-d6b8a5af6e55)
 starter-lavender-straight-trousers: retry with the new drawing instructions (was blocked: torn edge against skin, again)
 starter-espresso-slip-maxi-skirt: retry with the new drawing instructions (was blocked: holes in the piece, again)
 starter-mocha-maxi-skirt: retry with the new drawing instructions (was blocked: holes in the piece, again)
@@ -86,9 +85,13 @@ starter-ecru-linen-midi-skirt: retry with the new drawing instructions (was bloc
 starter-espresso-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-mocha-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
 starter-stone-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-brown-oversized-sunglasses: more than the item in the picture (text, a hanger or a prop?)
+starter-brown-oversized-sunglasses: colour doesn’t look brown
 starter-champagne-satin-pajama-shirt: retry with the new drawing instructions (was blocked: holes across the shoulders and chest)
 starter-tan-leather-belt: skin-coloured areas (a person or a body form?)
 starter-camel-waist-belt: skin-coloured areas (a person or a body form?)
 starter-olive-tote-bag: a white or grey body shape (a dress form?)
 starter-champagne-satin-clutch: more than the item in the picture (text, a hanger or a prop?); a light piece on a form: the form could not be removed automatically
+starter-black-satin-clutch: two bags in the picture
+starter-chocolate-brown-long-cardigan: a body under the cardigan
+starter-silver-satin-clutch: cut out in shreds
+starter-gold-satin-clutch: cut out in shreds
