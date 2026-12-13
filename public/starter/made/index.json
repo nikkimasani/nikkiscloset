@@ -1,5 +1,5 @@
 {
- "version": 1797123480874,
+ "version": 1797169994706,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -46726,29 +46726,140 @@
     "#85858a"
    ],
    "t": 1797123152797
+  },
+  "starter-beige-tailored-vest": {
+   "kind": "worn",
+   "box": {
+    "x": 128,
+    "y": 284,
+    "w": 510,
+    "h": 728
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e2ccb9",
+    "name": "Beige"
+   },
+   "colors": [
+    "#e2ccb9",
+    "#b59a86",
+    "#866a57",
+    "#975a3b",
+    "#d59977"
+   ],
+   "t": 1797169941758
+  },
+  "starter-espresso-slip-maxi-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 178,
+    "y": 650,
+    "w": 548,
+    "h": 1056
+   },
+   "v": 5,
+   "color": {
+    "hex": "#27150b",
+    "name": "Black"
+   },
+   "colors": [
+    "#27150b",
+    "#573625",
+    "#865c44"
+   ],
+   "t": 1797169945391
+  },
+  "starter-champagne-mini-slip-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 214,
+    "y": 396,
+    "w": 456,
+    "h": 1310
+   },
+   "v": 5,
+   "color": {
+    "hex": "#a77667",
+    "name": "Tan"
+   },
+   "colors": [
+    "#a77667",
+    "#f8f4eb",
+    "#d6c7b8",
+    "#b49b89",
+    "#784b44"
+   ],
+   "t": 1797169949288
+  },
+  "starter-chocolate-brown-mini-slip-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 316,
+    "w": 450,
+    "h": 1256
+   },
+   "v": 5,
+   "color": {
+    "hex": "#180906",
+    "name": "Black"
+   },
+   "colors": [
+    "#180906",
+    "#764849",
+    "#472828",
+    "#c99478"
+   ],
+   "t": 1797169952256
+  },
+  "starter-mocha-long-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 292,
+    "w": 640,
+    "h": 692
+   },
+   "v": 5,
+   "color": {
+    "hex": "#452829",
+    "name": "Black"
+   },
+   "colors": [
+    "#452829",
+    "#040101"
+   ],
+   "t": 1797169956890
+  },
+  "starter-beige-quilted-crossbody": {
+   "kind": "photo",
+   "color": {
+    "hex": "#787674",
+    "name": "Grey"
+   },
+   "colors": [
+    "#787674",
+    "#aaa8a6",
+    "#d5ba99",
+    "#97765a"
+   ],
+   "t": 1797169968409
   }
  },
  "failed": {
-  "starter-beige-quilted-crossbody": [
-   "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
-   "a light piece on a form: the form could not be removed automatically"
-  ],
   "starter-beige-structured-tote": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-dainty-gold-necklace": [
    "item is missing or tiny",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-tan-straw-top-handle-bag": [
    "item is missing or tiny"
   ],
   "starter-silver-link-watch": [
-   "a white or grey body shape (a dress form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-gold-mini-bag": [
    "retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))"
@@ -46848,9 +46959,6 @@
   "starter-lavender-square-neck-tank-bodysuit": [
    "retry with the new drawing instructions (was blocked: taken out on review: torn, holes, twice)"
   ],
-  "starter-beige-tailored-vest": [
-   "it added shorts or trousers to the top"
-  ],
   "starter-lavender-scoop-bodysuit": [
    "retry with the new drawing instructions (was blocked: hole at the strap, torn hem, twice)"
   ],
@@ -46862,9 +46970,6 @@
   ],
   "starter-lavender-straight-trousers": [
    "retry with the new drawing instructions (was blocked: torn edge against skin, again)"
-  ],
-  "starter-espresso-slip-maxi-skirt": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8fbeede0-f7a4-4d08-b1c4-83aad05b02de)"
   ],
   "starter-beige-capri-pants": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
@@ -46976,15 +47081,6 @@
   ],
   "starter-blush-pink-claw-clip": [
    "item is missing or tiny"
-  ],
-  "starter-champagne-mini-slip-dress": [
-   "a body in the dress"
-  ],
-  "starter-chocolate-brown-mini-slip-dress": [
-   "arm bits at the sides"
-  ],
-  "starter-mocha-long-cardigan": [
-   "a body under the cardigan"
   ],
   "starter-oatmeal-mini-slip-dress": [
    "legs and arm bits"
