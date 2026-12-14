@@ -1,5 +1,5 @@
-48 made this run · 2546 of 3152 in the wardrobe · 64 failed · stopped: today's share of the free Cloudflare allowance is used (8929 of 9000 neurons; the rest is kept for the app) (the next run carries on)
-starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
+9 made this run · 2468 of 3152 in the wardrobe · 127 failed · stopped: today's share of the free Cloudflare allowance is used (8975 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+starter-beige-structured-tote: more than the item in the picture (text, a hanger or a prop?); skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-dainty-gold-necklace: more than the item in the picture (text, a hanger or a prop?)
 starter-tan-straw-top-handle-bag: a light piece on a white background (it can’t be cut out cleanly)
 starter-silver-link-watch: a white or grey body shape (a dress form?)
@@ -63,3 +63,66 @@ starter-tan-crossbody-bag: skin-coloured areas (a person or a body form?); colou
 starter-chocolate-brown-crossbody-bag: a white patch at the top or bottom edge (a form’s neck or stand?)
 starter-blush-pink-headband: a white patch at the top or bottom edge (a form’s neck or stand?)
 starter-olive-headband: more than the item in the picture (text, a hanger or a prop?)
+starter-white-cropped-cardigan: a body and leggings under the cardigan
+starter-cream-bodycon-mini-dress: drawn as a bodysuit with shorts
+starter-beige-bodycon-mini-dress: a body in the dress
+starter-camel-bodycon-mini-dress: only legs in the picture
+starter-beige-cropped-cardigan: a body and leggings under the cardigan
+starter-camel-cropped-cardigan: skin at the neck
+starter-chocolate-brown-headband: cut out in shreds
+starter-chocolate-brown-cropped-cardigan: skin at the neck
+starter-red-bodycon-mini-dress: drawn as a bodysuit with shorts
+starter-white-crossbody-bag: holes in the bag
+starter-black-square-toe-heels: bare feet in open slides, not square-toe heels
+starter-gold-mini-chain-bag: ragged edges and holes
+starter-gold-watch: more than the item in the picture (text, a hanger or a prop?)
+starter-brown-cat-eye-sunglasses: frames broken into thin lines
+starter-chocolate-brown-waist-belt: ragged end
+starter-grey-wool-blazer: shorts or dark bits showing under the jacket
+starter-leopard-blazer: shorts or dark bits showing under the jacket
+starter-beige-tailored-blazer: shorts or dark bits showing under the jacket
+starter-camel-double-breasted-blazer: shorts or dark bits showing under the jacket
+starter-black-long-cardigan: shorts or dark bits showing under the jacket
+starter-chocolate-brown-belted-blazer: shorts or dark bits showing under the jacket
+starter-olive-blazer: shorts or dark bits showing under the jacket
+starter-mocha-belted-blazer: shorts or dark bits showing under the jacket
+starter-burgundy-leather-blazer: shorts or dark bits showing under the jacket
+starter-oatmeal-belted-blazer: shorts or dark bits showing under the jacket
+starter-grey-tailored-blazer: shorts or dark bits showing under the jacket
+starter-black-oversized-blazer: shorts or dark bits showing under the jacket
+starter-navy-double-breasted-blazer: shorts or dark bits showing under the jacket
+starter-black-belted-blazer: shorts or dark bits showing under the jacket
+starter-stone-belted-blazer: shorts or dark bits showing under the jacket
+starter-espresso-belted-blazer: shorts or dark bits showing under the jacket
+starter-chocolate-cardigan: shorts or dark bits showing under the jacket
+starter-white-blazer-dress: drawn as a blazer and separate skirt
+starter-navy-blazer-dress: drawn as a blazer and separate skirt
+starter-grey-blazer-dress: drawn as a blazer and separate skirt
+starter-stone-blazer-dress: drawn as a blazer and separate skirt
+starter-silver-backless-maxi-dress: hole in the side of the dress
+starter-mocha-mini-slip-dress: dark bits showing under the hem
+starter-black-ribbed-polo-knit: drawn as a bodysuit
+starter-grey-square-neck-top: drawn as a bodysuit
+starter-champagne-silk-blouse: front drawn open with a strap showing
+starter-espresso-oversized-tee: dark bits showing under the hem
+starter-grey-oversized-hoodie: shorts showing under the hem
+starter-chocolate-brown-oversized-hoodie: shorts showing under the hem
+starter-navy-oversized-hoodie: shorts showing under the hem
+starter-sage-green-oversized-sweatshirt: matching shorts showing under the hem
+starter-oatmeal-oversized-hoodie: hem and sleeve cut off
+starter-cream-wide-leg-linen-pants: holes where the background cleanup cut into the fabric
+starter-ecru-wide-leg-linen-pants: holes where the background cleanup cut into the fabric
+starter-cream-palazzo-pants: holes where the background cleanup cut into the fabric
+starter-ecru-palazzo-pants: holes where the background cleanup cut into the fabric
+starter-ecru-cargo-pants: holes where the background cleanup cut into the fabric
+starter-espresso-cargo-pants: holes where the background cleanup cut into the fabric
+starter-ecru-bike-shorts: holes where the background cleanup cut into the fabric
+starter-cream-linen-shorts: holes where the background cleanup cut into the fabric
+starter-ecru-wide-leg-trousers: holes where the background cleanup cut into the fabric
+starter-cream-drawstring-trousers: holes where the background cleanup cut into the fabric
+starter-ecru-sweatpants: holes where the background cleanup cut into the fabric
+starter-cream-baggy-sweatpants: holes where the background cleanup cut into the fabric
+starter-cream-wide-leg-joggers: holes where the background cleanup cut into the fabric
+starter-grey-high-neck-tank: matching shorts showing under the hem
+starter-camel-cap-sleeve-bodysuit: drawn as a separate top and shorts
+starter-cream-one-shoulder-bodysuit: drawn as a top with no bottom

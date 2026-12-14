@@ -1,5 +1,5 @@
 {
- "version": 1797225594651,
+ "version": 1797260170352,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -46084,12 +46084,177 @@
     "#dbccb6"
    ],
    "t": 1797209501534
+  },
+  "starter-ivory-satin-cami": {
+   "kind": "worn",
+   "box": {
+    "x": 274,
+    "y": 318,
+    "w": 346,
+    "h": 456
+   },
+   "v": 5,
+   "color": {
+    "hex": "#fcfcf6",
+    "name": "White"
+   },
+   "colors": [
+    "#fcfcf6",
+    "#d9cbb6",
+    "#aa8767"
+   ],
+   "t": 1797260118214
+  },
+  "starter-black-straight-jeans": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 644,
+    "w": 466,
+    "h": 1004
+   },
+   "v": 5,
+   "color": {
+    "hex": "#040405",
+    "name": "Black"
+   },
+   "colors": [
+    "#040405",
+    "#2b2b33"
+   ],
+   "t": 1797260122729
+  },
+  "starter-cream-blazer-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 138,
+    "y": 248,
+    "w": 630,
+    "h": 782
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f3f3e6",
+    "name": "White"
+   },
+   "colors": [
+    "#f3f3e6",
+    "#c9c5b9"
+   ],
+   "t": 1797260127316
+  },
+  "starter-black-cutout-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 214,
+    "y": 298,
+    "w": 460,
+    "h": 1080
+   },
+   "v": 5,
+   "color": {
+    "hex": "#141414",
+    "name": "Black"
+   },
+   "colors": [
+    "#141414"
+   ],
+   "t": 1797260132248
+  },
+  "starter-black-double-breasted-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 130,
+    "y": 254,
+    "w": 634,
+    "h": 730
+   },
+   "v": 5,
+   "color": {
+    "hex": "#171715",
+    "name": "Black"
+   },
+   "colors": [
+    "#171715"
+   ],
+   "t": 1797260136884
+  },
+  "starter-black-slingback-heels": {
+   "kind": "worn",
+   "box": {
+    "x": 234,
+    "y": 1538,
+    "w": 430,
+    "h": 208
+   },
+   "v": 5,
+   "color": {
+    "hex": "#030301",
+    "name": "Black"
+   },
+   "colors": [
+    "#030301",
+    "#87563c",
+    "#bb866a"
+   ],
+   "t": 1797260141608
+  },
+  "starter-black-knee-high-stiletto-boots": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 1168,
+    "w": 442,
+    "h": 578
+   },
+   "v": 5,
+   "color": {
+    "hex": "#050503",
+    "name": "Black"
+   },
+   "colors": [
+    "#050503"
+   ],
+   "t": 1797260145573
+  },
+  "starter-black-chunky-loafers": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 1600,
+    "w": 484,
+    "h": 146
+   },
+   "v": 5,
+   "color": {
+    "hex": "#070605",
+    "name": "Black"
+   },
+   "colors": [
+    "#070605"
+   ],
+   "t": 1797260149575
+  },
+  "starter-gold-metallic-clutch": {
+   "kind": "photo",
+   "color": {
+    "hex": "#e8c876",
+    "name": "Yellow"
+   },
+   "colors": [
+    "#e8c876",
+    "#f3ebba",
+    "#e9b549",
+    "#c77a16",
+    "#954a05"
+   ],
+   "t": 1797260158756
   }
  },
  "failed": {
   "starter-beige-structured-tote": [
+   "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-dainty-gold-necklace": [
@@ -46325,32 +46490,17 @@
   "starter-black-square-toe-heels": [
    "bare feet in open slides, not square-toe heels"
   ],
-  "starter-black-knee-high-stiletto-boots": [
-   "ragged boots with skin showing through"
-  ],
-  "starter-black-chunky-loafers": [
-   "broken shapes around the loafers"
-  ],
-  "starter-black-slingback-heels": [
-   "only the toe caps"
-  ],
-  "starter-gold-metallic-clutch": [
-   "drawn like straw, not metallic"
-  ],
   "starter-gold-mini-chain-bag": [
    "ragged edges and holes"
   ],
   "starter-gold-watch": [
-   "a chain with no watch face"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-brown-cat-eye-sunglasses": [
    "frames broken into thin lines"
   ],
   "starter-chocolate-brown-waist-belt": [
    "ragged end"
-  ],
-  "starter-black-double-breasted-blazer": [
-   "shorts or dark bits showing under the jacket"
   ],
   "starter-grey-wool-blazer": [
    "shorts or dark bits showing under the jacket"
@@ -46403,9 +46553,6 @@
   "starter-chocolate-cardigan": [
    "shorts or dark bits showing under the jacket"
   ],
-  "starter-cream-blazer-dress": [
-   "drawn as a blazer and separate skirt"
-  ],
   "starter-white-blazer-dress": [
    "drawn as a blazer and separate skirt"
   ],
@@ -46417,9 +46564,6 @@
   ],
   "starter-stone-blazer-dress": [
    "drawn as a blazer and separate skirt"
-  ],
-  "starter-black-cutout-midi-dress": [
-   "drawn as a crop top and skirt"
   ],
   "starter-silver-backless-maxi-dress": [
    "hole in the side of the dress"
@@ -46453,9 +46597,6 @@
   ],
   "starter-oatmeal-oversized-hoodie": [
    "hem and sleeve cut off"
-  ],
-  "starter-black-straight-jeans": [
-   "holes where the background cleanup cut into the fabric"
   ],
   "starter-cream-wide-leg-linen-pants": [
    "holes where the background cleanup cut into the fabric"
@@ -46495,9 +46636,6 @@
   ],
   "starter-cream-wide-leg-joggers": [
    "holes where the background cleanup cut into the fabric"
-  ],
-  "starter-ivory-satin-cami": [
-   "drawn as a bodysuit"
   ],
   "starter-grey-high-neck-tank": [
    "matching shorts showing under the hem"
