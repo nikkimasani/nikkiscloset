@@ -1,5 +1,5 @@
 {
- "version": 1797224604040,
+ "version": 1797225087639,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -1116,19 +1116,6 @@
     "#565758"
    ]
   },
-  "starter-gold-metallic-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#d9a648",
-    "name": "Gold"
-   },
-   "colors": [
-    "#d9a648",
-    "#fdd276",
-    "#ac7824"
-   ],
-   "t": 1795361190981
-  },
   "starter-black-leather-tote": {
    "kind": "photo",
    "color": {
@@ -1352,21 +1339,6 @@
    ],
    "t": 1793411742684
   },
-  "starter-gold-watch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f9d887",
-    "name": "Yellow"
-   },
-   "colors": [
-    "#f9d887",
-    "#fcf4e9",
-    "#f9e6b8",
-    "#c96605",
-    "#fac55a"
-   ],
-   "t": 1793411765814
-  },
   "starter-gold-cuff-bracelet": {
    "kind": "photo",
    "color": {
@@ -1393,7 +1365,7 @@
     "#363637",
     "#676668"
    ],
-   "t": 1793411811721
+   "t": 1797225087639
   },
   "starter-cream-silk-scarf": {
    "kind": "photo",
@@ -1420,7 +1392,7 @@
     "#838589",
     "#ccba96"
    ],
-   "t": 1793411926991
+   "t": 1797225087639
   },
   "starter-black-headband": {
    "kind": "photo",
@@ -33964,25 +33936,6 @@
    ],
    "t": 1795395107487
   },
-  "starter-black-slingback-heels": {
-   "kind": "worn",
-   "box": {
-    "x": 224,
-    "y": 1568,
-    "w": 432,
-    "h": 178
-   },
-   "v": 5,
-   "color": {
-    "hex": "#070604",
-    "name": "Black"
-   },
-   "colors": [
-    "#070604",
-    "#87573c"
-   ],
-   "t": 1795395111024
-  },
   "starter-small-gold-hoops": {
    "kind": "photo",
    "color": {
@@ -35064,25 +35017,6 @@
    ],
    "t": 1795481510467
   },
-  "starter-black-knee-high-stiletto-boots": {
-   "kind": "worn",
-   "box": {
-    "x": 228,
-    "y": 1228,
-    "w": 430,
-    "h": 520
-   },
-   "v": 5,
-   "color": {
-    "hex": "#090a0b",
-    "name": "Black"
-   },
-   "colors": [
-    "#090a0b",
-    "#383835"
-   ],
-   "t": 1795481513178
-  },
   "starter-brown-lace-up-boots": {
    "kind": "worn",
    "box": {
@@ -35939,37 +35873,6 @@
     "#482637"
    ],
    "t": 1795568091857
-  },
-  "starter-black-chunky-loafers": {
-   "kind": "worn",
-   "box": {
-    "x": 250,
-    "y": 1554,
-    "w": 412,
-    "h": 192
-   },
-   "v": 5,
-   "color": {
-    "hex": "#070706",
-    "name": "Black"
-   },
-   "colors": [
-    "#070706",
-    "#373837"
-   ],
-   "t": 1795568095115
-  },
-  "starter-gold-mini-chain-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#eac36b",
-    "name": "Yellow"
-   },
-   "colors": [
-    "#eac36b",
-    "#bb9446"
-   ],
-   "t": 1795568107521
   },
   "starter-grey-long-sleeve-workout-top": {
    "kind": "worn",
@@ -38590,7 +38493,7 @@
     "#e6e7e8",
     "#b7b7b9"
    ],
-   "t": 1795827144447
+   "t": 1797225289576
   },
   "starter-black-claw-clip": {
    "kind": "photo",
@@ -40569,17 +40472,6 @@
     "#99654b"
    ],
    "t": 1796086447826
-  },
-  "starter-chocolate-brown-waist-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#492c27",
-    "name": "Brown"
-   },
-   "colors": [
-    "#492c27"
-   ],
-   "t": 1796143130821
   },
   "starter-grey-polo-midi-dress": {
    "kind": "worn",
@@ -43049,7 +42941,7 @@
     "#bad6ea",
     "#8aa6b9"
    ],
-   "t": 1796518410039
+   "t": 1797225087639
   },
   "starter-cream-knit-midi-skirt": {
    "kind": "worn",
@@ -43452,21 +43344,6 @@
     "#010101"
    ],
    "t": 1796604734954
-  },
-  "starter-brown-cat-eye-sunglasses": {
-   "kind": "photo",
-   "color": {
-    "hex": "#26120e",
-    "name": "Black"
-   },
-   "colors": [
-    "#26120e",
-    "#46170a",
-    "#fcfcfc",
-    "#483736",
-    "#9b9b99"
-   ],
-   "t": 1796604762245
   },
   "starter-sage-satin-blouse": {
    "kind": "worn",
@@ -45258,7 +45135,7 @@
     "#f4cda4",
     "#a7a7a6"
    ],
-   "t": 1796950246437
+   "t": 1797225087639
   },
   "starter-butter-yellow-baby-tee": {
    "kind": "worn",
@@ -46668,7 +46545,7 @@
     "#8f7f62",
     "#e5d3a7"
    ],
-   "t": 1797123480874
+   "t": 1797225087639
   },
   "starter-burgundy-satin-clutch": {
    "kind": "photo",
@@ -46681,7 +46558,7 @@
     "#960828",
     "#380103"
    ],
-   "t": 1797123142532
+   "t": 1797225087639
   },
   "starter-red-satin-clutch": {
    "kind": "photo",
@@ -47458,6 +47335,30 @@
   ],
   "starter-black-square-toe-heels": [
    "bare feet in open slides, not square-toe heels"
+  ],
+  "starter-black-knee-high-stiletto-boots": [
+   "ragged boots with skin showing through"
+  ],
+  "starter-black-chunky-loafers": [
+   "broken shapes around the loafers"
+  ],
+  "starter-black-slingback-heels": [
+   "only the toe caps"
+  ],
+  "starter-gold-metallic-clutch": [
+   "drawn like straw, not metallic"
+  ],
+  "starter-gold-mini-chain-bag": [
+   "ragged edges and holes"
+  ],
+  "starter-gold-watch": [
+   "a chain with no watch face"
+  ],
+  "starter-brown-cat-eye-sunglasses": [
+   "frames broken into thin lines"
+  ],
+  "starter-chocolate-brown-waist-belt": [
+   "ragged end"
   ]
  },
  "blocked": {
