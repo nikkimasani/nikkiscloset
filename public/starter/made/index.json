@@ -1,5 +1,5 @@
 {
- "version": 1797296106809,
+ "version": 1797296357801,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -46560,10 +46560,10 @@
   "starter-oatmeal-bodycon-mini-dress": {
    "kind": "worn",
    "box": {
-    "x": 126,
-    "y": 308,
-    "w": 640,
-    "h": 1292
+    "x": 133,
+    "y": 314,
+    "w": 627,
+    "h": 731
    },
    "v": 5,
    "color": {
@@ -46575,7 +46575,7 @@
     "#785946",
     "#a7644c"
    ],
-   "t": 1797295810029
+   "t": 1797296357801
   },
   "starter-beige-tailored-blazer": {
    "kind": "worn",
