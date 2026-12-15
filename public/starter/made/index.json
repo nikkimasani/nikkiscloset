@@ -1,5 +1,5 @@
 {
- "version": 1797296357801,
+ "version": 1797364354625,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -46736,6 +46736,103 @@
     "#76797a"
    ],
    "t": 1797295919011
+  },
+  "starter-oatmeal-ribbed-tank": {
+   "kind": "worn",
+   "box": {
+    "x": 138,
+    "y": 306,
+    "w": 488,
+    "h": 708
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c9a589",
+    "name": "Camel"
+   },
+   "colors": [
+    "#c9a589",
+    "#b78559",
+    "#8c6349"
+   ],
+   "t": 1797364317709
+  },
+  "starter-ecru-bike-shorts": {
+   "kind": "worn",
+   "box": {
+    "x": 248,
+    "y": 664,
+    "w": 428,
+    "h": 368
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e5d9ba",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e5d9ba",
+    "#b4a98c"
+   ],
+   "t": 1797364319535
+  },
+  "starter-stone-bodycon-mini-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 134,
+    "y": 294,
+    "w": 624,
+    "h": 764
+   },
+   "v": 5,
+   "color": {
+    "hex": "#888887",
+    "name": "Grey"
+   },
+   "colors": [
+    "#888887",
+    "#575958",
+    "#b7b8b6"
+   ],
+   "t": 1797364321617
+  },
+  "starter-espresso-bodycon-mini-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 132,
+    "y": 290,
+    "w": 638,
+    "h": 744
+   },
+   "v": 5,
+   "color": {
+    "hex": "#4a3425",
+    "name": "Brown"
+   },
+   "colors": [
+    "#4a3425"
+   ],
+   "t": 1797364325247
+  },
+  "starter-navy-double-breasted-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 128,
+    "y": 256,
+    "w": 640,
+    "h": 728
+   },
+   "v": 5,
+   "color": {
+    "hex": "#353467",
+    "name": "Navy"
+   },
+   "colors": [
+    "#353467",
+    "#1b1938",
+    "#0a0a18"
+   ],
+   "t": 1797364327660
   }
  },
  "failed": {
@@ -46744,15 +46841,15 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-dainty-gold-necklace": [
-   "item is missing or tiny",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+   "item is missing or tiny"
   ],
   "starter-tan-straw-top-handle-bag": [
-   "item is missing or tiny",
    "colour doesn’t look straw"
   ],
   "starter-silver-link-watch": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-gold-mini-bag": [
    "retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))"
@@ -46802,9 +46899,6 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-oatmeal-ribbed-tank": [
-   "retry with the new drawing instructions (was blocked: taken out on review: shorts added under it, twice)"
   ],
   "starter-ecru-ribbed-tank": [
    "retry with the new drawing instructions (was blocked: taken out on review: skin patches kept, twice)"
@@ -46965,9 +47059,6 @@
   "starter-oatmeal-belted-blazer": [
    "shorts or dark bits showing under the jacket"
   ],
-  "starter-navy-double-breasted-blazer": [
-   "shorts or dark bits showing under the jacket"
-  ],
   "starter-black-belted-blazer": [
    "shorts or dark bits showing under the jacket"
   ],
@@ -46992,9 +47083,6 @@
   "starter-oatmeal-oversized-hoodie": [
    "hem and sleeve cut off"
   ],
-  "starter-ecru-bike-shorts": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (c2f673c7-a7cc-4656-b2a8-d604b6045f51)"
-  ],
   "starter-ecru-wide-leg-trousers": [
    "holes where the background cleanup cut into the fabric"
   ],
@@ -47013,14 +47101,8 @@
   "starter-grey-high-neck-tank": [
    "matching shorts showing under the hem"
   ],
-  "starter-espresso-bodycon-mini-dress": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (78c3284b-7644-4fa9-b6ae-11b8c0d72dcb)"
-  ],
   "starter-olive-crossbody-bag": [
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-stone-bodycon-mini-dress": [
-   "shorts showing under the hem"
   ]
  },
  "blocked": {

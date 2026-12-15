@@ -1,8 +1,8 @@
-49 made this run · 2517 of 3152 in the wardrobe · 87 failed · stopped: today's share of the free Cloudflare allowance is used (8882 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+5 made this run · 2500 of 3152 in the wardrobe · 83 failed · stopped: today's share of the free Cloudflare allowance is used (8897 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-dainty-gold-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?)
-starter-tan-straw-top-handle-bag: item is missing or tiny; colour doesn’t look straw
-starter-silver-link-watch: more than the item in the picture (text, a hanger or a prop?)
+starter-dainty-gold-necklace: item is missing or tiny
+starter-tan-straw-top-handle-bag: colour doesn’t look straw
+starter-silver-link-watch: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
 starter-gold-mini-bag: retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))
 starter-oatmeal-long-sleeve-workout-top: it added shorts or trousers to the top
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
@@ -16,7 +16,6 @@ starter-straw-sun-hat: colour doesn’t look straw; a light piece on a white bac
 starter-blush-pink-shoulder-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-blush-pink-silk-scarf: more than the item in the picture (text, a hanger or a prop?); skin-coloured areas (a person or a body form?)
 starter-blush-pink-top-handle-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-oatmeal-ribbed-tank: retry with the new drawing instructions (was blocked: taken out on review: shorts added under it, twice)
 starter-ecru-ribbed-tank: retry with the new drawing instructions (was blocked: taken out on review: skin patches kept, twice)
 starter-ecru-asymmetric-top: retry with the new drawing instructions (was blocked: taken out on review: skin patches on the sleeve, twice)
 starter-stone-ribbed-tank: retry with the new drawing instructions (was blocked: taken out on review: drawn in a brick-wall texture, twice)
@@ -68,7 +67,6 @@ starter-chocolate-brown-belted-blazer: shorts or dark bits showing under the jac
 starter-mocha-belted-blazer: shorts or dark bits showing under the jacket
 starter-burgundy-leather-blazer: shorts or dark bits showing under the jacket
 starter-oatmeal-belted-blazer: shorts or dark bits showing under the jacket
-starter-navy-double-breasted-blazer: shorts or dark bits showing under the jacket
 starter-black-belted-blazer: shorts or dark bits showing under the jacket
 starter-stone-belted-blazer: shorts or dark bits showing under the jacket
 starter-espresso-belted-blazer: shorts or dark bits showing under the jacket
@@ -77,12 +75,10 @@ starter-chocolate-brown-oversized-hoodie: shorts showing under the hem
 starter-navy-oversized-hoodie: shorts showing under the hem
 starter-sage-green-oversized-sweatshirt: matching shorts showing under the hem
 starter-oatmeal-oversized-hoodie: hem and sleeve cut off
-starter-ecru-bike-shorts: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (c2f673c7-a7cc-4656-b2a8-d604b6045f51)
 starter-ecru-wide-leg-trousers: holes where the background cleanup cut into the fabric
 starter-cream-drawstring-trousers: holes where the background cleanup cut into the fabric
 starter-ecru-sweatpants: holes where the background cleanup cut into the fabric
 starter-cream-baggy-sweatpants: holes where the background cleanup cut into the fabric
 starter-cream-wide-leg-joggers: holes where the background cleanup cut into the fabric
 starter-grey-high-neck-tank: matching shorts showing under the hem
-starter-espresso-bodycon-mini-dress: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (78c3284b-7644-4fa9-b6ae-11b8c0d72dcb)
 starter-olive-crossbody-bag: a white or grey body shape (a dress form?)
