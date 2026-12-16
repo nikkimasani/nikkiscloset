@@ -1,5 +1,5 @@
 {
- "version": 1797382277439,
+ "version": 1797382454994,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -46737,45 +46737,6 @@
    ],
    "t": 1797295919011
   },
-  "starter-oatmeal-ribbed-tank": {
-   "kind": "worn",
-   "box": {
-    "x": 138,
-    "y": 306,
-    "w": 488,
-    "h": 708
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c9a589",
-    "name": "Camel"
-   },
-   "colors": [
-    "#c9a589",
-    "#b78559",
-    "#8c6349"
-   ],
-   "t": 1797364317709
-  },
-  "starter-ecru-bike-shorts": {
-   "kind": "worn",
-   "box": {
-    "x": 248,
-    "y": 664,
-    "w": 428,
-    "h": 368
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e5d9ba",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e5d9ba",
-    "#b4a98c"
-   ],
-   "t": 1797364319535
-  },
   "starter-stone-bodycon-mini-dress": {
    "kind": "worn",
    "box": {
@@ -46851,26 +46812,7 @@
     "#777779",
     "#484848"
    ],
-   "t": 1797382001911
-  },
-  "starter-ecru-wide-leg-trousers": {
-   "kind": "worn",
-   "box": {
-    "x": 182,
-    "y": 636,
-    "w": 508,
-    "h": 1058
-   },
-   "v": 5,
-   "color": {
-    "hex": "#dbd4c5",
-    "name": "Cream"
-   },
-   "colors": [
-    "#dbd4c5",
-    "#a8998b"
-   ],
-   "t": 1797382004914
+   "t": 1797382454994
   },
   "starter-taupe-bodycon-midi-dress": {
    "kind": "worn",
@@ -46889,26 +46831,7 @@
     "#83746c",
     "#574a45"
    ],
-   "t": 1797382007236
-  },
-  "starter-camel-bodycon-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 204,
-    "y": 304,
-    "w": 492,
-    "h": 934
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a9846a",
-    "name": "Tan"
-   },
-   "colors": [
-    "#a9846a",
-    "#775b46"
-   ],
-   "t": 1797382010439
+   "t": 1797382454994
   },
   "starter-black-long-cardigan": {
    "kind": "worn",
@@ -46926,26 +46849,7 @@
    "colors": [
     "#141414"
    ],
-   "t": 1797382013771
-  },
-  "starter-cream-drawstring-trousers": {
-   "kind": "worn",
-   "box": {
-    "x": 184,
-    "y": 648,
-    "w": 514,
-    "h": 1004
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e5e5da",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e5e5da",
-    "#b8b5a9"
-   ],
-   "t": 1797382041426
+   "t": 1797382454994
   },
   "starter-sage-green-bodycon-midi-dress": {
    "kind": "worn",
@@ -47004,62 +46908,6 @@
    ],
    "t": 1797382049721
   },
-  "starter-grey-high-neck-tank": {
-   "kind": "worn",
-   "box": {
-    "x": 272,
-    "y": 242,
-    "w": 342,
-    "h": 510
-   },
-   "v": 5,
-   "color": {
-    "hex": "#74787c",
-    "name": "Grey"
-   },
-   "colors": [
-    "#74787c",
-    "#46494c"
-   ],
-   "t": 1797382073436
-  },
-  "starter-ecru-sweatpants": {
-   "kind": "worn",
-   "box": {
-    "x": 236,
-    "y": 670,
-    "w": 430,
-    "h": 940
-   },
-   "v": 5,
-   "color": {
-    "hex": "#dbd4c3",
-    "name": "Cream"
-   },
-   "colors": [
-    "#dbd4c3",
-    "#aaa59a"
-   ],
-   "t": 1797382075654
-  },
-  "starter-mocha-bodycon-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 224,
-    "y": 298,
-    "w": 448,
-    "h": 980
-   },
-   "v": 5,
-   "color": {
-    "hex": "#472925",
-    "name": "Brown"
-   },
-   "colors": [
-    "#472925"
-   ],
-   "t": 1797382079087
-  },
   "starter-beige-cropped-cardigan": {
    "kind": "worn",
    "box": {
@@ -47077,19 +46925,7 @@
     "#d5c7b7",
     "#a89888"
    ],
-   "t": 1797382081298
-  },
-  "starter-blush-pink-silk-scarf": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fbc7ca",
-    "name": "Blush"
-   },
-   "colors": [
-    "#fbc7ca",
-    "#fa9895"
-   ],
-   "t": 1797382097802
+   "t": 1797382454994
   },
   "starter-ecru-asymmetric-top": {
    "kind": "worn",
@@ -47167,51 +47003,6 @@
    ],
    "t": 1797382149742
   },
-  "starter-white-crossbody-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#868588",
-    "name": "Grey"
-   },
-   "colors": [
-    "#868588",
-    "#e7e7e6",
-    "#b7b7ba"
-   ],
-   "t": 1797382159830
-  },
-  "starter-blush-pink-claw-clip": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f9d5d7",
-    "name": "Blush"
-   },
-   "colors": [
-    "#f9d5d7",
-    "#472817",
-    "#180b04"
-   ],
-   "t": 1797382166651
-  },
-  "starter-camel-square-neck-tank-bodysuit": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 306,
-    "w": 458,
-    "h": 668
-   },
-   "v": 5,
-   "color": {
-    "hex": "#c88a66",
-    "name": "Tan"
-   },
-   "colors": [
-    "#c88a66",
-    "#86553b"
-   ],
-   "t": 1797382174855
-  },
   "starter-chocolate-brown-a-line-midi-skirt": {
    "kind": "worn",
    "box": {
@@ -47250,31 +47041,6 @@
     "#010105"
    ],
    "t": 1797382180216
-  },
-  "starter-olive-crossbody-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#554928",
-    "name": "Brown"
-   },
-   "colors": [
-    "#554928",
-    "#958b67",
-    "#f4f4f3",
-    "#3b3933"
-   ],
-   "t": 1797382184903
-  },
-  "starter-blush-pink-headband": {
-   "kind": "photo",
-   "color": {
-    "hex": "#242428",
-    "name": "Black"
-   },
-   "colors": [
-    "#242428"
-   ],
-   "t": 1797382194665
   },
   "starter-butter-yellow-square-neck-tank-bodysuit": {
    "kind": "worn",
@@ -47332,18 +47098,6 @@
    ],
    "t": 1797382206677
   },
-  "starter-chocolate-brown-beret-hat": {
-   "kind": "photo",
-   "color": {
-    "hex": "#482616",
-    "name": "Brown"
-   },
-   "colors": [
-    "#482616",
-    "#070200"
-   ],
-   "t": 1797382222428
-  },
   "starter-burgundy-beret-hat": {
    "kind": "photo",
    "color": {
@@ -47357,24 +47111,6 @@
     "#d33b58"
    ],
    "t": 1797382227475
-  },
-  "starter-butter-yellow-a-line-midi-skirt": {
-   "kind": "worn",
-   "box": {
-    "x": 244,
-    "y": 614,
-    "w": 500,
-    "h": 750
-   },
-   "v": 5,
-   "color": {
-    "hex": "#fcf3bb",
-    "name": "Cream"
-   },
-   "colors": [
-    "#fcf3bb"
-   ],
-   "t": 1797382238082
   },
   "starter-burgundy-cropped-cardigan": {
    "kind": "worn",
@@ -47448,7 +47184,7 @@
     "#9b7455",
     "#5a3925"
    ],
-   "t": 1797382265328
+   "t": 1797382454994
   },
   "starter-rust-a-line-midi-skirt": {
    "kind": "worn",
@@ -47468,7 +47204,7 @@
     "#270301",
     "#460c04"
    ],
-   "t": 1797382267986
+   "t": 1797382454994
   },
   "starter-sage-green-cropped-cardigan": {
    "kind": "worn",
@@ -47702,6 +47438,15 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
+  ],
+  "starter-camel-bodycon-midi-dress": [
+   "loose arm piece"
+  ],
+  "starter-mocha-bodycon-midi-dress": [
+   "hand fragments at the hips"
+  ],
+  "starter-chocolate-brown-beret-hat": [
+   "garbled shape"
   ]
  },
  "blocked": {
@@ -48454,6 +48199,45 @@
   ],
   "starter-camel-double-breasted-blazer": [
    "drawn black instead of camel"
+  ],
+  "starter-oatmeal-ribbed-tank": [
+   "arm baked into the tank"
+  ],
+  "starter-ecru-bike-shorts": [
+   "holes through the fabric"
+  ],
+  "starter-ecru-wide-leg-trousers": [
+   "missing patch on one leg"
+  ],
+  "starter-cream-drawstring-trousers": [
+   "holes through the fabric"
+  ],
+  "starter-grey-high-neck-tank": [
+   "bite missing at the bust"
+  ],
+  "starter-ecru-sweatpants": [
+   "holes through the fabric"
+  ],
+  "starter-blush-pink-silk-scarf": [
+   "pattern broken into holes"
+  ],
+  "starter-white-crossbody-bag": [
+   "grey background left in"
+  ],
+  "starter-blush-pink-claw-clip": [
+   "hair drawn into it"
+  ],
+  "starter-camel-square-neck-tank-bodysuit": [
+   "arms and body drawn in"
+  ],
+  "starter-olive-crossbody-bag": [
+   "white patch on the bag"
+  ],
+  "starter-blush-pink-headband": [
+   "only a black outline"
+  ],
+  "starter-butter-yellow-a-line-midi-skirt": [
+   "holes and skin on one side"
   ]
  }
 }
