@@ -1,5 +1,5 @@
 {
- "version": 1797382454994,
+ "version": 1797422242241,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -47224,23 +47224,94 @@
     "#355947"
    ],
    "t": 1797382271974
+  },
+  "starter-ecru-ribbed-tank": {
+   "kind": "worn",
+   "box": {
+    "x": 270,
+    "y": 304,
+    "w": 354,
+    "h": 458
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e8dac6",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e8dac6"
+   ],
+   "t": 1797422203730
+  },
+  "starter-taupe-pencil-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 604,
+    "w": 448,
+    "h": 618
+   },
+   "v": 5,
+   "color": {
+    "hex": "#8b7973",
+    "name": "Grey"
+   },
+   "colors": [
+    "#8b7973"
+   ],
+   "t": 1797422206605
+  },
+  "starter-camel-bodycon-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 218,
+    "y": 296,
+    "w": 452,
+    "h": 972
+   },
+   "v": 5,
+   "color": {
+    "hex": "#cb9575",
+    "name": "Camel"
+   },
+   "colors": [
+    "#cb9575",
+    "#976949"
+   ],
+   "t": 1797422209075
+  },
+  "starter-mocha-bodycon-midi-dress": {
+   "kind": "worn",
+   "box": {
+    "x": 246,
+    "y": 300,
+    "w": 420,
+    "h": 958
+   },
+   "v": 5,
+   "color": {
+    "hex": "#472b27",
+    "name": "Brown"
+   },
+   "colors": [
+    "#472b27"
+   ],
+   "t": 1797422211741
   }
  },
  "failed": {
   "starter-beige-structured-tote": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-dainty-gold-necklace": [
-   "item is missing or tiny"
+   "item is missing or tiny",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-tan-straw-top-handle-bag": [
-   "colour doesn’t look straw",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "colour doesn’t look straw"
   ],
   "starter-silver-link-watch": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-gold-mini-bag": [
@@ -47285,9 +47356,6 @@
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-ecru-ribbed-tank": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (83db5bda-f0ad-4c1b-9bf4-bba63abf8ca8)"
-  ],
   "starter-lavender-square-neck-tank-bodysuit": [
    "she moved or changed shape in the picture it drew (it couldn’t be lined up)"
   ],
@@ -47308,9 +47376,6 @@
    "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-tan-suede-mini-skirt": [
-   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
-  ],
-  "starter-taupe-pencil-skirt": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-cream-linen-midi-skirt": [
@@ -47370,7 +47435,7 @@
    "colour doesn’t look olive"
   ],
   "starter-camel-cropped-cardigan": [
-   "the piece barely shows (it may not have dressed her)"
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (639dc769-9192-41e2-8541-688e48d58e5d)"
   ],
   "starter-brown-cat-eye-sunglasses": [
    "more than the item in the picture (text, a hanger or a prop?)",
@@ -47438,12 +47503,6 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-camel-bodycon-midi-dress": [
-   "loose arm piece"
-  ],
-  "starter-mocha-bodycon-midi-dress": [
-   "hand fragments at the hips"
   ],
   "starter-chocolate-brown-beret-hat": [
    "garbled shape"

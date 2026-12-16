@@ -1,8 +1,8 @@
-38 made this run · 2538 of 3152 in the wardrobe · 64 failed · stopped: today's share of the free Cloudflare allowance is used (8878 of 9000 neurons; the rest is kept for the app) (the next run carries on)
-starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
-starter-dainty-gold-necklace: item is missing or tiny
-starter-tan-straw-top-handle-bag: colour doesn’t look straw; a light piece on a white background (it can’t be cut out cleanly)
-starter-silver-link-watch: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+4 made this run · 2526 of 3152 in the wardrobe · 63 failed · stopped: today's share of the free Cloudflare allowance is used (8884 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
+starter-dainty-gold-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-tan-straw-top-handle-bag: colour doesn’t look straw
+starter-silver-link-watch: a white or grey body shape (a dress form?)
 starter-gold-mini-bag: retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
 starter-black-satin-pajama-shirt: it added shorts or trousers to the top
@@ -14,7 +14,6 @@ starter-beige-shoulder-bag: skin-coloured areas (a person or a body form?); a li
 starter-straw-sun-hat: a light piece on a white background (it can’t be cut out cleanly)
 starter-blush-pink-shoulder-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-blush-pink-top-handle-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-ecru-ribbed-tank: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (83db5bda-f0ad-4c1b-9bf4-bba63abf8ca8)
 starter-lavender-square-neck-tank-bodysuit: she moved or changed shape in the picture it drew (it couldn’t be lined up)
 starter-lavender-scoop-bodysuit: she moved or changed shape in the picture it drew (it couldn’t be lined up); the piece barely shows (it may not have dressed her)
 starter-camel-suede-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
@@ -22,7 +21,6 @@ starter-champagne-satin-mini-skirt: retry with the new drawing instructions (was
 starter-chocolate-brown-suede-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
 starter-oatmeal-satin-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
 starter-tan-suede-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
-starter-taupe-pencil-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
 starter-cream-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
 starter-ecru-pencil-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
 starter-ecru-satin-mini-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
@@ -41,7 +39,7 @@ starter-champagne-satin-clutch: more than the item in the picture (text, a hange
 starter-silver-satin-clutch: more than the item in the picture (text, a hanger or a prop?)
 starter-gold-claw-clip: more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?)
 starter-olive-headband: colour doesn’t look olive
-starter-camel-cropped-cardigan: the piece barely shows (it may not have dressed her)
+starter-camel-cropped-cardigan: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (639dc769-9192-41e2-8541-688e48d58e5d)
 starter-brown-cat-eye-sunglasses: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-chocolate-brown-waist-belt: a white or grey body shape (a dress form?)
 starter-chocolate-brown-belted-blazer: shorts or dark bits showing under the jacket
@@ -63,3 +61,4 @@ starter-cream-mini-bag: a light piece on a white background (it can’t be cut o
 starter-tan-mini-bag: colour doesn’t look tan
 starter-camel-beret-hat: skin-coloured areas (a person or a body form?)
 starter-blush-pink-mini-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-chocolate-brown-beret-hat: garbled shape
