@@ -1,5 +1,5 @@
 {
- "version": 1797422242241,
+ "version": 1797468700304,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -47297,6 +47297,610 @@
     "#472b27"
    ],
    "t": 1797422211741
+  },
+  "starter-espresso-pencil-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 216,
+    "y": 650,
+    "w": 466,
+    "h": 690
+   },
+   "v": 5,
+   "color": {
+    "hex": "#36241b",
+    "name": "Black"
+   },
+   "colors": [
+    "#36241b"
+   ],
+   "t": 1797468411616
+  },
+  "starter-lavender-square-neck-tank-bodysuit": {
+   "kind": "worn",
+   "box": {
+    "x": 214,
+    "y": 304,
+    "w": 468,
+    "h": 670
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b695eb",
+    "name": "Lavender"
+   },
+   "colors": [
+    "#b695eb",
+    "#8c75b7"
+   ],
+   "t": 1797468445755
+  },
+  "starter-mocha-pencil-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 226,
+    "y": 564,
+    "w": 450,
+    "h": 724
+   },
+   "v": 5,
+   "color": {
+    "hex": "#563937",
+    "name": "Brown"
+   },
+   "colors": [
+    "#563937",
+    "#291818"
+   ],
+   "t": 1797468448264
+  },
+  "starter-blush-pink-cropped-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 110,
+    "y": 280,
+    "w": 664,
+    "h": 606
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f6bac6",
+    "name": "Pink"
+   },
+   "colors": [
+    "#f6bac6",
+    "#c88a95"
+   ],
+   "t": 1797468450833
+  },
+  "starter-grey-oversized-hoodie": {
+   "kind": "worn",
+   "box": {
+    "x": 108,
+    "y": 244,
+    "w": 668,
+    "h": 784
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b4b6bb",
+    "name": "Silver"
+   },
+   "colors": [
+    "#b4b6bb",
+    "#84878c"
+   ],
+   "t": 1797468478715
+  },
+  "starter-ecru-pencil-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 236,
+    "y": 628,
+    "w": 440,
+    "h": 706
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e3dcc7",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e3dcc7"
+   ],
+   "t": 1797468480681
+  },
+  "starter-oatmeal-oversized-hoodie": {
+   "kind": "worn",
+   "box": {
+    "x": 230,
+    "y": 246,
+    "w": 566,
+    "h": 712
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b9b5a6",
+    "name": "Sage"
+   },
+   "colors": [
+    "#b9b5a6",
+    "#8b887a"
+   ],
+   "t": 1797468516563
+  },
+  "starter-champagne-satin-mini-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 218,
+    "y": 604,
+    "w": 438,
+    "h": 460
+   },
+   "v": 5,
+   "color": {
+    "hex": "#fcf9e8",
+    "name": "Cream"
+   },
+   "colors": [
+    "#fcf9e8",
+    "#a99479",
+    "#d6cbb5"
+   ],
+   "t": 1797468518946
+  },
+  "starter-red-cropped-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 128,
+    "y": 294,
+    "w": 634,
+    "h": 592
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b80c24",
+    "name": "Red"
+   },
+   "colors": [
+    "#b80c24",
+    "#890317"
+   ],
+   "t": 1797468521404
+  },
+  "starter-chocolate-brown-oversized-hoodie": {
+   "kind": "worn",
+   "box": {
+    "x": 118,
+    "y": 256,
+    "w": 660,
+    "h": 752
+   },
+   "v": 5,
+   "color": {
+    "hex": "#553833",
+    "name": "Brown"
+   },
+   "colors": [
+    "#553833",
+    "#291a15"
+   ],
+   "t": 1797468553370
+  },
+  "starter-oatmeal-satin-mini-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 226,
+    "y": 564,
+    "w": 442,
+    "h": 454
+   },
+   "v": 5,
+   "color": {
+    "hex": "#785736",
+    "name": "Brown"
+   },
+   "colors": [
+    "#785736",
+    "#38250c",
+    "#ab8664",
+    "#dbb693"
+   ],
+   "t": 1797468555834
+  },
+  "starter-mocha-cropped-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 124,
+    "y": 282,
+    "w": 646,
+    "h": 604
+   },
+   "v": 5,
+   "color": {
+    "hex": "#583735",
+    "name": "Brown"
+   },
+   "colors": [
+    "#583735",
+    "#2a1614"
+   ],
+   "t": 1797468558740
+  },
+  "starter-navy-crossbody-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#242b3a",
+    "name": "Black"
+   },
+   "colors": [
+    "#242b3a",
+    "#565967",
+    "#898a94"
+   ],
+   "t": 1797468570182
+  },
+  "starter-chocolate-brown-beret-hat": {
+   "kind": "photo",
+   "color": {
+    "hex": "#2b1812",
+    "name": "Black"
+   },
+   "colors": [
+    "#2b1812",
+    "#543226"
+   ],
+   "t": 1797468582275
+  },
+  "starter-navy-oversized-hoodie": {
+   "kind": "worn",
+   "box": {
+    "x": 110,
+    "y": 240,
+    "w": 678,
+    "h": 780
+   },
+   "v": 5,
+   "color": {
+    "hex": "#272b56",
+    "name": "Navy"
+   },
+   "colors": [
+    "#272b56",
+    "#020205",
+    "#12142b"
+   ],
+   "t": 1797468585364
+  },
+  "starter-espresso-satin-mini-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 564,
+    "w": 440,
+    "h": 448
+   },
+   "v": 5,
+   "color": {
+    "hex": "#180a05",
+    "name": "Black"
+   },
+   "colors": [
+    "#180a05",
+    "#482b24",
+    "#79534a"
+   ],
+   "t": 1797468587446
+  },
+  "starter-black-wrap-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 120,
+    "y": 240,
+    "w": 650,
+    "h": 1152
+   },
+   "v": 5,
+   "color": {
+    "hex": "#141417",
+    "name": "Black"
+   },
+   "colors": [
+    "#141417"
+   ],
+   "t": 1797468589863
+  },
+  "starter-tan-mini-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#d87828",
+    "name": "Orange"
+   },
+   "colors": [
+    "#d87828"
+   ],
+   "t": 1797468601111
+  },
+  "starter-black-baseball-hat": {
+   "kind": "photo",
+   "color": {
+    "hex": "#363436",
+    "name": "Charcoal"
+   },
+   "colors": [
+    "#363436",
+    "#666569"
+   ],
+   "t": 1797468611944
+  },
+  "starter-sage-green-oversized-sweatshirt": {
+   "kind": "worn",
+   "box": {
+    "x": 96,
+    "y": 286,
+    "w": 706,
+    "h": 680
+   },
+   "v": 5,
+   "color": {
+    "hex": "#99b59a",
+    "name": "Sage"
+   },
+   "colors": [
+    "#99b59a",
+    "#768a76"
+   ],
+   "t": 1797468614418
+  },
+  "starter-mocha-satin-mini-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 226,
+    "y": 564,
+    "w": 444,
+    "h": 462
+   },
+   "v": 5,
+   "color": {
+    "hex": "#190902",
+    "name": "Black"
+   },
+   "colors": [
+    "#190902",
+    "#69443b",
+    "#986a62"
+   ],
+   "t": 1797468616986
+  },
+  "starter-white-wrap-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 106,
+    "y": 242,
+    "w": 672,
+    "h": 1058
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e9e9ea",
+    "name": "White"
+   },
+   "colors": [
+    "#e9e9ea",
+    "#b9b9b6"
+   ],
+   "t": 1797468619603
+  },
+  "starter-white-baseball-hat": {
+   "kind": "photo",
+   "color": {
+    "hex": "#e9e9e9",
+    "name": "White"
+   },
+   "colors": [
+    "#e9e9e9",
+    "#1c1c1b"
+   ],
+   "t": 1797468631665
+  },
+  "starter-navy-baseball-hat": {
+   "kind": "photo",
+   "color": {
+    "hex": "#364976",
+    "name": "Denim"
+   },
+   "colors": [
+    "#364976",
+    "#131d34"
+   ],
+   "t": 1797468638029
+  },
+  "starter-champagne-satin-pajama-shirt": {
+   "kind": "worn",
+   "box": {
+    "x": 114,
+    "y": 254,
+    "w": 658,
+    "h": 708
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f7f4e9",
+    "name": "White"
+   },
+   "colors": [
+    "#f7f4e9",
+    "#c8baa7",
+    "#977658"
+   ],
+   "t": 1797468640322
+  },
+  "starter-ecru-satin-mini-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 228,
+    "y": 618,
+    "w": 438,
+    "h": 402
+   },
+   "v": 5,
+   "color": {
+    "hex": "#fbf5e7",
+    "name": "White"
+   },
+   "colors": [
+    "#fbf5e7",
+    "#c4bba6"
+   ],
+   "t": 1797468643238
+  },
+  "starter-cream-wrap-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 128,
+    "y": 242,
+    "w": 634,
+    "h": 1160
+   },
+   "v": 5,
+   "color": {
+    "hex": "#ebe6d9",
+    "name": "Cream"
+   },
+   "colors": [
+    "#ebe6d9",
+    "#c5b8aa"
+   ],
+   "t": 1797468647191
+  },
+  "starter-beige-baseball-hat": {
+   "kind": "photo",
+   "color": {
+    "hex": "#f4e5ca",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f4e5ca",
+    "#c4b89b",
+    "#181816",
+    "#878787"
+   ],
+   "t": 1797468662658
+  },
+  "starter-gold-hoop-earrings": {
+   "kind": "photo",
+   "color": {
+    "hex": "#e3bb6a",
+    "name": "Camel"
+   },
+   "colors": [
+    "#e3bb6a",
+    "#e8e9e9",
+    "#e7d8b7",
+    "#fdf7b8",
+    "#fbe589"
+   ],
+   "t": 1797468664696
+  },
+  "starter-black-satin-pajama-shirt": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 256,
+    "w": 644,
+    "h": 662
+   },
+   "v": 5,
+   "color": {
+    "hex": "#050506",
+    "name": "Black"
+   },
+   "colors": [
+    "#050506",
+    "#464649"
+   ],
+   "t": 1797468672880
+  },
+  "starter-tan-suede-mini-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 222,
+    "y": 624,
+    "w": 456,
+    "h": 446
+   },
+   "v": 5,
+   "color": {
+    "hex": "#ba9566",
+    "name": "Camel"
+   },
+   "colors": [
+    "#ba9566"
+   ],
+   "t": 1797468676782
+  },
+  "starter-camel-wrap-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 236,
+    "w": 656,
+    "h": 1128
+   },
+   "v": 5,
+   "color": {
+    "hex": "#aa7444",
+    "name": "Tan"
+   },
+   "colors": [
+    "#aa7444",
+    "#774a28"
+   ],
+   "t": 1797468678707
+  },
+  "starter-stone-mini-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#d5caba",
+    "name": "Beige"
+   },
+   "colors": [
+    "#d5caba"
+   ],
+   "t": 1797468683670
+  },
+  "starter-rose-gold-hoop-earrings": {
+   "kind": "photo",
+   "color": {
+    "hex": "#fcf3eb",
+    "name": "White"
+   },
+   "colors": [
+    "#fcf3eb",
+    "#f5c59a",
+    "#c7946c"
+   ],
+   "t": 1797468697667
+  },
+  "starter-chocolate-brown-satin-pajama-shirt": {
+   "kind": "worn",
+   "box": {
+    "x": 124,
+    "y": 266,
+    "w": 648,
+    "h": 770
+   },
+   "v": 5,
+   "color": {
+    "hex": "#180a06",
+    "name": "Black"
+   },
+   "colors": [
+    "#180a06",
+    "#583835",
+    "#8a625c"
+   ],
+   "t": 1797468700303
   }
  },
  "failed": {
@@ -47312,92 +47916,55 @@
    "colour doesn’t look straw"
   ],
   "starter-silver-link-watch": [
-   "a white or grey body shape (a dress form?)"
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-gold-mini-bag": [
-   "retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-black-satin-pajama-shirt": [
-   "it added shorts or trousers to the top"
-  ],
   "starter-cream-waist-belt": [
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
+   "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-skinny-belt": [
    "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-chocolate-brown-satin-pajama-shirt": [
-   "it added shorts or trousers to the top"
-  ],
   "starter-woven-straw-tote": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)",
+   "colour doesn’t look straw",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-beige-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-straw-sun-hat": [
+   "item is missing or tiny",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-shoulder-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-blush-pink-top-handle-bag": [
    "item is missing or tiny",
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-lavender-square-neck-tank-bodysuit": [
-   "she moved or changed shape in the picture it drew (it couldn’t be lined up)"
+  "starter-blush-pink-top-handle-bag": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-lavender-scoop-bodysuit": [
-   "she moved or changed shape in the picture it drew (it couldn’t be lined up)",
-   "the piece barely shows (it may not have dressed her)"
+   "she moved or changed shape in the picture it drew (it couldn’t be lined up)"
   ],
   "starter-camel-suede-mini-skirt": [
-   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
-  ],
-  "starter-champagne-satin-mini-skirt": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-chocolate-brown-suede-mini-skirt": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
-  "starter-oatmeal-satin-mini-skirt": [
-   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
-  ],
-  "starter-tan-suede-mini-skirt": [
-   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
-  ],
   "starter-cream-linen-midi-skirt": [
    "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
-  ],
-  "starter-ecru-pencil-skirt": [
-   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
-  ],
-  "starter-ecru-satin-mini-skirt": [
-   "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
-  ],
-  "starter-espresso-pencil-skirt": [
-   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); torn edges or holes (left out by review))"
-  ],
-  "starter-espresso-satin-mini-skirt": [
-   "retry with the new drawing instructions (was blocked: holes in the piece (left out by review); torn edges or holes (left out by review))"
-  ],
-  "starter-mocha-pencil-skirt": [
-   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); torn edges or holes (left out by review))"
-  ],
-  "starter-mocha-satin-mini-skirt": [
-   "retry with the new drawing instructions (was blocked: holes in the piece (left out by review); torn edges or holes (left out by review))"
   ],
   "starter-sage-green-linen-midi-skirt": [
    "retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))"
@@ -47417,32 +47984,27 @@
   "starter-stone-linen-midi-skirt": [
    "retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))"
   ],
-  "starter-champagne-satin-pajama-shirt": [
-   "retry with the new drawing instructions (was blocked: holes across the shoulders and chest)"
-  ],
   "starter-champagne-satin-clutch": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-silver-satin-clutch": [
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-gold-claw-clip": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-olive-headband": [
-   "colour doesn’t look olive"
-  ],
-  "starter-camel-cropped-cardigan": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (639dc769-9192-41e2-8541-688e48d58e5d)"
-  ],
-  "starter-brown-cat-eye-sunglasses": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
+  "starter-olive-headband": [
+   "skin-coloured areas (a person or a body form?)"
+  ],
+  "starter-camel-cropped-cardigan": [
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (2c6e45c4-7808-483a-97ad-a9650230f5e1)"
+  ],
+  "starter-brown-cat-eye-sunglasses": [
+   "colour doesn’t look brown"
+  ],
   "starter-chocolate-brown-waist-belt": [
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-chocolate-brown-belted-blazer": [
@@ -47466,46 +48028,41 @@
   "starter-espresso-belted-blazer": [
    "shorts or dark bits showing under the jacket"
   ],
-  "starter-grey-oversized-hoodie": [
-   "shorts showing under the hem"
-  ],
-  "starter-chocolate-brown-oversized-hoodie": [
-   "shorts showing under the hem"
-  ],
-  "starter-navy-oversized-hoodie": [
-   "shorts showing under the hem"
-  ],
-  "starter-sage-green-oversized-sweatshirt": [
-   "matching shorts showing under the hem"
-  ],
-  "starter-oatmeal-oversized-hoodie": [
-   "hem and sleeve cut off"
-  ],
   "starter-cream-baggy-sweatpants": [
    "holes where the background cleanup cut into the fabric"
   ],
   "starter-cream-wide-leg-joggers": [
    "holes where the background cleanup cut into the fabric"
   ],
-  "starter-navy-crossbody-bag": [
-   "colour doesn’t look navy"
-  ],
   "starter-cream-mini-bag": [
    "a light piece on a white background (it can’t be cut out cleanly)"
-  ],
-  "starter-tan-mini-bag": [
-   "colour doesn’t look tan"
   ],
   "starter-camel-beret-hat": [
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-blush-pink-mini-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
+   "item is missing or tiny",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-chocolate-brown-beret-hat": [
-   "garbled shape"
+  "starter-light-blue-cropped-cardigan": [
+   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (96917ae7-51af-4ab4-8cad-cecf56409e53)"
+  ],
+  "starter-silver-mini-bag": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
+  ],
+  "starter-espresso-mini-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white or grey body shape (a dress form?)"
+  ],
+  "starter-cream-quilted-chain-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)"
+  ],
+  "starter-silver-hoop-earrings": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ]
  },
  "blocked": {
