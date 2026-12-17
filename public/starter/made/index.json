@@ -1,5 +1,5 @@
 {
- "version": 1797468855372,
+ "version": 1797469116842,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -47261,25 +47261,6 @@
    ],
    "t": 1797422206605
   },
-  "starter-camel-bodycon-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 218,
-    "y": 296,
-    "w": 452,
-    "h": 972
-   },
-   "v": 5,
-   "color": {
-    "hex": "#cb9575",
-    "name": "Camel"
-   },
-   "colors": [
-    "#cb9575",
-    "#976949"
-   ],
-   "t": 1797422209075
-  },
   "starter-espresso-pencil-skirt": {
    "kind": "worn",
    "box": {
@@ -47730,25 +47711,6 @@
    ],
    "t": 1797468676782
   },
-  "starter-camel-wrap-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 122,
-    "y": 236,
-    "w": 656,
-    "h": 1128
-   },
-   "v": 5,
-   "color": {
-    "hex": "#aa7444",
-    "name": "Tan"
-   },
-   "colors": [
-    "#aa7444",
-    "#774a28"
-   ],
-   "t": 1797468855372
-  },
   "starter-rose-gold-hoop-earrings": {
    "kind": "photo",
    "color": {
@@ -47946,6 +47908,9 @@
   ],
   "starter-stone-mini-bag": [
    "speckled and full of holes"
+  ],
+  "starter-camel-wrap-coat": [
+   "neck and chest left inside the lapels"
   ]
  },
  "blocked": {
@@ -48755,6 +48720,9 @@
   ],
   "starter-mocha-satin-mini-skirt": [
    "holes at the waist and hem"
+  ],
+  "starter-camel-bodycon-midi-dress": [
+   "arm fragment at the side again"
   ]
  }
 }
