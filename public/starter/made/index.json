@@ -1,5 +1,5 @@
 {
- "version": 1797469116842,
+ "version": 1797489448151,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -47743,6 +47743,43 @@
     "#8a625c"
    ],
    "t": 1797468855372
+  },
+  "starter-lavender-scoop-bodysuit": {
+   "kind": "worn",
+   "box": {
+    "x": 266,
+    "y": 310,
+    "w": 362,
+    "h": 612
+   },
+   "v": 5,
+   "color": {
+    "hex": "#a487d6",
+    "name": "Lavender"
+   },
+   "colors": [
+    "#a487d6",
+    "#765ba8"
+   ],
+   "t": 1797489405930
+  },
+  "starter-chocolate-brown-suede-mini-skirt": {
+   "kind": "worn",
+   "box": {
+    "x": 204,
+    "y": 564,
+    "w": 480,
+    "h": 478
+   },
+   "v": 5,
+   "color": {
+    "hex": "#2c1913",
+    "name": "Black"
+   },
+   "colors": [
+    "#2c1913"
+   ],
+   "t": 1797489411027
   }
  },
  "failed": {
@@ -47755,9 +47792,12 @@
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-tan-straw-top-handle-bag": [
-   "colour doesn’t look straw"
+   "colour doesn’t look straw",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-silver-link-watch": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-gold-mini-bag": [
@@ -47796,13 +47836,7 @@
   "starter-blush-pink-top-handle-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
-  "starter-lavender-scoop-bodysuit": [
-   "she moved or changed shape in the picture it drew (it couldn’t be lined up)"
-  ],
   "starter-camel-suede-mini-skirt": [
-   "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
-  ],
-  "starter-chocolate-brown-suede-mini-skirt": [
    "retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))"
   ],
   "starter-cream-linen-midi-skirt": [
@@ -47840,7 +47874,7 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-camel-cropped-cardigan": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (2c6e45c4-7808-483a-97ad-a9650230f5e1)"
+   "the piece barely shows (it may not have dressed her)"
   ],
   "starter-brown-cat-eye-sunglasses": [
    "colour doesn’t look brown"
