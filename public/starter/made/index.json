@@ -1,5 +1,5 @@
 {
- "version": 1797468700304,
+ "version": 1797468855372,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -47280,24 +47280,6 @@
    ],
    "t": 1797422209075
   },
-  "starter-mocha-bodycon-midi-dress": {
-   "kind": "worn",
-   "box": {
-    "x": 246,
-    "y": 300,
-    "w": 420,
-    "h": 958
-   },
-   "v": 5,
-   "color": {
-    "hex": "#472b27",
-    "name": "Brown"
-   },
-   "colors": [
-    "#472b27"
-   ],
-   "t": 1797422211741
-  },
   "starter-espresso-pencil-skirt": {
    "kind": "worn",
    "box": {
@@ -47390,44 +47372,7 @@
     "#b4b6bb",
     "#84878c"
    ],
-   "t": 1797468478715
-  },
-  "starter-ecru-pencil-skirt": {
-   "kind": "worn",
-   "box": {
-    "x": 236,
-    "y": 628,
-    "w": 440,
-    "h": 706
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e3dcc7",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e3dcc7"
-   ],
-   "t": 1797468480681
-  },
-  "starter-oatmeal-oversized-hoodie": {
-   "kind": "worn",
-   "box": {
-    "x": 230,
-    "y": 246,
-    "w": 566,
-    "h": 712
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b9b5a6",
-    "name": "Sage"
-   },
-   "colors": [
-    "#b9b5a6",
-    "#8b887a"
-   ],
-   "t": 1797468516563
+   "t": 1797468855372
   },
   "starter-champagne-satin-mini-skirt": {
    "kind": "worn",
@@ -47466,7 +47411,7 @@
     "#b80c24",
     "#890317"
    ],
-   "t": 1797468521404
+   "t": 1797468855372
   },
   "starter-chocolate-brown-oversized-hoodie": {
    "kind": "worn",
@@ -47485,7 +47430,7 @@
     "#553833",
     "#291a15"
    ],
-   "t": 1797468553370
+   "t": 1797468855372
   },
   "starter-oatmeal-satin-mini-skirt": {
    "kind": "worn",
@@ -47540,18 +47485,6 @@
    ],
    "t": 1797468570182
   },
-  "starter-chocolate-brown-beret-hat": {
-   "kind": "photo",
-   "color": {
-    "hex": "#2b1812",
-    "name": "Black"
-   },
-   "colors": [
-    "#2b1812",
-    "#543226"
-   ],
-   "t": 1797468582275
-  },
   "starter-navy-oversized-hoodie": {
    "kind": "worn",
    "box": {
@@ -47571,26 +47504,6 @@
     "#12142b"
    ],
    "t": 1797468585364
-  },
-  "starter-espresso-satin-mini-skirt": {
-   "kind": "worn",
-   "box": {
-    "x": 222,
-    "y": 564,
-    "w": 440,
-    "h": 448
-   },
-   "v": 5,
-   "color": {
-    "hex": "#180a05",
-    "name": "Black"
-   },
-   "colors": [
-    "#180a05",
-    "#482b24",
-    "#79534a"
-   ],
-   "t": 1797468587446
   },
   "starter-black-wrap-coat": {
    "kind": "worn",
@@ -47652,26 +47565,6 @@
    ],
    "t": 1797468614418
   },
-  "starter-mocha-satin-mini-skirt": {
-   "kind": "worn",
-   "box": {
-    "x": 226,
-    "y": 564,
-    "w": 444,
-    "h": 462
-   },
-   "v": 5,
-   "color": {
-    "hex": "#190902",
-    "name": "Black"
-   },
-   "colors": [
-    "#190902",
-    "#69443b",
-    "#986a62"
-   ],
-   "t": 1797468616986
-  },
   "starter-white-wrap-coat": {
    "kind": "worn",
    "box": {
@@ -47689,7 +47582,7 @@
     "#e9e9ea",
     "#b9b9b6"
    ],
-   "t": 1797468619603
+   "t": 1797468855372
   },
   "starter-white-baseball-hat": {
    "kind": "photo",
@@ -47781,11 +47674,9 @@
    },
    "colors": [
     "#f4e5ca",
-    "#c4b89b",
-    "#181816",
-    "#878787"
+    "#c4b89b"
    ],
-   "t": 1797468662658
+   "t": 1797468855372
   },
   "starter-gold-hoop-earrings": {
    "kind": "photo",
@@ -47856,18 +47747,7 @@
     "#aa7444",
     "#774a28"
    ],
-   "t": 1797468678707
-  },
-  "starter-stone-mini-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#d5caba",
-    "name": "Beige"
-   },
-   "colors": [
-    "#d5caba"
-   ],
-   "t": 1797468683670
+   "t": 1797468855372
   },
   "starter-rose-gold-hoop-earrings": {
    "kind": "photo",
@@ -47900,7 +47780,7 @@
     "#583835",
     "#8a625c"
    ],
-   "t": 1797468700303
+   "t": 1797468855372
   }
  },
  "failed": {
@@ -48063,6 +47943,9 @@
   "starter-silver-hoop-earrings": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
+  ],
+  "starter-stone-mini-bag": [
+   "speckled and full of holes"
   ]
  },
  "blocked": {
@@ -48854,6 +48737,24 @@
   ],
   "starter-butter-yellow-a-line-midi-skirt": [
    "holes and skin on one side"
+  ],
+  "starter-mocha-bodycon-midi-dress": [
+   "arm fragment at the shoulder again"
+  ],
+  "starter-ecru-pencil-skirt": [
+   "holes through the fabric"
+  ],
+  "starter-oatmeal-oversized-hoodie": [
+   "holes through the fabric"
+  ],
+  "starter-chocolate-brown-beret-hat": [
+   "garbled shape again"
+  ],
+  "starter-espresso-satin-mini-skirt": [
+   "holes along the hem"
+  ],
+  "starter-mocha-satin-mini-skirt": [
+   "holes at the waist and hem"
   ]
  }
 }
