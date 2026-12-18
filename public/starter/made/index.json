@@ -1,5 +1,5 @@
 {
- "version": 1797557250476,
+ "version": 1797557383972,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -47781,25 +47781,6 @@
    ],
    "t": 1797489411027
   },
-  "starter-camel-suede-mini-skirt": {
-   "kind": "worn",
-   "box": {
-    "x": 216,
-    "y": 636,
-    "w": 460,
-    "h": 420
-   },
-   "v": 5,
-   "color": {
-    "hex": "#683707",
-    "name": "Brown"
-   },
-   "colors": [
-    "#683707",
-    "#896736"
-   ],
-   "t": 1797556944807
-  },
   "starter-camel-cropped-cardigan": {
    "kind": "worn",
    "box": {
@@ -47817,7 +47798,7 @@
     "#c78954",
     "#784728"
    ],
-   "t": 1797556952023
+   "t": 1797557383972
   },
   "starter-cream-linen-midi-skirt": {
    "kind": "worn",
@@ -47894,7 +47875,7 @@
     "#7a533a",
     "#0b0a06"
    ],
-   "t": 1797557012936
+   "t": 1797557383972
   },
   "starter-chocolate-brown-waist-belt": {
    "kind": "photo",
@@ -47978,7 +47959,7 @@
     "#080909",
     "#5a5d63"
    ],
-   "t": 1797557087919
+   "t": 1797557383972
   },
   "starter-cream-mini-bag": {
    "kind": "photo",
@@ -47987,29 +47968,9 @@
     "name": "Cream"
    },
    "colors": [
-    "#f2e7d9",
-    "#a29d99"
+    "#f2e7d9"
    ],
-   "t": 1797557096677
-  },
-  "starter-mocha-linen-midi-skirt": {
-   "kind": "worn",
-   "box": {
-    "x": 194,
-    "y": 564,
-    "w": 506,
-    "h": 790
-   },
-   "v": 5,
-   "color": {
-    "hex": "#5a3a33",
-    "name": "Brown"
-   },
-   "colors": [
-    "#5a3a33",
-    "#160b07"
-   ],
-   "t": 1797557111921
+   "t": 1797557383972
   },
   "starter-navy-wrap-coat": {
    "kind": "worn",
@@ -48056,25 +48017,6 @@
    ],
    "t": 1797557137520
   },
-  "starter-ecru-linen-midi-skirt": {
-   "kind": "worn",
-   "box": {
-    "x": 232,
-    "y": 618,
-    "w": 498,
-    "h": 740
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e8e4da",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e8e4da",
-    "#bcb4a8"
-   ],
-   "t": 1797557140396
-  },
   "starter-olive-wrap-coat": {
    "kind": "worn",
    "box": {
@@ -48093,7 +48035,7 @@
     "#373c25",
     "#151909"
    ],
-   "t": 1797557142738
+   "t": 1797557383972
   },
   "starter-gold-mini-bag": {
    "kind": "photo",
@@ -48108,20 +48050,6 @@
     "#b7761a"
    ],
    "t": 1797557151976
-  },
-  "starter-silver-stud-earrings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fafaf8",
-    "name": "White"
-   },
-   "colors": [
-    "#fafaf8",
-    "#65666a",
-    "#ccc9c3",
-    "#383838"
-   ],
-   "t": 1797557161665
   },
   "starter-rose-gold-stud-earrings": {
    "kind": "photo",
@@ -48174,7 +48102,7 @@
     "#452c26",
     "#040202"
    ],
-   "t": 1797557172032
+   "t": 1797557383972
   },
   "starter-cream-quilted-chain-bag": {
    "kind": "photo",
@@ -48202,17 +48130,6 @@
     "#c3b89c"
    ],
    "t": 1797557182431
-  },
-  "starter-rose-gold-drop-earrings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fcfbf8",
-    "name": "White"
-   },
-   "colors": [
-    "#fcfbf8"
-   ],
-   "t": 1797557186791
   },
   "starter-cream-wide-leg-joggers": {
    "kind": "worn",
@@ -48250,21 +48167,7 @@
     "#390b18",
     "#180307"
    ],
-   "t": 1797557193572
-  },
-  "starter-red-quilted-chain-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#a6282a",
-    "name": "Red"
-   },
-   "colors": [
-    "#a6282a",
-    "#d85657",
-    "#f3868a",
-    "#690203"
-   ],
-   "t": 1797557204437
+   "t": 1797557383972
   },
   "starter-oatmeal-wrap-coat": {
    "kind": "worn",
@@ -48283,7 +48186,7 @@
     "#c8946b",
     "#976949"
    ],
-   "t": 1797557216072
+   "t": 1797557383972
   },
   "starter-burgundy-quilted-chain-bag": {
    "kind": "photo",
@@ -48339,7 +48242,7 @@
     "#56575b",
     "#020304"
    ],
-   "t": 1797557245662
+   "t": 1797557383972
   }
  },
  "failed": {
@@ -48469,6 +48372,15 @@
   "starter-espresso-quilted-chain-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
+  ],
+  "starter-silver-stud-earrings": [
+   "grey shadow drawn in"
+  ],
+  "starter-rose-gold-drop-earrings": [
+   "only a faint outline"
+  ],
+  "starter-red-quilted-chain-bag": [
+   "ragged white edges"
   ]
  },
  "blocked": {
@@ -49281,6 +49193,15 @@
   ],
   "starter-camel-bodycon-midi-dress": [
    "arm fragment at the side again"
+  ],
+  "starter-camel-suede-mini-skirt": [
+   "dark shorts showing below the hem"
+  ],
+  "starter-mocha-linen-midi-skirt": [
+   "hole at the waist and a notch in the side"
+  ],
+  "starter-ecru-linen-midi-skirt": [
+   "chunks missing from one side"
   ]
  }
 }
