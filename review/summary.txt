@@ -1,8 +1,8 @@
-34 made this run · 2588 of 3152 in the wardrobe · 35 failed · stopped: today's share of the free Cloudflare allowance is used (8994 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+2 made this run · 2582 of 3152 in the wardrobe · 37 failed · stopped: today's share of the free Cloudflare allowance is used (8896 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-dainty-gold-necklace: item is missing or tiny
+starter-dainty-gold-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-tan-straw-top-handle-bag: colour doesn’t look straw
-starter-silver-link-watch: more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
+starter-silver-link-watch: a light piece on a white background (it can’t be cut out cleanly)
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
 starter-cream-waist-belt: more than the item in the picture (text, a hanger or a prop?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-woven-straw-tote: more than the item in the picture (text, a hanger or a prop?)
@@ -28,9 +28,11 @@ starter-blush-pink-mini-bag: item is missing or tiny; skin-coloured areas (a per
 starter-silver-mini-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-espresso-mini-bag: a white patch at the top or bottom edge (a form’s neck or stand?)
 starter-stone-mini-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-chocolate-brown-wrap-coat: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (949c3d6e-8f5b-447b-94cb-b8d3136dfec9)
 starter-beige-quilted-chain-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-rose-gold-chain-necklace: item is missing or tiny
 starter-silver-pendant-necklace: item is missing or tiny
 starter-rose-gold-pendant-necklace: a white or grey body shape (a dress form?)
 starter-espresso-quilted-chain-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-silver-stud-earrings: grey shadow drawn in
+starter-rose-gold-drop-earrings: only a faint outline
+starter-red-quilted-chain-bag: ragged white edges

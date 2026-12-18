@@ -1,5 +1,5 @@
 {
- "version": 1797557476288,
+ "version": 1797573380963,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -48206,6 +48206,44 @@
     "#020304"
    ],
    "t": 1797557383972
+  },
+  "starter-chocolate-brown-wrap-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 130,
+    "y": 244,
+    "w": 634,
+    "h": 1140
+   },
+   "v": 5,
+   "color": {
+    "hex": "#442b28",
+    "name": "Black"
+   },
+   "colors": [
+    "#442b28",
+    "#050201"
+   ],
+   "t": 1797573337346
+  },
+  "starter-espresso-wrap-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 104,
+    "y": 242,
+    "w": 670,
+    "h": 1182
+   },
+   "v": 5,
+   "color": {
+    "hex": "#372c26",
+    "name": "Black"
+   },
+   "colors": [
+    "#372c26",
+    "#080805"
+   ],
+   "t": 1797573373272
   }
  },
  "failed": {
@@ -48214,14 +48252,14 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-dainty-gold-necklace": [
-   "item is missing or tiny"
+   "item is missing or tiny",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-tan-straw-top-handle-bag": [
    "colour doesn’t look straw"
   ],
   "starter-silver-link-watch": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white or grey body shape (a dress form?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-tan-check-tote": [
@@ -48315,9 +48353,6 @@
   "starter-stone-mini-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-chocolate-brown-wrap-coat": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (949c3d6e-8f5b-447b-94cb-b8d3136dfec9)"
   ],
   "starter-beige-quilted-chain-bag": [
    "skin-coloured areas (a person or a body form?)",
