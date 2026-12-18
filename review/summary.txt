@@ -1,32 +1,21 @@
-2 made this run · 2554 of 3152 in the wardrobe · 47 failed · stopped: today's share of the free Cloudflare allowance is used (8840 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+34 made this run · 2588 of 3152 in the wardrobe · 35 failed · stopped: today's share of the free Cloudflare allowance is used (8994 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-dainty-gold-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?)
-starter-tan-straw-top-handle-bag: colour doesn’t look straw; a light piece on a white background (it can’t be cut out cleanly)
-starter-silver-link-watch: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
-starter-gold-mini-bag: more than the item in the picture (text, a hanger or a prop?)
+starter-dainty-gold-necklace: item is missing or tiny
+starter-tan-straw-top-handle-bag: colour doesn’t look straw
+starter-silver-link-watch: more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
 starter-cream-waist-belt: more than the item in the picture (text, a hanger or a prop?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
-starter-tan-skinny-belt: skin-coloured areas (a person or a body form?)
-starter-woven-straw-tote: colour doesn’t look straw; a light piece on a white background (it can’t be cut out cleanly)
+starter-woven-straw-tote: more than the item in the picture (text, a hanger or a prop?)
 starter-beige-shoulder-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-straw-sun-hat: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?); a light piece on a white background (it can’t be cut out cleanly)
-starter-blush-pink-shoulder-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-blush-pink-top-handle-bag: a white patch at the top or bottom edge (a form’s neck or stand?)
-starter-camel-suede-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
-starter-cream-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
-starter-sage-green-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
+starter-straw-sun-hat: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
+starter-blush-pink-shoulder-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-blush-pink-top-handle-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?)
 starter-chocolate-brown-leather-blazer: retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))
-starter-ecru-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-espresso-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-mocha-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-stone-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-champagne-satin-clutch: a light piece on a form: the form could not be removed automatically
+starter-champagne-satin-clutch: more than the item in the picture (text, a hanger or a prop?); a light piece on a form: the form could not be removed automatically
 starter-silver-satin-clutch: more than the item in the picture (text, a hanger or a prop?)
-starter-gold-claw-clip: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-olive-headband: skin-coloured areas (a person or a body form?)
-starter-camel-cropped-cardigan: the piece barely shows (it may not have dressed her)
-starter-brown-cat-eye-sunglasses: colour doesn’t look brown
-starter-chocolate-brown-waist-belt: more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?)
+starter-gold-claw-clip: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-olive-headband: colour doesn’t look olive
+starter-brown-cat-eye-sunglasses: more than the item in the picture (text, a hanger or a prop?)
 starter-chocolate-brown-belted-blazer: shorts or dark bits showing under the jacket
 starter-mocha-belted-blazer: shorts or dark bits showing under the jacket
 starter-burgundy-leather-blazer: shorts or dark bits showing under the jacket
@@ -34,15 +23,14 @@ starter-oatmeal-belted-blazer: shorts or dark bits showing under the jacket
 starter-black-belted-blazer: shorts or dark bits showing under the jacket
 starter-stone-belted-blazer: shorts or dark bits showing under the jacket
 starter-espresso-belted-blazer: shorts or dark bits showing under the jacket
-starter-cream-baggy-sweatpants: holes where the background cleanup cut into the fabric
-starter-cream-wide-leg-joggers: holes where the background cleanup cut into the fabric
-starter-cream-mini-bag: a light piece on a white background (it can’t be cut out cleanly)
 starter-camel-beret-hat: skin-coloured areas (a person or a body form?)
-starter-blush-pink-mini-bag: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-light-blue-cropped-cardigan: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (96917ae7-51af-4ab4-8cad-cecf56409e53)
-starter-silver-mini-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
-starter-espresso-mini-bag: more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?)
-starter-cream-quilted-chain-bag: more than the item in the picture (text, a hanger or a prop?)
-starter-silver-hoop-earrings: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-stone-mini-bag: speckled and full of holes
-starter-camel-wrap-coat: neck and chest left inside the lapels
+starter-blush-pink-mini-bag: item is missing or tiny; skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-silver-mini-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-espresso-mini-bag: a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-stone-mini-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-chocolate-brown-wrap-coat: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (949c3d6e-8f5b-447b-94cb-b8d3136dfec9)
+starter-beige-quilted-chain-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
+starter-rose-gold-chain-necklace: item is missing or tiny
+starter-silver-pendant-necklace: item is missing or tiny
+starter-rose-gold-pendant-necklace: a white or grey body shape (a dress form?)
+starter-espresso-quilted-chain-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
