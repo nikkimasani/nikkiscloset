@@ -1,5 +1,5 @@
 {
- "version": 1797641728050,
+ "version": 1797641774241,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -48245,26 +48245,6 @@
    ],
    "t": 1797641728050
   },
-  "starter-chocolate-brown-teddy-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 90,
-    "y": 236,
-    "w": 728,
-    "h": 1064
-   },
-   "v": 5,
-   "color": {
-    "hex": "#361b16",
-    "name": "Black"
-   },
-   "colors": [
-    "#361b16",
-    "#090502",
-    "#623d33"
-   ],
-   "t": 1797641303208
-  },
   "starter-gold-claw-clip": {
    "kind": "photo",
    "color": {
@@ -48718,6 +48698,9 @@
   ],
   "starter-cream-hobo-bag": [
    "holes and a grey shadow"
+  ],
+  "starter-chocolate-brown-teddy-coat": [
+   "square holes at the pockets where hands were cut out"
   ]
  },
  "blocked": {
