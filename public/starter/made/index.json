@@ -1,5 +1,5 @@
 {
- "version": 1797641774241,
+ "version": 1797659097133,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -48552,19 +48552,61 @@
     "#090618"
    ],
    "t": 1797641622078
+  },
+  "starter-espresso-wrap-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 236,
+    "w": 644,
+    "h": 1438
+   },
+   "v": 5,
+   "color": {
+    "hex": "#392926",
+    "name": "Black"
+   },
+   "colors": [
+    "#392926",
+    "#060503",
+    "#644439"
+   ],
+   "t": 1797659054230
+  },
+  "starter-chocolate-brown-teddy-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 80,
+    "y": 236,
+    "w": 730,
+    "h": 1078
+   },
+   "v": 5,
+   "color": {
+    "hex": "#351c17",
+    "name": "Black"
+   },
+   "colors": [
+    "#351c17",
+    "#050201",
+    "#684439"
+   ],
+   "t": 1797659090411
   }
  },
  "failed": {
   "starter-beige-structured-tote": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-straw-top-handle-bag": [
-   "colour doesn’t look straw"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "colour doesn’t look straw",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-silver-link-watch": [
-   "a white or grey body shape (a dress form?)"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
@@ -48678,9 +48720,6 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-espresso-wrap-coat": [
-   "hand at the cuff and legs inside the opening"
-  ],
   "starter-grey-teddy-coat": [
    "hands drawn at the pockets"
   ],
@@ -48698,9 +48737,6 @@
   ],
   "starter-cream-hobo-bag": [
    "holes and a grey shadow"
-  ],
-  "starter-chocolate-brown-teddy-coat": [
-   "square holes at the pockets where hands were cut out"
   ]
  },
  "blocked": {
