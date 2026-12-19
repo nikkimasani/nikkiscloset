@@ -1,5 +1,5 @@
 {
- "version": 1797641640616,
+ "version": 1797641728050,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -48224,26 +48224,7 @@
     "#442b28",
     "#050201"
    ],
-   "t": 1797573337346
-  },
-  "starter-espresso-wrap-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 104,
-    "y": 242,
-    "w": 670,
-    "h": 1182
-   },
-   "v": 5,
-   "color": {
-    "hex": "#372c26",
-    "name": "Black"
-   },
-   "colors": [
-    "#372c26",
-    "#080805"
-   ],
-   "t": 1797573373272
+   "t": 1797641728050
   },
   "starter-ecru-wrap-coat": {
    "kind": "worn",
@@ -48262,18 +48243,7 @@
     "#e9e3d8",
     "#bcb3a9"
    ],
-   "t": 1797641211825
-  },
-  "starter-dainty-gold-necklace": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f9f9f9",
-    "name": "White"
-   },
-   "colors": [
-    "#f9f9f9"
-   ],
-   "t": 1797641278061
+   "t": 1797641728050
   },
   "starter-chocolate-brown-teddy-coat": {
    "kind": "worn",
@@ -48295,24 +48265,6 @@
    ],
    "t": 1797641303208
   },
-  "starter-black-teddy-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 58,
-    "y": 236,
-    "w": 778,
-    "h": 1192
-   },
-   "v": 5,
-   "color": {
-    "hex": "#050506",
-    "name": "Black"
-   },
-   "colors": [
-    "#050506"
-   ],
-   "t": 1797641370660
-  },
   "starter-gold-claw-clip": {
    "kind": "photo",
    "color": {
@@ -48327,27 +48279,6 @@
     "#fbc349"
    ],
    "t": 1797641406848
-  },
-  "starter-grey-teddy-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 86,
-    "y": 236,
-    "w": 732,
-    "h": 956
-   },
-   "v": 5,
-   "color": {
-    "hex": "#888a94",
-    "name": "Grey"
-   },
-   "colors": [
-    "#888a94",
-    "#585b65",
-    "#b4b4bb",
-    "#06090a"
-   ],
-   "t": 1797641409664
   },
   "starter-olive-headband": {
    "kind": "photo",
@@ -48508,19 +48439,6 @@
    ],
    "t": 1797641538530
   },
-  "starter-gold-tennis-bracelet": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f9c878",
-    "name": "Yellow"
-   },
-   "colors": [
-    "#f9c878",
-    "#f7ead7",
-    "#e5a24b"
-   ],
-   "t": 1797641545083
-  },
   "starter-silver-tennis-bracelet": {
    "kind": "photo",
    "color": {
@@ -48551,20 +48469,6 @@
     "#171819"
    ],
    "t": 1797641552330
-  },
-  "starter-stone-quilted-chain-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#746b66",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#746b66",
-    "#453c36",
-    "#e3dcd9",
-    "#a59c97"
-   ],
-   "t": 1797641558507
   },
   "starter-black-hobo-bag": {
    "kind": "photo",
@@ -48668,34 +48572,6 @@
     "#090618"
    ],
    "t": 1797641622078
-  },
-  "starter-cream-hobo-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f9f3d9",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f9f3d9",
-    "#65656a",
-    "#cdc3a7"
-   ],
-   "t": 1797641628056
-  },
-  "starter-silver-watch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#747679",
-    "name": "Grey"
-   },
-   "colors": [
-    "#747679",
-    "#363639",
-    "#d9d9d5",
-    "#0a0a09",
-    "#a7a8a7"
-   ],
-   "t": 1797641640616
   }
  },
  "failed": {
@@ -48821,6 +48697,27 @@
   "starter-taupe-hobo-bag": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a form: the form could not be removed automatically"
+  ],
+  "starter-espresso-wrap-coat": [
+   "hand at the cuff and legs inside the opening"
+  ],
+  "starter-grey-teddy-coat": [
+   "hands drawn at the pockets"
+  ],
+  "starter-black-teddy-coat": [
+   "square holes where hands were cut out"
+  ],
+  "starter-gold-tennis-bracelet": [
+   "half drawn and faint"
+  ],
+  "starter-silver-watch": [
+   "garbled shape with a shadow"
+  ],
+  "starter-stone-quilted-chain-bag": [
+   "bag body missing, only the chain"
+  ],
+  "starter-cream-hobo-bag": [
+   "holes and a grey shadow"
   ]
  },
  "blocked": {
@@ -49648,6 +49545,9 @@
   ],
   "starter-cream-wide-leg-joggers": [
    "pinkish stain on one leg"
+  ],
+  "starter-dainty-gold-necklace": [
+   "only a white triangle"
   ]
  }
 }
