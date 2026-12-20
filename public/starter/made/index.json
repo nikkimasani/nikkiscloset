@@ -1,5 +1,5 @@
 {
- "version": 1797727870096,
+ "version": 1797727940683,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -48553,64 +48553,6 @@
    ],
    "t": 1797641622078
   },
-  "starter-espresso-wrap-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 122,
-    "y": 236,
-    "w": 644,
-    "h": 1438
-   },
-   "v": 5,
-   "color": {
-    "hex": "#392926",
-    "name": "Black"
-   },
-   "colors": [
-    "#392926",
-    "#060503",
-    "#644439"
-   ],
-   "t": 1797659054230
-  },
-  "starter-chocolate-brown-teddy-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 80,
-    "y": 236,
-    "w": 730,
-    "h": 1078
-   },
-   "v": 5,
-   "color": {
-    "hex": "#351c17",
-    "name": "Black"
-   },
-   "colors": [
-    "#351c17",
-    "#050201",
-    "#684439"
-   ],
-   "t": 1797659090411
-  },
-  "starter-black-teddy-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 90,
-    "y": 236,
-    "w": 720,
-    "h": 1036
-   },
-   "v": 5,
-   "color": {
-    "hex": "#060707",
-    "name": "Black"
-   },
-   "colors": [
-    "#060707"
-   ],
-   "t": 1797727601120
-  },
   "starter-grey-teddy-coat": {
    "kind": "worn",
    "box": {
@@ -48630,18 +48572,6 @@
     "#4a4b55"
    ],
    "t": 1797727630349
-  },
-  "starter-cream-waist-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#c4b9b7",
-    "name": "Silver"
-   },
-   "colors": [
-    "#c4b9b7",
-    "#f7edd8"
-   ],
-   "t": 1797727655903
   },
   "starter-chocolate-brown-quilted-jacket": {
    "kind": "worn",
@@ -48680,17 +48610,6 @@
     "#080602"
    ],
    "t": 1797727684602
-  },
-  "starter-rose-gold-pendant-necklace": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e9e5e9",
-    "name": "White"
-   },
-   "colors": [
-    "#e9e5e9"
-   ],
-   "t": 1797727707964
   },
   "starter-camel-suede-jacket": {
    "kind": "worn",
@@ -48784,20 +48703,6 @@
    ],
    "t": 1797727787084
   },
-  "starter-stone-quilted-chain-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f6f5f4",
-    "name": "White"
-   },
-   "colors": [
-    "#f6f5f4",
-    "#776b63",
-    "#46362a",
-    "#b6aca5"
-   ],
-   "t": 1797727792724
-  },
   "starter-navy-bomber-jacket": {
    "kind": "worn",
    "box": {
@@ -48817,65 +48722,6 @@
     "#0a0c26"
    ],
    "t": 1797727810255
-  },
-  "starter-taupe-hobo-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e7e6e6",
-    "name": "White"
-   },
-   "colors": [
-    "#e7e6e6",
-    "#89898a",
-    "#b7b7ba",
-    "#573625",
-    "#474746"
-   ],
-   "t": 1797727822987
-  },
-  "starter-silver-stacking-rings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#76777a",
-    "name": "Grey"
-   },
-   "colors": [
-    "#76777a",
-    "#464749",
-    "#dad4c9",
-    "#a9a397"
-   ],
-   "t": 1797727827902
-  },
-  "starter-rose-gold-stacking-rings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fcf7e7",
-    "name": "Cream"
-   },
-   "colors": [
-    "#fcf7e7"
-   ],
-   "t": 1797727833926
-  },
-  "starter-cream-bomber-jacket": {
-   "kind": "worn",
-   "box": {
-    "x": 116,
-    "y": 266,
-    "w": 660,
-    "h": 620
-   },
-   "v": 5,
-   "color": {
-    "hex": "#eae8d7",
-    "name": "Cream"
-   },
-   "colors": [
-    "#eae8d7",
-    "#bab6a7"
-   ],
-   "t": 1797727836750
   },
   "starter-espresso-hobo-bag": {
    "kind": "photo",
@@ -49063,6 +48909,15 @@
   "starter-chocolate-brown-bucket-bag": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
+  ],
+  "starter-silver-stacking-rings": [
+   "garbled shape with a shadow"
+  ],
+  "starter-rose-gold-stacking-rings": [
+   "only a faint outline"
+  ],
+  "starter-cream-bomber-jacket": [
+   "chunk missing from the front panel"
   ]
  },
  "blocked": {
@@ -49893,6 +49748,27 @@
   ],
   "starter-dainty-gold-necklace": [
    "only a white triangle"
+  ],
+  "starter-espresso-wrap-coat": [
+   "legs drawn below the hem again"
+  ],
+  "starter-chocolate-brown-teddy-coat": [
+   "square holes at the pockets again"
+  ],
+  "starter-black-teddy-coat": [
+   "square holes at the pockets again"
+  ],
+  "starter-cream-waist-belt": [
+   "a whole coat and body drawn around the belt"
+  ],
+  "starter-rose-gold-pendant-necklace": [
+   "only a white triangle"
+  ],
+  "starter-stone-quilted-chain-bag": [
+   "bag body missing again, only the chain"
+  ],
+  "starter-taupe-hobo-bag": [
+   "garbled shape"
   ]
  }
 }
