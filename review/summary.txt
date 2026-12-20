@@ -1,8 +1,7 @@
-19 made this run · 2623 of 3152 in the wardrobe · 41 failed · stopped: today's share of the free Cloudflare allowance is used (8965 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+3 made this run · 2615 of 3152 in the wardrobe · 42 failed · stopped: today's share of the free Cloudflare allowance is used (8804 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-tan-straw-top-handle-bag: colour doesn’t look straw; a light piece on a white background (it can’t be cut out cleanly)
-starter-silver-link-watch: more than the item in the picture (text, a hanger or a prop?)
-starter-tan-check-tote: skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-silver-link-watch: a light piece on a white background (it can’t be cut out cleanly)
+starter-tan-check-tote: skin-coloured areas (a person or a body form?)
 starter-woven-straw-tote: colour doesn’t look straw; a light piece on a white background (it can’t be cut out cleanly)
 starter-beige-shoulder-bag: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-straw-sun-hat: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly)
@@ -11,7 +10,7 @@ starter-blush-pink-top-handle-bag: item is missing or tiny; more than the item i
 starter-chocolate-brown-leather-blazer: retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))
 starter-champagne-satin-clutch: more than the item in the picture (text, a hanger or a prop?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-silver-satin-clutch: more than the item in the picture (text, a hanger or a prop?)
-starter-brown-cat-eye-sunglasses: more than the item in the picture (text, a hanger or a prop?)
+starter-brown-cat-eye-sunglasses: colour doesn’t look brown
 starter-chocolate-brown-belted-blazer: shorts or dark bits showing under the jacket
 starter-mocha-belted-blazer: shorts or dark bits showing under the jacket
 starter-burgundy-leather-blazer: shorts or dark bits showing under the jacket
@@ -40,3 +39,5 @@ starter-stone-hobo-bag: item is missing or tiny; a white patch at the top or bot
 starter-gold-aviator-sunglasses: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-silver-aviator-sunglasses: a white patch at the top or bottom edge (a form’s neck or stand?); a light piece on a white background (it can’t be cut out cleanly)
 starter-chocolate-brown-bucket-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-silver-stacking-rings: garbled shape with a shadow
+starter-rose-gold-stacking-rings: only a faint outline

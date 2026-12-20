@@ -1,5 +1,5 @@
 {
- "version": 1797728127833,
+ "version": 1797745170647,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -48733,6 +48733,58 @@
     "#080604"
    ],
    "t": 1797727863086
+  },
+  "starter-cream-bomber-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 242,
+    "w": 650,
+    "h": 644
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e9e6d9",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e9e6d9",
+    "#bbb5a8"
+   ],
+   "t": 1797745137968
+  },
+  "starter-tan-straw-top-handle-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#b2b2b1",
+    "name": "Grey"
+   },
+   "colors": [
+    "#b2b2b1",
+    "#28170a",
+    "#645b54"
+   ],
+   "t": 1797745150508
+  },
+  "starter-camel-shacket": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 236,
+    "w": 640,
+    "h": 724
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c69978",
+    "name": "Camel"
+   },
+   "colors": [
+    "#c69978",
+    "#976949",
+    "#684329"
+   ],
+   "t": 1797745165038
   }
  },
  "failed": {
@@ -48740,16 +48792,11 @@
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-tan-straw-top-handle-bag": [
-   "colour doesn’t look straw",
+  "starter-silver-link-watch": [
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
-  "starter-silver-link-watch": [
-   "more than the item in the picture (text, a hanger or a prop?)"
-  ],
   "starter-tan-check-tote": [
-   "skin-coloured areas (a person or a body form?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+   "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
    "colour doesn’t look straw",
@@ -48786,7 +48833,7 @@
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-brown-cat-eye-sunglasses": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "colour doesn’t look brown"
   ],
   "starter-chocolate-brown-belted-blazer": [
    "shorts or dark bits showing under the jacket"
@@ -48895,9 +48942,6 @@
   ],
   "starter-rose-gold-stacking-rings": [
    "only a faint outline"
-  ],
-  "starter-cream-bomber-jacket": [
-   "chunk missing from the front panel"
   ]
  },
  "blocked": {
