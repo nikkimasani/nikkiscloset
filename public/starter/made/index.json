@@ -1,5 +1,5 @@
 {
- "version": 1797727940683,
+ "version": 1797728127833,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -48553,26 +48553,6 @@
    ],
    "t": 1797641622078
   },
-  "starter-grey-teddy-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 60,
-    "y": 246,
-    "w": 776,
-    "h": 876
-   },
-   "v": 5,
-   "color": {
-    "hex": "#7a7b84",
-    "name": "Grey"
-   },
-   "colors": [
-    "#7a7b84",
-    "#a9abb3",
-    "#4a4b55"
-   ],
-   "t": 1797727630349
-  },
   "starter-chocolate-brown-quilted-jacket": {
    "kind": "worn",
    "box": {
@@ -49769,6 +49749,9 @@
   ],
   "starter-taupe-hobo-bag": [
    "garbled shape"
+  ],
+  "starter-grey-teddy-coat": [
+   "rectangular cutouts beside the pockets again"
   ]
  }
 }
