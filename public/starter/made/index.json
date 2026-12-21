@@ -1,5 +1,5 @@
 {
- "version": 1797814423143,
+ "version": 1797833944409,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49015,6 +49015,57 @@
     "#252525"
    ],
    "t": 1797814333243
+  },
+  "starter-cream-shacket": {
+   "kind": "worn",
+   "box": {
+    "x": 100,
+    "y": 242,
+    "w": 692,
+    "h": 688
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f9f3e1",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f9f3e1",
+    "#c7bba7"
+   ],
+   "t": 1797833900903
+  },
+  "starter-brown-cat-eye-sunglasses": {
+   "kind": "photo",
+   "color": {
+    "hex": "#372b2a",
+    "name": "Black"
+   },
+   "colors": [
+    "#372b2a",
+    "#676768",
+    "#381608"
+   ],
+   "t": 1797833928954
+  },
+  "starter-olive-shacket": {
+   "kind": "worn",
+   "box": {
+    "x": 98,
+    "y": 238,
+    "w": 684,
+    "h": 800
+   },
+   "v": 5,
+   "color": {
+    "hex": "#565a38",
+    "name": "Olive"
+   },
+   "colors": [
+    "#565a38",
+    "#171907"
+   ],
+   "t": 1797833931706
   }
  },
  "failed": {
@@ -49024,13 +49075,15 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-silver-link-watch": [
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
-   "colour doesn’t look straw"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-beige-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
@@ -49054,9 +49107,6 @@
   "starter-champagne-satin-clutch": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a form: the form could not be removed automatically"
-  ],
-  "starter-brown-cat-eye-sunglasses": [
-   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-chocolate-brown-belted-blazer": [
    "shorts or dark bits showing under the jacket"
@@ -49136,12 +49186,6 @@
   "starter-stone-bucket-bag": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-cream-shacket": [
-   "holes through the front panel"
-  ],
-  "starter-olive-shacket": [
-   "holes through the front panels"
   ],
   "starter-oatmeal-shacket": [
    "hands drawn at the cuffs"
