@@ -1,5 +1,5 @@
 {
- "version": 1797814333243,
+ "version": 1797814423143,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -48753,19 +48753,6 @@
    ],
    "t": 1797745137968
   },
-  "starter-tan-straw-top-handle-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#b2b2b1",
-    "name": "Grey"
-   },
-   "colors": [
-    "#b2b2b1",
-    "#28170a",
-    "#645b54"
-   ],
-   "t": 1797745150508
-  },
   "starter-camel-shacket": {
    "kind": "worn",
    "box": {
@@ -48785,25 +48772,6 @@
     "#684329"
    ],
    "t": 1797745165038
-  },
-  "starter-cream-shacket": {
-   "kind": "worn",
-   "box": {
-    "x": 100,
-    "y": 256,
-    "w": 686,
-    "h": 636
-   },
-   "v": 5,
-   "color": {
-    "hex": "#ede7da",
-    "name": "Cream"
-   },
-   "colors": [
-    "#ede7da",
-    "#c7baa9"
-   ],
-   "t": 1797814039617
   },
   "starter-grey-shacket": {
    "kind": "worn",
@@ -48838,26 +48806,6 @@
    ],
    "t": 1797814097703
   },
-  "starter-olive-shacket": {
-   "kind": "worn",
-   "box": {
-    "x": 102,
-    "y": 244,
-    "w": 694,
-    "h": 690
-   },
-   "v": 5,
-   "color": {
-    "hex": "#595535",
-    "name": "Olive"
-   },
-   "colors": [
-    "#595535",
-    "#2b2914",
-    "#070701"
-   ],
-   "t": 1797814101592
-  },
   "starter-chocolate-brown-shacket": {
    "kind": "worn",
    "box": {
@@ -48876,19 +48824,6 @@
     "#160c05"
    ],
    "t": 1797814129351
-  },
-  "starter-silver-satin-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#9b9999",
-    "name": "Grey"
-   },
-   "colors": [
-    "#9b9999",
-    "#eae8e6",
-    "#161616"
-   ],
-   "t": 1797814142734
   },
   "starter-gold-tennis-bracelet": {
    "kind": "photo",
@@ -48934,40 +48869,6 @@
    ],
    "t": 1797814160587
   },
-  "starter-silver-mini-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#c5c6c7",
-    "name": "Silver"
-   },
-   "colors": [
-    "#c5c6c7",
-    "#f8f8f7",
-    "#979796"
-   ],
-   "t": 1797814175068
-  },
-  "starter-oatmeal-shacket": {
-   "kind": "worn",
-   "box": {
-    "x": 110,
-    "y": 250,
-    "w": 678,
-    "h": 770
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b99677",
-    "name": "Camel"
-   },
-   "colors": [
-    "#b99677",
-    "#886a55",
-    "#070a09",
-    "#563a29"
-   ],
-   "t": 1797814189537
-  },
   "starter-stone-shacket": {
    "kind": "worn",
    "box": {
@@ -49000,19 +48901,6 @@
     "#ba4646"
    ],
    "t": 1797814222380
-  },
-  "starter-chocolate-brown-hobo-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#482a25",
-    "name": "Brown"
-   },
-   "colors": [
-    "#482a25",
-    "#160a05",
-    "#675957"
-   ],
-   "t": 1797814228293
   },
   "starter-silver-stacking-rings": {
    "kind": "photo",
@@ -49058,17 +48946,6 @@
    ],
    "t": 1797814247455
   },
-  "starter-rose-gold-stacking-rings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f4eae5",
-    "name": "White"
-   },
-   "colors": [
-    "#f4eae5"
-   ],
-   "t": 1797814257275
-  },
   "starter-gold-aviator-sunglasses": {
    "kind": "photo",
    "color": {
@@ -49099,20 +48976,7 @@
     "#473b36",
     "#070704"
    ],
-   "t": 1797814268728
-  },
-  "starter-chocolate-brown-bucket-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#54352a",
-    "name": "Brown"
-   },
-   "colors": [
-    "#54352a",
-    "#26160b",
-    "#695854"
-   ],
-   "t": 1797814275330
+   "t": 1797814423143
   },
   "starter-silver-aviator-sunglasses": {
    "kind": "photo",
@@ -49125,50 +48989,6 @@
     "#2c2829"
    ],
    "t": 1797814288521
-  },
-  "starter-ecru-shacket": {
-   "kind": "worn",
-   "box": {
-    "x": 90,
-    "y": 248,
-    "w": 714,
-    "h": 710
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e4daca",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e4daca",
-    "#b6a899"
-   ],
-   "t": 1797814297816
-  },
-  "starter-olive-bucket-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#493618",
-    "name": "Brown"
-   },
-   "colors": [
-    "#493618",
-    "#271702"
-   ],
-   "t": 1797814303020
-  },
-  "starter-chocolate-brown-oval-sunglasses": {
-   "kind": "photo",
-   "color": {
-    "hex": "#4c4547",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#4c4547",
-    "#261b1a",
-    "#f2f2f1"
-   ],
-   "t": 1797814314441
   },
   "starter-tortoiseshell-oval-sunglasses": {
    "kind": "photo",
@@ -49184,24 +49004,6 @@
     "#8d827c"
    ],
    "t": 1797814319760
-  },
-  "starter-black-cape-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 96,
-    "y": 236,
-    "w": 704,
-    "h": 1236
-   },
-   "v": 5,
-   "color": {
-    "hex": "#0a0a0a",
-    "name": "Black"
-   },
-   "colors": [
-    "#0a0a0a"
-   ],
-   "t": 1797814322308
   },
   "starter-black-baguette-bag": {
    "kind": "photo",
@@ -49334,6 +49136,27 @@
   "starter-stone-bucket-bag": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
+  ],
+  "starter-cream-shacket": [
+   "holes through the front panel"
+  ],
+  "starter-olive-shacket": [
+   "holes through the front panels"
+  ],
+  "starter-oatmeal-shacket": [
+   "hands drawn at the cuffs"
+  ],
+  "starter-ecru-shacket": [
+   "hole in the front panel"
+  ],
+  "starter-black-cape-coat": [
+   "square holes at the sides"
+  ],
+  "starter-olive-bucket-bag": [
+   "garbled shape"
+  ],
+  "starter-chocolate-brown-oval-sunglasses": [
+   "only part of the frame"
   ]
  },
  "blocked": {
@@ -50188,6 +50011,24 @@
   ],
   "starter-grey-teddy-coat": [
    "rectangular cutouts beside the pockets again"
+  ],
+  "starter-tan-straw-top-handle-bag": [
+   "garbled shape"
+  ],
+  "starter-silver-satin-clutch": [
+   "holes through the bag"
+  ],
+  "starter-silver-mini-bag": [
+   "holes and a grey shadow"
+  ],
+  "starter-chocolate-brown-hobo-bag": [
+   "garbled shape"
+  ],
+  "starter-chocolate-brown-bucket-bag": [
+   "garbled shape"
+  ],
+  "starter-rose-gold-stacking-rings": [
+   "only a faint outline again"
   ]
  }
 }
