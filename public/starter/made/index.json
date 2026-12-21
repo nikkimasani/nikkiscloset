@@ -1,5 +1,5 @@
 {
- "version": 1797728127833,
+ "version": 1797814423143,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -48733,43 +48733,317 @@
     "#080604"
    ],
    "t": 1797727863086
+  },
+  "starter-cream-bomber-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 242,
+    "w": 650,
+    "h": 644
+   },
+   "v": 5,
+   "color": {
+    "hex": "#e9e6d9",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e9e6d9",
+    "#bbb5a8"
+   ],
+   "t": 1797745137968
+  },
+  "starter-camel-shacket": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 236,
+    "w": 640,
+    "h": 724
+   },
+   "v": 5,
+   "color": {
+    "hex": "#c69978",
+    "name": "Camel"
+   },
+   "colors": [
+    "#c69978",
+    "#976949",
+    "#684329"
+   ],
+   "t": 1797745165038
+  },
+  "starter-grey-shacket": {
+   "kind": "worn",
+   "box": {
+    "x": 128,
+    "y": 252,
+    "w": 640,
+    "h": 666
+   },
+   "v": 5,
+   "color": {
+    "hex": "#9a99a4",
+    "name": "Grey"
+   },
+   "colors": [
+    "#9a99a4",
+    "#6b6b74",
+    "#35363a"
+   ],
+   "t": 1797814070653
+  },
+  "starter-silver-stud-earrings": {
+   "kind": "photo",
+   "color": {
+    "hex": "#dadad5",
+    "name": "Silver"
+   },
+   "colors": [
+    "#dadad5",
+    "#969696",
+    "#6a6866"
+   ],
+   "t": 1797814097703
+  },
+  "starter-chocolate-brown-shacket": {
+   "kind": "worn",
+   "box": {
+    "x": 108,
+    "y": 258,
+    "w": 686,
+    "h": 718
+   },
+   "v": 5,
+   "color": {
+    "hex": "#462b23",
+    "name": "Brown"
+   },
+   "colors": [
+    "#462b23",
+    "#160c05"
+   ],
+   "t": 1797814129351
+  },
+  "starter-gold-tennis-bracelet": {
+   "kind": "photo",
+   "color": {
+    "hex": "#eeedec",
+    "name": "White"
+   },
+   "colors": [
+    "#eeedec",
+    "#f8c778",
+    "#f7e6c7"
+   ],
+   "t": 1797814148944
+  },
+  "starter-gold-bangle-bracelet": {
+   "kind": "photo",
+   "color": {
+    "hex": "#f4f3f1",
+    "name": "White"
+   },
+   "colors": [
+    "#f4f3f1",
+    "#f8d8a6",
+    "#d6ab75"
+   ],
+   "t": 1797814156580
+  },
+  "starter-black-shacket": {
+   "kind": "worn",
+   "box": {
+    "x": 104,
+    "y": 252,
+    "w": 696,
+    "h": 700
+   },
+   "v": 5,
+   "color": {
+    "hex": "#141313",
+    "name": "Black"
+   },
+   "colors": [
+    "#141313"
+   ],
+   "t": 1797814160587
+  },
+  "starter-stone-shacket": {
+   "kind": "worn",
+   "box": {
+    "x": 96,
+    "y": 250,
+    "w": 700,
+    "h": 758
+   },
+   "v": 5,
+   "color": {
+    "hex": "#8a8985",
+    "name": "Grey"
+   },
+   "colors": [
+    "#8a8985",
+    "#595856",
+    "#282827"
+   ],
+   "t": 1797814217627
+  },
+  "starter-red-quilted-chain-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#b82625",
+    "name": "Red"
+   },
+   "colors": [
+    "#b82625",
+    "#871919",
+    "#ba4646"
+   ],
+   "t": 1797814222380
+  },
+  "starter-silver-stacking-rings": {
+   "kind": "photo",
+   "color": {
+    "hex": "#b6b3ab",
+    "name": "Grey"
+   },
+   "colors": [
+    "#b6b3ab",
+    "#ebe9e5",
+    "#585757"
+   ],
+   "t": 1797814241372
+  },
+  "starter-espresso-shacket": {
+   "kind": "worn",
+   "box": {
+    "x": 112,
+    "y": 254,
+    "w": 674,
+    "h": 772
+   },
+   "v": 5,
+   "color": {
+    "hex": "#483527",
+    "name": "Brown"
+   },
+   "colors": [
+    "#483527",
+    "#1b120a"
+   ],
+   "t": 1797814244271
+  },
+  "starter-cream-hobo-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#e5d9c4",
+    "name": "Cream"
+   },
+   "colors": [
+    "#e5d9c4",
+    "#b6aa96"
+   ],
+   "t": 1797814247455
+  },
+  "starter-gold-aviator-sunglasses": {
+   "kind": "photo",
+   "color": {
+    "hex": "#d6edd6",
+    "name": "Cream"
+   },
+   "colors": [
+    "#d6edd6",
+    "#c8d2a4"
+   ],
+   "t": 1797814259688
+  },
+  "starter-mocha-shacket": {
+   "kind": "worn",
+   "box": {
+    "x": 112,
+    "y": 266,
+    "w": 676,
+    "h": 748
+   },
+   "v": 5,
+   "color": {
+    "hex": "#77645a",
+    "name": "Brown"
+   },
+   "colors": [
+    "#77645a",
+    "#473b36",
+    "#070704"
+   ],
+   "t": 1797814423143
+  },
+  "starter-silver-aviator-sunglasses": {
+   "kind": "photo",
+   "color": {
+    "hex": "#56595a",
+    "name": "Charcoal"
+   },
+   "colors": [
+    "#56595a",
+    "#2c2829"
+   ],
+   "t": 1797814288521
+  },
+  "starter-tortoiseshell-oval-sunglasses": {
+   "kind": "photo",
+   "color": {
+    "hex": "#040000",
+    "name": "Black"
+   },
+   "colors": [
+    "#040000",
+    "#bbb1ac",
+    "#383537",
+    "#481806",
+    "#8d827c"
+   ],
+   "t": 1797814319760
+  },
+  "starter-black-baguette-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#252525",
+    "name": "Black"
+   },
+   "colors": [
+    "#252525"
+   ],
+   "t": 1797814333243
   }
  },
  "failed": {
   "starter-beige-structured-tote": [
+   "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-tan-straw-top-handle-bag": [
-   "colour doesn’t look straw",
-   "a light piece on a white background (it can’t be cut out cleanly)"
-  ],
   "starter-silver-link-watch": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-tan-check-tote": [
-   "skin-coloured areas (a person or a body form?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+   "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
-   "colour doesn’t look straw",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "colour doesn’t look straw"
   ],
   "starter-beige-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-straw-sun-hat": [
-   "skin-coloured areas (a person or a body form?)",
+   "colour doesn’t look straw",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-shoulder-bag": [
-   "item is missing or tiny"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-blush-pink-top-handle-bag": [
-   "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
@@ -48779,11 +49053,7 @@
   ],
   "starter-champagne-satin-clutch": [
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
-  ],
-  "starter-silver-satin-clutch": [
-   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-brown-cat-eye-sunglasses": [
    "more than the item in the picture (text, a hanger or a prop?)"
@@ -48810,51 +49080,29 @@
    "shorts or dark bits showing under the jacket"
   ],
   "starter-blush-pink-mini-bag": [
-   "item is missing or tiny",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-silver-mini-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)"
-  ],
   "starter-stone-mini-bag": [
+   "item is missing or tiny",
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-beige-quilted-chain-bag": [
    "skin-coloured areas (a person or a body form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-rose-gold-chain-necklace": [
    "item is missing or tiny"
   ],
   "starter-silver-pendant-necklace": [
-   "a light piece on a white background (it can’t be cut out cleanly)"
-  ],
-  "starter-silver-stud-earrings": [
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-red-quilted-chain-bag": [
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-gold-bangle-bracelet": [
    "item is missing or tiny",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-chocolate-brown-hobo-bag": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-gold-tennis-bracelet": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-silver-watch": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-cream-hobo-bag": [
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-rose-gold-watch": [
    "more than the item in the picture (text, a hanger or a prop?)",
@@ -48868,36 +49116,47 @@
    "colour doesn’t look chocolate brown"
   ],
   "starter-gold-stacking-rings": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-stone-hobo-bag": [
-   "item is missing or tiny",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-gold-aviator-sunglasses": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-silver-aviator-sunglasses": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+  "starter-cream-bucket-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
-  "starter-chocolate-brown-bucket-bag": [
+  "starter-black-aviator-sunglasses": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+  ],
+  "starter-espresso-bucket-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)"
+  ],
+  "starter-stone-bucket-bag": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
-  "starter-silver-stacking-rings": [
-   "garbled shape with a shadow"
+  "starter-cream-shacket": [
+   "holes through the front panel"
   ],
-  "starter-rose-gold-stacking-rings": [
-   "only a faint outline"
+  "starter-olive-shacket": [
+   "holes through the front panels"
   ],
-  "starter-cream-bomber-jacket": [
-   "chunk missing from the front panel"
+  "starter-oatmeal-shacket": [
+   "hands drawn at the cuffs"
+  ],
+  "starter-ecru-shacket": [
+   "hole in the front panel"
+  ],
+  "starter-black-cape-coat": [
+   "square holes at the sides"
+  ],
+  "starter-olive-bucket-bag": [
+   "garbled shape"
+  ],
+  "starter-chocolate-brown-oval-sunglasses": [
+   "only part of the frame"
   ]
  },
  "blocked": {
@@ -49752,6 +50011,24 @@
   ],
   "starter-grey-teddy-coat": [
    "rectangular cutouts beside the pockets again"
+  ],
+  "starter-tan-straw-top-handle-bag": [
+   "garbled shape"
+  ],
+  "starter-silver-satin-clutch": [
+   "holes through the bag"
+  ],
+  "starter-silver-mini-bag": [
+   "holes and a grey shadow"
+  ],
+  "starter-chocolate-brown-hobo-bag": [
+   "garbled shape"
+  ],
+  "starter-chocolate-brown-bucket-bag": [
+   "garbled shape"
+  ],
+  "starter-rose-gold-stacking-rings": [
+   "only a faint outline again"
   ]
  }
 }
