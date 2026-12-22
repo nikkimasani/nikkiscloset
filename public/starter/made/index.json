@@ -1,5 +1,5 @@
 {
- "version": 1797900780468,
+ "version": 1797900866245,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49035,19 +49035,6 @@
    ],
    "t": 1797833900903
   },
-  "starter-brown-cat-eye-sunglasses": {
-   "kind": "photo",
-   "color": {
-    "hex": "#372b2a",
-    "name": "Black"
-   },
-   "colors": [
-    "#372b2a",
-    "#676768",
-    "#381608"
-   ],
-   "t": 1797833928954
-  },
   "starter-olive-shacket": {
    "kind": "worn",
    "box": {
@@ -49066,40 +49053,6 @@
     "#171907"
    ],
    "t": 1797833931706
-  },
-  "starter-oatmeal-shacket": {
-   "kind": "worn",
-   "box": {
-    "x": 120,
-    "y": 236,
-    "w": 662,
-    "h": 772
-   },
-   "v": 5,
-   "color": {
-    "hex": "#997756",
-    "name": "Tan"
-   },
-   "colors": [
-    "#997756",
-    "#674b37",
-    "#0b0a07"
-   ],
-   "t": 1797900390483
-  },
-  "starter-silver-link-watch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#787778",
-    "name": "Grey"
-   },
-   "colors": [
-    "#787778",
-    "#06060a",
-    "#373738",
-    "#a8a6a6"
-   ],
-   "t": 1797900421692
   },
   "starter-ecru-shacket": {
    "kind": "worn",
@@ -49120,53 +49073,6 @@
    ],
    "t": 1797900433258
   },
-  "starter-black-cape-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 70,
-    "y": 238,
-    "w": 732,
-    "h": 1274
-   },
-   "v": 5,
-   "color": {
-    "hex": "#060707",
-    "name": "Black"
-   },
-   "colors": [
-    "#060707"
-   ],
-   "t": 1797900466975
-  },
-  "starter-rose-gold-watch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#c9cbc7",
-    "name": "Silver"
-   },
-   "colors": [
-    "#c9cbc7"
-   ],
-   "t": 1797900497778
-  },
-  "starter-cream-cape-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 84,
-    "y": 238,
-    "w": 730,
-    "h": 1110
-   },
-   "v": 5,
-   "color": {
-    "hex": "#eae6d9",
-    "name": "Cream"
-   },
-   "colors": [
-    "#eae6d9"
-   ],
-   "t": 1797900500367
-  },
   "starter-tan-leather-watch": {
    "kind": "photo",
    "color": {
@@ -49181,20 +49087,6 @@
     "#b64a09"
    ],
    "t": 1797900520047
-  },
-  "starter-chocolate-brown-leather-watch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#857a76",
-    "name": "Grey"
-   },
-   "colors": [
-    "#857a76",
-    "#341c14",
-    "#fafaf9",
-    "#56433c"
-   ],
-   "t": 1797900529222
   },
   "starter-grey-cape-coat": {
    "kind": "worn",
@@ -49234,19 +49126,6 @@
     "#353635"
    ],
    "t": 1797900576449
-  },
-  "starter-cream-bucket-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e3d5bc",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e3d5bc",
-    "#adaba6",
-    "#7c7975"
-   ],
-   "t": 1797900599466
   },
   "starter-cream-oval-sunglasses": {
    "kind": "photo",
@@ -49329,17 +49208,6 @@
    ],
    "t": 1797900684336
   },
-  "starter-rose-gold-chain-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fdf3ea",
-    "name": "White"
-   },
-   "colors": [
-    "#fdf3ea"
-   ],
-   "t": 1797900690034
-  },
   "starter-black-wide-belt": {
    "kind": "photo",
    "color": {
@@ -49351,25 +49219,6 @@
     "#565757"
    ],
    "t": 1797900695864
-  },
-  "starter-khaki-utility-jacket": {
-   "kind": "worn",
-   "box": {
-    "x": 128,
-    "y": 248,
-    "w": 636,
-    "h": 638
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a49569",
-    "name": "Camel"
-   },
-   "colors": [
-    "#a49569",
-    "#766a49"
-   ],
-   "t": 1797900699492
   },
   "starter-tan-baguette-bag": {
    "kind": "photo",
@@ -49384,19 +49233,6 @@
     "#a75a35"
    ],
    "t": 1797900707080
-  },
-  "starter-cream-wide-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e4d9c8",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e4d9c8",
-    "#763919",
-    "#878787"
-   ],
-   "t": 1797900728113
   },
   "starter-black-utility-jacket": {
    "kind": "worn",
@@ -49416,18 +49252,6 @@
    ],
    "t": 1797900730657
   },
-  "starter-black-wool-scarf": {
-   "kind": "photo",
-   "color": {
-    "hex": "#181818",
-    "name": "Black"
-   },
-   "colors": [
-    "#181818",
-    "#e8e8e8"
-   ],
-   "t": 1797900753837
-  },
   "starter-beige-utility-jacket": {
    "kind": "worn",
    "box": {
@@ -49446,19 +49270,6 @@
     "#b59b88"
    ],
    "t": 1797900766797
-  },
-  "starter-chocolate-brown-woven-tote": {
-   "kind": "photo",
-   "color": {
-    "hex": "#472419",
-    "name": "Brown"
-   },
-   "colors": [
-    "#472419",
-    "#190704",
-    "#574946"
-   ],
-   "t": 1797900780468
   }
  },
  "failed": {
@@ -49593,6 +49404,24 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
+  ],
+  "starter-cream-cape-coat": [
+   "square holes at the pockets where hands were cut out"
+  ],
+  "starter-khaki-utility-jacket": [
+   "holes at the hem where hands were cut out"
+  ],
+  "starter-black-wool-scarf": [
+   "white patches in the folds and fringe"
+  ],
+  "starter-rose-gold-chain-belt": [
+   "chain almost invisible"
+  ],
+  "starter-cream-wide-belt": [
+   "holes in the strap"
+  ],
+  "starter-chocolate-brown-woven-tote": [
+   "white patches in the weave"
   ]
  },
  "blocked": {
@@ -50465,6 +50294,27 @@
   ],
   "starter-rose-gold-stacking-rings": [
    "only a faint outline again"
+  ],
+  "starter-oatmeal-shacket": [
+   "skin at the neck and hand bits at the hem"
+  ],
+  "starter-black-cape-coat": [
+   "square holes at the hips where hands were cut out"
+  ],
+  "starter-brown-cat-eye-sunglasses": [
+   "only part of the frame"
+  ],
+  "starter-silver-link-watch": [
+   "grey backdrop and garbled band"
+  ],
+  "starter-rose-gold-watch": [
+   "only a white face, no case or strap"
+  ],
+  "starter-chocolate-brown-leather-watch": [
+   "garbled white case and strap"
+  ],
+  "starter-cream-bucket-bag": [
+   "grey shadow and garbled body"
   ]
  }
 }
