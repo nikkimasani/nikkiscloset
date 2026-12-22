@@ -1,9 +1,9 @@
-25 made this run · 2658 of 3152 in the wardrobe · 36 failed · stopped: today's share of the free Cloudflare allowance is used (8897 of 9000 neurons; the rest is kept for the app) (the next run carries on)
-starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
+2 made this run · 2645 of 3152 in the wardrobe · 42 failed · stopped: today's share of the free Cloudflare allowance is used (8964 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
-starter-woven-straw-tote: colour doesn’t look straw
+starter-woven-straw-tote: item is missing or tiny; colour doesn’t look straw
 starter-beige-shoulder-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-straw-sun-hat: colour doesn’t look straw
+starter-straw-sun-hat: more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?)
 starter-blush-pink-shoulder-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-blush-pink-top-handle-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?)
 starter-chocolate-brown-leather-blazer: retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))
@@ -35,3 +35,9 @@ starter-silver-baguette-bag: a white patch at the top or bottom edge (a form’s
 starter-espresso-baguette-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-white-wool-scarf: a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
 starter-stone-baguette-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-khaki-utility-jacket: holes at the hem where hands were cut out
+starter-black-wool-scarf: white patches in the folds and fringe
+starter-rose-gold-chain-belt: chain almost invisible
+starter-cream-wide-belt: holes in the strap
+starter-chocolate-brown-woven-tote: white patches in the weave
+starter-black-faux-fur-coat: square hole at the left hip where a hand was cut out

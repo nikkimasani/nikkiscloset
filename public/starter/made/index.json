@@ -1,5 +1,5 @@
 {
- "version": 1797901076731,
+ "version": 1797922984791,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49231,17 +49231,57 @@
     "#b59b88"
    ],
    "t": 1797900766797
+  },
+  "starter-cream-cape-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 70,
+    "y": 236,
+    "w": 750,
+    "h": 1058
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f5f2ea",
+    "name": "White"
+   },
+   "colors": [
+    "#f5f2ea",
+    "#c9c4bb"
+   ],
+   "t": 1797922913661
+  },
+  "starter-grey-cape-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 92,
+    "y": 236,
+    "w": 714,
+    "h": 1128
+   },
+   "v": 5,
+   "color": {
+    "hex": "#65676a",
+    "name": "Charcoal"
+   },
+   "colors": [
+    "#65676a",
+    "#36383a"
+   ],
+   "t": 1797922967569
   }
  },
  "failed": {
   "starter-beige-structured-tote": [
    "skin-coloured areas (a person or a body form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
+   "item is missing or tiny",
    "colour doesn’t look straw"
   ],
   "starter-beige-shoulder-bag": [
@@ -49249,7 +49289,8 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-straw-sun-hat": [
-   "colour doesn’t look straw"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-blush-pink-shoulder-bag": [
    "more than the item in the picture (text, a hanger or a prop?)",
@@ -49366,9 +49407,6 @@
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-cream-cape-coat": [
-   "square holes at the pockets where hands were cut out"
-  ],
   "starter-khaki-utility-jacket": [
    "holes at the hem where hands were cut out"
   ],
@@ -49383,9 +49421,6 @@
   ],
   "starter-chocolate-brown-woven-tote": [
    "white patches in the weave"
-  ],
-  "starter-grey-cape-coat": [
-   "square holes at the hips where hands were cut out"
   ],
   "starter-black-faux-fur-coat": [
    "square hole at the left hip where a hand was cut out"
