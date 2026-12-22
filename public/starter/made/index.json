@@ -1,5 +1,5 @@
 {
- "version": 1797900866245,
+ "version": 1797901076731,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49088,45 +49088,6 @@
    ],
    "t": 1797900520047
   },
-  "starter-grey-cape-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 86,
-    "y": 236,
-    "w": 722,
-    "h": 1124
-   },
-   "v": 5,
-   "color": {
-    "hex": "#979ba4",
-    "name": "Grey"
-   },
-   "colors": [
-    "#979ba4",
-    "#151819",
-    "#54575c"
-   ],
-   "t": 1797900532863
-  },
-  "starter-black-faux-fur-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 102,
-    "y": 236,
-    "w": 712,
-    "h": 1260
-   },
-   "v": 5,
-   "color": {
-    "hex": "#030303",
-    "name": "Black"
-   },
-   "colors": [
-    "#030303",
-    "#353635"
-   ],
-   "t": 1797900576449
-  },
   "starter-cream-oval-sunglasses": {
    "kind": "photo",
    "color": {
@@ -49422,6 +49383,12 @@
   ],
   "starter-chocolate-brown-woven-tote": [
    "white patches in the weave"
+  ],
+  "starter-grey-cape-coat": [
+   "square holes at the hips where hands were cut out"
+  ],
+  "starter-black-faux-fur-coat": [
+   "square hole at the left hip where a hand was cut out"
   ]
  },
  "blocked": {
