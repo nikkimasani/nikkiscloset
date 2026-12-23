@@ -1,5 +1,5 @@
 {
- "version": 1797987437172,
+ "version": 1798007607834,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49470,26 +49470,63 @@
     "#868787"
    ],
    "t": 1797987051076
+  },
+  "starter-yellow-rain-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 120,
+    "y": 248,
+    "w": 660,
+    "h": 666
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f7e598",
+    "name": "Beige"
+   },
+   "colors": [
+    "#f7e598",
+    "#d6b969"
+   ],
+   "t": 1798007544632
+  },
+  "starter-chocolate-brown-cropped-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 122,
+    "y": 256,
+    "w": 650,
+    "h": 630
+   },
+   "v": 5,
+   "color": {
+    "hex": "#49342b",
+    "name": "Brown"
+   },
+   "colors": [
+    "#49342b",
+    "#060502"
+   ],
+   "t": 1798007590252
   }
  },
  "failed": {
   "starter-beige-structured-tote": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
-   "colour doesn’t look straw",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "colour doesn’t look straw"
   ],
   "starter-beige-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-straw-sun-hat": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-shoulder-bag": [
@@ -49545,7 +49582,8 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-rose-gold-chain-necklace": [
-   "item is missing or tiny"
+   "item is missing or tiny",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-silver-pendant-necklace": [
    "item is missing or tiny"
@@ -49609,9 +49647,6 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-yellow-rain-jacket": [
-   "holes and patches at the hem and side"
   ],
   "starter-cream-wool-scarf": [
    "holes through the scarf"
