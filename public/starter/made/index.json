@@ -1,5 +1,5 @@
 {
- "version": 1797987056188,
+ "version": 1797987185228,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49232,63 +49232,6 @@
    ],
    "t": 1797900766797
   },
-  "starter-cream-cape-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 70,
-    "y": 236,
-    "w": 750,
-    "h": 1058
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f5f2ea",
-    "name": "White"
-   },
-   "colors": [
-    "#f5f2ea",
-    "#c9c4bb"
-   ],
-   "t": 1797922913661
-  },
-  "starter-grey-cape-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 92,
-    "y": 236,
-    "w": 714,
-    "h": 1128
-   },
-   "v": 5,
-   "color": {
-    "hex": "#65676a",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#65676a",
-    "#36383a"
-   ],
-   "t": 1797922967569
-  },
-  "starter-black-faux-fur-coat": {
-   "kind": "worn",
-   "box": {
-    "x": 74,
-    "y": 236,
-    "w": 742,
-    "h": 1298
-   },
-   "v": 5,
-   "color": {
-    "hex": "#020202",
-    "name": "Black"
-   },
-   "colors": [
-    "#020202",
-    "#373735"
-   ],
-   "t": 1797986789931
-  },
   "starter-khaki-utility-jacket": {
    "kind": "worn",
    "box": {
@@ -49326,22 +49269,7 @@
     "#252728",
     "#545454"
    ],
-   "t": 1797986851411
-  },
-  "starter-gold-stacking-rings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fcfac7",
-    "name": "Cream"
-   },
-   "colors": [
-    "#fcfac7",
-    "#e6ab56",
-    "#fbd885",
-    "#d6882a",
-    "#fdfcf5"
-   ],
-   "t": 1797986866288
+   "t": 1797987185228
   },
   "starter-black-aviator-sunglasses": {
    "kind": "photo",
@@ -49395,18 +49323,6 @@
    ],
    "t": 1797986897206
   },
-  "starter-chocolate-brown-wide-belt": {
-   "kind": "photo",
-   "color": {
-    "hex": "#462925",
-    "name": "Brown"
-   },
-   "colors": [
-    "#462925",
-    "#6a5b55"
-   ],
-   "t": 1797986917308
-  },
   "starter-navy-rain-jacket": {
    "kind": "worn",
    "box": {
@@ -49425,7 +49341,7 @@
     "#191a38",
     "#020306"
    ],
-   "t": 1797986920178
+   "t": 1797987185228
   },
   "starter-cream-wide-belt": {
    "kind": "photo",
@@ -49439,7 +49355,7 @@
     "#635c58",
     "#b8ac9a"
    ],
-   "t": 1797986937635
+   "t": 1797987185228
   },
   "starter-black-wool-scarf": {
    "kind": "photo",
@@ -49451,41 +49367,6 @@
     "#161616"
    ],
    "t": 1797986942564
-  },
-  "starter-yellow-rain-jacket": {
-   "kind": "worn",
-   "box": {
-    "x": 116,
-    "y": 244,
-    "w": 660,
-    "h": 740
-   },
-   "v": 5,
-   "color": {
-    "hex": "#f6db97",
-    "name": "Beige"
-   },
-   "colors": [
-    "#f6db97",
-    "#c4ac76",
-    "#0c0c06",
-    "#e4b859"
-   ],
-   "t": 1797986945157
-  },
-  "starter-cream-wool-scarf": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f7f4e7",
-    "name": "White"
-   },
-   "colors": [
-    "#f7f4e7",
-    "#d8c7a9",
-    "#989897",
-    "#676766"
-   ],
-   "t": 1797986966633
   },
   "starter-black-cropped-jacket": {
    "kind": "worn",
@@ -49504,35 +49385,6 @@
     "#0b0b08"
    ],
    "t": 1797986970746
-  },
-  "starter-burgundy-baguette-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#5a2427",
-    "name": "Burgundy"
-   },
-   "colors": [
-    "#5a2427",
-    "#875558",
-    "#e8e8e9",
-    "#998688"
-   ],
-   "t": 1797986975612
-  },
-  "starter-camel-wool-scarf": {
-   "kind": "photo",
-   "color": {
-    "hex": "#ea9947",
-    "name": "Orange"
-   },
-   "colors": [
-    "#ea9947",
-    "#e9b678",
-    "#fcf5e8",
-    "#883607",
-    "#f8d7a8"
-   ],
-   "t": 1797986993553
   },
   "starter-white-cropped-jacket": {
    "kind": "worn",
@@ -49554,32 +49406,6 @@
    ],
    "t": 1797986996439
   },
-  "starter-stone-baguette-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#daccb4",
-    "name": "Beige"
-   },
-   "colors": [
-    "#daccb4"
-   ],
-   "t": 1797987007094
-  },
-  "starter-grey-wool-scarf": {
-   "kind": "photo",
-   "color": {
-    "hex": "#878888",
-    "name": "Grey"
-   },
-   "colors": [
-    "#878888",
-    "#282827",
-    "#c7c8c7",
-    "#575858",
-    "#f5f5f5"
-   ],
-   "t": 1797987016673
-  },
   "starter-cream-cropped-jacket": {
    "kind": "worn",
    "box": {
@@ -49598,19 +49424,6 @@
     "#bbb5a6"
    ],
    "t": 1797987020973
-  },
-  "starter-chocolate-brown-woven-tote": {
-   "kind": "photo",
-   "color": {
-    "hex": "#361c14",
-    "name": "Black"
-   },
-   "colors": [
-    "#361c14",
-    "#574945",
-    "#978987"
-   ],
-   "t": 1797987026586
   },
   "starter-navy-wool-scarf": {
    "kind": "photo",
@@ -49796,6 +49609,18 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
+  ],
+  "starter-yellow-rain-jacket": [
+   "holes and patches at the hem and side"
+  ],
+  "starter-cream-wool-scarf": [
+   "holes through the scarf"
+  ],
+  "starter-camel-wool-scarf": [
+   "white patch in the middle"
+  ],
+  "starter-grey-wool-scarf": [
+   "grey backdrop left in the folds"
   ]
  },
  "blocked": {
@@ -50689,6 +50514,30 @@
   ],
   "starter-cream-bucket-bag": [
    "grey shadow and garbled body"
+  ],
+  "starter-cream-cape-coat": [
+   "round holes at the hips where hands were cut out"
+  ],
+  "starter-grey-cape-coat": [
+   "square holes at the hips where hands were cut out"
+  ],
+  "starter-black-faux-fur-coat": [
+   "square hole at the left hip where a hand was cut out"
+  ],
+  "starter-gold-stacking-rings": [
+   "rings garbled and faint"
+  ],
+  "starter-chocolate-brown-wide-belt": [
+   "garbled, smeared strap with no buckle"
+  ],
+  "starter-stone-baguette-bag": [
+   "garbled lace-like body"
+  ],
+  "starter-chocolate-brown-woven-tote": [
+   "white patches in the weave"
+  ],
+  "starter-burgundy-baguette-bag": [
+   "only half the bag, cut at the edge"
   ]
  }
 }
