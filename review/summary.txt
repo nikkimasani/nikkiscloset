@@ -1,88 +1,38 @@
-49 made this run · 2517 of 3152 in the wardrobe · 87 failed · stopped: today's share of the free Cloudflare allowance is used (8882 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+28 made this run · 2687 of 3152 in the wardrobe · 37 failed · stopped: today's share of the free Cloudflare allowance is used (8954 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-dainty-gold-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?)
-starter-tan-straw-top-handle-bag: item is missing or tiny; colour doesn’t look straw
-starter-silver-link-watch: more than the item in the picture (text, a hanger or a prop?)
-starter-gold-mini-bag: retry with the new drawing instructions (was blocked: mostly cut away again: only bits of the outline are left (failed before too))
-starter-oatmeal-long-sleeve-workout-top: it added shorts or trousers to the top
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
-starter-black-satin-pajama-shirt: it added shorts or trousers to the top
-starter-cream-waist-belt: a light piece on a white background (it can’t be cut out cleanly)
-starter-tan-skinny-belt: skin-coloured areas (a person or a body form?)
-starter-chocolate-brown-satin-pajama-shirt: it added shorts or trousers to the top
-starter-woven-straw-tote: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
+starter-woven-straw-tote: more than the item in the picture (text, a hanger or a prop?)
 starter-beige-shoulder-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-straw-sun-hat: colour doesn’t look straw; a light piece on a white background (it can’t be cut out cleanly)
-starter-blush-pink-shoulder-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-blush-pink-silk-scarf: more than the item in the picture (text, a hanger or a prop?); skin-coloured areas (a person or a body form?)
-starter-blush-pink-top-handle-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-oatmeal-ribbed-tank: retry with the new drawing instructions (was blocked: taken out on review: shorts added under it, twice)
-starter-ecru-ribbed-tank: retry with the new drawing instructions (was blocked: taken out on review: skin patches kept, twice)
-starter-ecru-asymmetric-top: retry with the new drawing instructions (was blocked: taken out on review: skin patches on the sleeve, twice)
-starter-stone-ribbed-tank: retry with the new drawing instructions (was blocked: taken out on review: drawn in a brick-wall texture, twice)
-starter-butter-yellow-square-neck-tank-bodysuit: retry with the new drawing instructions (was blocked: taken out on review: skin patches kept, twice)
-starter-camel-square-neck-tank-bodysuit: retry with the new drawing instructions (was blocked: taken out on review: tinted arms and neck kept, twice)
-starter-lavender-square-neck-tank-bodysuit: retry with the new drawing instructions (was blocked: taken out on review: torn, holes, twice)
-starter-lavender-scoop-bodysuit: retry with the new drawing instructions (was blocked: hole at the strap, torn hem, twice)
-starter-camel-a-line-midi-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
-starter-camel-suede-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
-starter-champagne-satin-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
-starter-chocolate-brown-a-line-midi-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
-starter-chocolate-brown-suede-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
-starter-grey-a-line-midi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); legs or feet kept (left out by review))
-starter-oatmeal-satin-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
-starter-tan-suede-mini-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
-starter-taupe-pencil-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); legs or feet kept (left out by review))
-starter-butter-yellow-a-line-midi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
-starter-cream-a-line-midi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
-starter-cream-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
-starter-ecru-pencil-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
-starter-ecru-satin-mini-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
-starter-espresso-pencil-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); torn edges or holes (left out by review))
-starter-espresso-satin-mini-skirt: retry with the new drawing instructions (was blocked: holes in the piece (left out by review); torn edges or holes (left out by review))
-starter-mocha-pencil-skirt: retry with the new drawing instructions (was blocked: legs kept with the piece (left out by review); torn edges or holes (left out by review))
-starter-mocha-satin-mini-skirt: retry with the new drawing instructions (was blocked: holes in the piece (left out by review); torn edges or holes (left out by review))
-starter-rust-a-line-midi-skirt: retry with the new drawing instructions (was blocked: holes in the piece (left out by review); torn edges or holes (left out by review))
-starter-sage-green-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edge against skin (left out by review); torn edges or holes (left out by review))
+starter-blush-pink-shoulder-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-blush-pink-top-handle-bag: more than the item in the picture (text, a hanger or a prop?)
 starter-chocolate-brown-leather-blazer: retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))
-starter-ecru-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-espresso-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-mocha-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-stone-linen-midi-skirt: retry with the new drawing instructions (was blocked: torn edges or holes (left out by review); torn edges or holes (left out by review))
-starter-champagne-satin-pajama-shirt: retry with the new drawing instructions (was blocked: holes across the shoulders and chest)
 starter-champagne-satin-clutch: a light piece on a form: the form could not be removed automatically
-starter-silver-satin-clutch: a light piece on a white background (it can’t be cut out cleanly)
-starter-blush-pink-claw-clip: more than the item in the picture (text, a hanger or a prop?); skin-coloured areas (a person or a body form?); a white or grey body shape (a dress form?)
-starter-gold-claw-clip: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-blush-pink-headband: a white or grey body shape (a dress form?)
-starter-olive-headband: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); colour doesn’t look olive
-starter-white-cropped-cardigan: a body and leggings under the cardigan
-starter-beige-cropped-cardigan: a body and leggings under the cardigan
-starter-camel-cropped-cardigan: skin at the neck
-starter-chocolate-brown-cropped-cardigan: skin at the neck
-starter-white-crossbody-bag: a light piece on a white background (it can’t be cut out cleanly)
-starter-brown-cat-eye-sunglasses: colour doesn’t look brown
-starter-chocolate-brown-waist-belt: a white patch at the top or bottom edge (a form’s neck or stand?)
-starter-black-long-cardigan: shorts or dark bits showing under the jacket
 starter-chocolate-brown-belted-blazer: shorts or dark bits showing under the jacket
 starter-mocha-belted-blazer: shorts or dark bits showing under the jacket
 starter-burgundy-leather-blazer: shorts or dark bits showing under the jacket
 starter-oatmeal-belted-blazer: shorts or dark bits showing under the jacket
-starter-navy-double-breasted-blazer: shorts or dark bits showing under the jacket
 starter-black-belted-blazer: shorts or dark bits showing under the jacket
 starter-stone-belted-blazer: shorts or dark bits showing under the jacket
 starter-espresso-belted-blazer: shorts or dark bits showing under the jacket
-starter-grey-oversized-hoodie: shorts showing under the hem
-starter-chocolate-brown-oversized-hoodie: shorts showing under the hem
-starter-navy-oversized-hoodie: shorts showing under the hem
-starter-sage-green-oversized-sweatshirt: matching shorts showing under the hem
-starter-oatmeal-oversized-hoodie: hem and sleeve cut off
-starter-ecru-bike-shorts: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (c2f673c7-a7cc-4656-b2a8-d604b6045f51)
-starter-ecru-wide-leg-trousers: holes where the background cleanup cut into the fabric
-starter-cream-drawstring-trousers: holes where the background cleanup cut into the fabric
-starter-ecru-sweatpants: holes where the background cleanup cut into the fabric
-starter-cream-baggy-sweatpants: holes where the background cleanup cut into the fabric
-starter-cream-wide-leg-joggers: holes where the background cleanup cut into the fabric
-starter-grey-high-neck-tank: matching shorts showing under the hem
-starter-espresso-bodycon-mini-dress: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (78c3284b-7644-4fa9-b6ae-11b8c0d72dcb)
-starter-olive-crossbody-bag: a white or grey body shape (a dress form?)
+starter-blush-pink-mini-bag: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-stone-mini-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-beige-quilted-chain-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
+starter-rose-gold-chain-necklace: item is missing or tiny
+starter-silver-pendant-necklace: item is missing or tiny
+starter-silver-watch: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-stone-hobo-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-stone-bucket-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-chocolate-brown-oval-sunglasses: colour doesn’t look chocolate brown
+starter-silver-chain-belt: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-silver-baguette-bag: more than the item in the picture (text, a hanger or a prop?); a light piece on a white background (it can’t be cut out cleanly)
+starter-espresso-baguette-bag: more than the item in the picture (text, a hanger or a prop?)
+starter-white-wool-scarf: a light piece on a white background (it can’t be cut out cleanly)
+starter-beige-wool-scarf: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
+starter-chocolate-brown-wool-scarf: a white or grey body shape (a dress form?)
+starter-espresso-woven-tote: a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-stone-woven-tote: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-natural-straw-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
+starter-camel-wide-brim-hat: skin-coloured areas (a person or a body form?)
+starter-nude-envelope-clutch: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
+starter-chocolate-brown-envelope-clutch: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
