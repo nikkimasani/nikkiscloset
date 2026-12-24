@@ -1,5 +1,5 @@
 {
- "version": 1798073957266,
+ "version": 1798094604715,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49761,6 +49761,55 @@
     "#966649"
    ],
    "t": 1798073748768
+  },
+  "starter-white-tailored-vest": {
+   "kind": "worn",
+   "box": {
+    "x": 214,
+    "y": 252,
+    "w": 468,
+    "h": 732
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f4f5f5",
+    "name": "White"
+   },
+   "colors": [
+    "#f4f5f5",
+    "#9a9b96"
+   ],
+   "t": 1798094573607
+  },
+  "starter-rose-gold-chain-necklace": {
+   "kind": "photo",
+   "color": {
+    "hex": "#fcfbfa",
+    "name": "White"
+   },
+   "colors": [
+    "#fcfbfa"
+   ],
+   "t": 1798094596246
+  },
+  "starter-cream-tailored-vest": {
+   "kind": "worn",
+   "box": {
+    "x": 220,
+    "y": 256,
+    "w": 456,
+    "h": 640
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f9f3dc",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f9f3dc",
+    "#cdc3a8"
+   ],
+   "t": 1798094599896
   }
  },
  "failed": {
@@ -49772,14 +49821,14 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "colour doesn’t look straw"
   ],
   "starter-beige-shoulder-bag": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-straw-sun-hat": [
-   "colour doesn’t look straw",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-shoulder-bag": [
@@ -49828,9 +49877,6 @@
   "starter-beige-quilted-chain-bag": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
-  ],
-  "starter-rose-gold-chain-necklace": [
-   "item is missing or tiny"
   ],
   "starter-silver-pendant-necklace": [
    "item is missing or tiny"
@@ -49900,12 +49946,6 @@
   "starter-chocolate-brown-envelope-clutch": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-white-tailored-vest": [
-   "drawn as a blazer with sleeves, not a sleeveless vest"
-  ],
-  "starter-cream-tailored-vest": [
-   "drawn as a blazer with sleeves, not a sleeveless vest, with a blue patch"
   ],
   "starter-camel-tailored-vest": [
    "drawn as a blazer with sleeves, not a sleeveless vest"
