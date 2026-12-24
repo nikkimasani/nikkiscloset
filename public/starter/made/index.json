@@ -1,5 +1,5 @@
 {
- "version": 1798073883410,
+ "version": 1798073957266,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49652,20 +49652,6 @@
    ],
    "t": 1798073579390
   },
-  "starter-grey-wool-scarf": {
-   "kind": "photo",
-   "color": {
-    "hex": "#d7d8d8",
-    "name": "Silver"
-   },
-   "colors": [
-    "#d7d8d8",
-    "#a7a8a8",
-    "#787878",
-    "#484848"
-   ],
-   "t": 1798073602561
-  },
   "starter-mocha-cropped-jacket": {
    "kind": "worn",
    "box": {
@@ -49684,21 +49670,6 @@
     "#25272a"
    ],
    "t": 1798073611492
-  },
-  "starter-burgundy-wool-scarf": {
-   "kind": "photo",
-   "color": {
-    "hex": "#882637",
-    "name": "Burgundy"
-   },
-   "colors": [
-    "#882637",
-    "#480515",
-    "#180001",
-    "#bb5666",
-    "#fdfcfc"
-   ],
-   "t": 1798073642059
   },
   "starter-black-bucket-hat": {
    "kind": "photo",
@@ -49941,6 +49912,9 @@
   ],
   "starter-black-wide-brim-hat": [
    "brim cut off flat at the edge"
+  ],
+  "starter-burgundy-wool-scarf": [
+   "top of the scarf cut off flat at the edge, white between the fringes"
   ]
  },
  "blocked": {
@@ -50876,6 +50850,9 @@
   ],
   "starter-cream-woven-tote": [
    "grey backdrop and green holes in the weave"
+  ],
+  "starter-grey-wool-scarf": [
+   "white backdrop left between the fringes"
   ]
  }
 }
