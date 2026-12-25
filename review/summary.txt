@@ -1,9 +1,9 @@
-26 made this run · 2704 of 3152 in the wardrobe · 35 failed · stopped: today's share of the free Cloudflare allowance is used (8965 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+2 made this run · 2688 of 3152 in the wardrobe · 42 failed · stopped: today's share of the free Cloudflare allowance is used (8969 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
-starter-woven-straw-tote: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
-starter-straw-sun-hat: colour doesn’t look straw
-starter-blush-pink-shoulder-bag: item is missing or tiny
+starter-woven-straw-tote: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); colour doesn’t look straw
+starter-straw-sun-hat: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a light piece on a white background (it can’t be cut out cleanly)
+starter-blush-pink-shoulder-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-blush-pink-top-handle-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-chocolate-brown-leather-blazer: retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))
 starter-chocolate-brown-belted-blazer: shorts or dark bits showing under the jacket
@@ -15,7 +15,7 @@ starter-espresso-belted-blazer: shorts or dark bits showing under the jacket
 starter-blush-pink-mini-bag: skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-stone-mini-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-beige-quilted-chain-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-silver-pendant-necklace: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a light piece on a white background (it can’t be cut out cleanly)
+starter-silver-pendant-necklace: item is missing or tiny
 starter-silver-watch: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-stone-hobo-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-stone-bucket-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
@@ -34,3 +34,10 @@ starter-silver-statement-earrings: a white patch at the top or bottom edge (a fo
 starter-rose-gold-statement-earrings: more than the item in the picture (text, a hanger or a prop?)
 starter-silver-envelope-clutch: a white or grey body shape (a dress form?)
 starter-silver-choker-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-oatmeal-tailored-vest: bare arms drawn in
+starter-stone-tailored-vest: dark shadow strips along both edges
+starter-ivory-bow-hair-clip: grey backdrop around the bow
+starter-chocolate-brown-bow-hair-clip: garbled bow with holes
+starter-silver-huggie-earrings: grey display stands left under the hoops
+starter-rose-gold-huggie-earrings: garbled, no earrings
+starter-gold-envelope-clutch: garbled smear

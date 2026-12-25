@@ -1,5 +1,5 @@
 {
- "version": 1798159957738,
+ "version": 1798181891714,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49938,6 +49938,47 @@
     "#77030b"
    ],
    "t": 1798159957738
+  },
+  "starter-chocolate-brown-tailored-vest": {
+   "kind": "worn",
+   "box": {
+    "x": 146,
+    "y": 248,
+    "w": 614,
+    "h": 736
+   },
+   "v": 5,
+   "color": {
+    "hex": "#4b3227",
+    "name": "Brown"
+   },
+   "colors": [
+    "#4b3227",
+    "#030706",
+    "#c78659",
+    "#875639"
+   ],
+   "t": 1798181853326
+  },
+  "starter-olive-tailored-vest": {
+   "kind": "worn",
+   "box": {
+    "x": 198,
+    "y": 256,
+    "w": 516,
+    "h": 728
+   },
+   "v": 5,
+   "color": {
+    "hex": "#535b38",
+    "name": "Olive"
+   },
+   "colors": [
+    "#535b38",
+    "#292a16",
+    "#170404"
+   ],
+   "t": 1798181880485
   }
  },
  "failed": {
@@ -49949,15 +49990,23 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
-  ],
-  "starter-straw-sun-hat": [
    "colour doesn’t look straw"
   ],
+  "starter-straw-sun-hat": [
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
+  ],
   "starter-blush-pink-shoulder-bag": [
-   "item is missing or tiny"
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "skin-coloured areas (a person or a body form?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-blush-pink-top-handle-bag": [
    "item is missing or tiny",
@@ -50001,9 +50050,7 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-silver-pendant-necklace": [
-   "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "item is missing or tiny"
   ],
   "starter-silver-watch": [
    "more than the item in the picture (text, a hanger or a prop?)",
@@ -50075,14 +50122,8 @@
    "item is missing or tiny",
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
-  "starter-chocolate-brown-tailored-vest": [
-   "bare arms drawn in"
-  ],
   "starter-oatmeal-tailored-vest": [
    "bare arms drawn in"
-  ],
-  "starter-olive-tailored-vest": [
-   "dark shadow patches at the hem"
   ],
   "starter-stone-tailored-vest": [
    "dark shadow strips along both edges"
