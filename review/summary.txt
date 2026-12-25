@@ -1,40 +1,36 @@
-3 made this run · 2678 of 3152 in the wardrobe · 39 failed · stopped: today's share of the free Cloudflare allowance is used (8848 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+26 made this run · 2704 of 3152 in the wardrobe · 35 failed · stopped: today's share of the free Cloudflare allowance is used (8965 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
-starter-woven-straw-tote: more than the item in the picture (text, a hanger or a prop?); colour doesn’t look straw
-starter-beige-shoulder-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-straw-sun-hat: a light piece on a white background (it can’t be cut out cleanly)
-starter-blush-pink-shoulder-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-blush-pink-top-handle-bag: more than the item in the picture (text, a hanger or a prop?)
+starter-woven-straw-tote: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
+starter-straw-sun-hat: colour doesn’t look straw
+starter-blush-pink-shoulder-bag: item is missing or tiny
+starter-blush-pink-top-handle-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-chocolate-brown-leather-blazer: retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))
-starter-champagne-satin-clutch: a light piece on a form: the form could not be removed automatically
 starter-chocolate-brown-belted-blazer: shorts or dark bits showing under the jacket
 starter-mocha-belted-blazer: shorts or dark bits showing under the jacket
 starter-burgundy-leather-blazer: shorts or dark bits showing under the jacket
 starter-oatmeal-belted-blazer: shorts or dark bits showing under the jacket
-starter-black-belted-blazer: shorts or dark bits showing under the jacket
 starter-stone-belted-blazer: shorts or dark bits showing under the jacket
 starter-espresso-belted-blazer: shorts or dark bits showing under the jacket
-starter-blush-pink-mini-bag: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-stone-mini-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-blush-pink-mini-bag: skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-stone-mini-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-beige-quilted-chain-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-silver-pendant-necklace: item is missing or tiny
+starter-silver-pendant-necklace: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a light piece on a white background (it can’t be cut out cleanly)
 starter-silver-watch: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-stone-hobo-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-stone-bucket-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-chocolate-brown-oval-sunglasses: colour doesn’t look chocolate brown
-starter-silver-chain-belt: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-silver-baguette-bag: more than the item in the picture (text, a hanger or a prop?); a light piece on a white background (it can’t be cut out cleanly)
-starter-espresso-baguette-bag: more than the item in the picture (text, a hanger or a prop?)
-starter-white-wool-scarf: a light piece on a white background (it can’t be cut out cleanly)
-starter-beige-wool-scarf: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
+starter-stone-hobo-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-stone-bucket-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-silver-chain-belt: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
+starter-silver-baguette-bag: more than the item in the picture (text, a hanger or a prop?)
+starter-espresso-baguette-bag: a white or grey body shape (a dress form?)
+starter-beige-wool-scarf: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-chocolate-brown-wool-scarf: a white or grey body shape (a dress form?)
-starter-espresso-woven-tote: a white patch at the top or bottom edge (a form’s neck or stand?)
-starter-stone-woven-tote: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-stone-woven-tote: skin-coloured areas (a person or a body form?)
 starter-natural-straw-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-camel-wide-brim-hat: skin-coloured areas (a person or a body form?)
 starter-nude-envelope-clutch: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-chocolate-brown-envelope-clutch: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
-starter-camel-tailored-vest: drawn as a blazer with sleeves, not a sleeveless vest
-starter-black-wide-brim-hat: brim cut off flat at the edge
-starter-burgundy-wool-scarf: top of the scarf cut off flat at the edge, white between the fringes
+starter-blush-pink-bow-hair-clip: item is missing or tiny; skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-mocha-tailored-vest: Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8edd6c68-5533-46e8-94f3-4a0f2457e61e)
+starter-silver-statement-earrings: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-rose-gold-statement-earrings: more than the item in the picture (text, a hanger or a prop?)
+starter-silver-envelope-clutch: a white or grey body shape (a dress form?)
+starter-silver-choker-necklace: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?)
