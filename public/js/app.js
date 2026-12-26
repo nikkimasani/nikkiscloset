@@ -1,6 +1,6 @@
 import { all, get, put, del, uid } from './db.js';
 import { lookCard, shareOrDownload } from './sharecard.js';
-import { OCCASIONS, OCCASION_EMOJI, SEASONS, TYPES, SLOTS, SLOT_LABEL, slotOf, wornSlot, slotLabel, slotKeys, wear, takeOff, takeOffAccessories, outfitOf } from './data.js';
+import { OCCASIONS, OCCASION_EMOJI, occLabel, SEASONS, TYPES, SLOTS, SLOT_LABEL, slotOf, wornSlot, slotLabel, slotKeys, wear, takeOff, takeOffAccessories, outfitOf } from './data.js';
 import { SECTIONS, HOTSPOTS, sectionOf, layoutSection, artBox, trackLayout, bindCloset } from './closet.js';
 import { loadImage, toCanvas, removeBackground, canvasToBlob, trimTransparent } from './cutout.js';
 import { palette, colorName } from './color.js';
@@ -412,7 +412,7 @@ function renderCloset() {
   const { type, occ, q, color = 'all' } = S.filter;
   const words = q.toLowerCase().split(/\s+/).filter(Boolean);
   const shown = S.items.filter((i) => (type === 'all' || i.type === type) && (occ === 'all' || i.occasions.includes(occ)) && (color === 'all' || i.color?.name === color)
-    && words.every((w) => `${i.name} ${i.brand || ''} ${i.color?.name || ''} ${(i.tags?.colors || []).join(' ')} ${TYPES[i.type]?.label || ''} ${(i.occasions || []).join(' ')}`.toLowerCase().includes(w)));
+    && words.every((w) => `${i.name} ${i.brand || ''} ${i.color?.name || ''} ${(i.tags?.colors || []).join(' ')} ${TYPES[i.type]?.label || ''} ${(i.occasions || []).flatMap((o) => [o, occLabel(o)]).join(' ')}`.toLowerCase().includes(w)));
   const g = S.closetGrid && TYPES[S.closetGrid] ? S.closetGrid : null; // one kind of piece as a grid filling the page
   const rails = g ? (() => { const list = shown.filter((i) => i.type === g); return `<section class="rail cgrid-page" aria-label="${TYPES[g].label}"><div class="rail-h"><button class="ghost sm" data-act="cgridclose" aria-label="Back to all pieces">‹ All pieces</button><h3><span aria-hidden="true">${TYPES[g].emoji}</span> ${TYPES[g].label} <small>${list.length}</small></h3></div>
       <div class="cgrid">${list.slice(0, S.gridN || GRID_PAGE).map(pieceCard).join('') || '<p class="muted">No pieces match those filters.</p>'}</div>
@@ -433,7 +433,7 @@ function renderCloset() {
       <div class="chips findrow" role="group" aria-label="Type">${chip('ftype', 'all', type, 'All')}${Object.entries(TYPES).filter(([k]) => S.items.some((i) => i.type === k)).map(([k, v]) => chip('ftype', k, type, `<span aria-hidden="true">${v.emoji}</span> ${v.label}`)).join('')}</div>
       <div id="cfilters" ${S.cfOpen ? '' : 'hidden'}>
       <div class="swatches findrow" role="group" aria-label="Colour">${swatchRow('fcolor', color)}</div>
-      <div class="chips findrow" role="group" aria-label="Style">${chip('foccas', 'all', occ, 'Any style')}${OCCASIONS.map((o) => chip('foccas', o, occ, `<span aria-hidden="true">${OCCASION_EMOJI[o]}</span> ${o}`)).join('')}</div>
+      <div class="chips findrow" role="group" aria-label="Style">${chip('foccas', 'all', occ, 'Any style')}${OCCASIONS.map((o) => chip('foccas', o, occ, `<span aria-hidden="true">${OCCASION_EMOJI[o]}</span> ${occLabel(o)}`)).join('')}</div>
       </div>
       <p class="muted findcount" role="status">${shown.length} of ${S.items.length} pieces${S.picking ? ' · tap pieces, then Try on' : ''}</p>${S.importing ? `<p class="muted findcount" id="impstat">${importText()}</p>` : ''}
     </section>
@@ -530,7 +530,7 @@ function openItemModal(existing, preset = {}) {
       <label class="f" for="season">Warmth (used with the weather)</label>
       <select id="season">${SEASONS.map(([k, l]) => `<option value="${k}" ${k === d.season ? 'selected' : ''}>${l}</option>`).join('')}</select>
       <label class="f" id="occl">Occasions</label>
-      <div class="chips" id="occs" role="group" aria-labelledby="occl">${OCCASIONS.map((o) => `<button type="button" class="chip ${d.occasions.includes(o) ? 'on' : ''}" aria-pressed="${d.occasions.includes(o)}" data-o="${o}">${o}</button>`).join('')}</div>
+      <div class="chips" id="occs" role="group" aria-labelledby="occl">${OCCASIONS.map((o) => `<button type="button" class="chip ${d.occasions.includes(o) ? 'on' : ''}" aria-pressed="${d.occasions.includes(o)}" data-o="${o}">${occLabel(o)}</button>`).join('')}</div>
       <label class="f" for="color">Main colour ${d.color ? `— ${esc(d.color.name)}` : ''}</label>
       <div class="cswatches" role="group" aria-label="Colours found in the photo">${d.palette.map((c) => `<button type="button" class="cswatch ${d.color?.hex === c.hex ? 'on' : ''}" data-hex="${c.hex}" style="background:${c.hex}" aria-label="${esc(colorName(c.hex))}" aria-pressed="${d.color?.hex === c.hex}"></button>`).join('')}<input type="color" id="color" value="${d.color?.hex || '#888888'}" aria-label="Pick any colour" style="width:44px;height:34px;padding:0;border:0;background:none"></div>
       <div class="row" style="margin-top:18px;justify-content:space-between">
@@ -589,7 +589,7 @@ function openItemModal(existing, preset = {}) {
       if (t.name && !d.fromShop && (!d.name.trim() || d.autoName)) { d.name = t.name; d.autoName = false; bits.push(t.name); }
       if (t.type && !(d.fromShop && d.typeGuess) && !d.marksSet) { d.type = t.type; d.typeGuess = false; bits.push(TYPES[t.type].label); }
       if (t.season) d.season = t.season;
-      if (t.occasions.length) { d.occasions = t.occasions; bits.push(t.occasions.join(', ')); }
+      if (t.occasions.length) { d.occasions = t.occasions; bits.push(t.occasions.map(occLabel).join(', ')); }
       if (t.brand && !d.brand.trim()) d.brand = t.brand;
       d.tagMsg = bits.length ? `Filled in: ${bits.join(' · ')}. Check it and edit anything that’s off.` : 'The AI couldn’t tell much from that photo.';
       paint();
@@ -1188,7 +1188,7 @@ function drawerHTML(worn, fit) {
       <button class="ghost" data-act="savelook">💾 Save</button></div>
       <button class="primary wide" data-act="wearToday">📅 I’m wearing this today</button>
       <button class="ghost wide" data-act="sharecard" style="margin-top:8px">📸 Share this look as a picture</button>
-      ${S.outfits.length ? `<h3>Saved looks</h3><div class="chips">${S.outfits.map((o) => `<span class="chip"><button class="bare" data-act="loadlook" data-id="${o.id}">${esc(o.name)}${o.occasion ? ' · ' + esc(o.occasion) : ''}</button> <button class="bare danger" data-act="dellook" data-id="${o.id}" aria-label="Delete look ${esc(o.name)}"><span aria-hidden="true">×</span></button></span>`).join('')}</div>` : '<p class="muted">Saved looks show up here.</p>'}`;
+      ${S.outfits.length ? `<h3>Saved looks</h3><div class="chips">${S.outfits.map((o) => `<span class="chip"><button class="bare" data-act="loadlook" data-id="${o.id}">${esc(o.name)}${o.occasion ? ' · ' + esc(occLabel(o.occasion)) : ''}</button> <button class="bare danger" data-act="dellook" data-id="${o.id}" aria-label="Delete look ${esc(o.name)}"><span aria-hidden="true">×</span></button></span>`).join('')}</div>` : '<p class="muted">Saved looks show up here.</p>'}`;
   if (S.drawer === 'ai') return aiPanel();
   if (S.drawer === 'me') return `<div class="row" role="group" aria-label="Model">
         <button class="chip ${usingPhoto() ? '' : 'on'}" aria-pressed="${!usingPhoto()}" data-act="display" data-v="model">The model</button>
@@ -1246,7 +1246,7 @@ const refreshGame = () => { document.querySelectorAll('.gamebar').forEach((b) =>
 function rateNow() {
   ensureDay();
   const d = S.game.day, worn = outfitItems(S.outfit), rating = rateOutfit({ worn, theme: d.theme, band: todayBand(), counts: wearCounts() });
-  if (!rating) return toast('Dress the doll first');
+  if (!rating) return toast('Put something on the model first');
   const { game, paid } = applyRating(S.game, rating, { streak: streakNow() }); S.game = game; saveGame();
   openModal();
   paintSheet(`<div class="reveal" role="status"><div class="stars" role="img" aria-label="${rating.stars} out of 5 stars">${[1, 2, 3, 4, 5].map((n) => `<span class="star ${n <= rating.stars ? 'on' : ''}" style="--i:${n}" aria-hidden="true">★</span>`).join('')}</div>
@@ -1281,8 +1281,8 @@ function paintPhoto() {
   $('#phclose').onclick = closeModal;
 }
 async function openPhoto() {
-  if (!hasOutfit()) return toast('Dress the doll first');
-  const c = await dollCanvas(); if (!c) return toast('The doll isn’t ready yet. Try again in a moment.');
+  if (!hasOutfit()) return toast('Put something on the model first');
+  const c = await dollCanvas(); if (!c) return toast('The model isn’t ready yet. Try again in a moment.');
   S.photoDoll = c; if ($('#modal').hidden) openModal(); S.photoOpen = true; paintPhoto();
 }
 async function photoSave() {
@@ -1403,7 +1403,7 @@ function wicCard(id) {
   const worn = Object.values(S.outfit).includes(id), n = wearCounts()[id] || 0;
   openModal();
   paintSheet(`<div class="wic-card"><img src="${url(id)}" alt="${esc(it.name)}">
-    <div class="chips">${[TYPES[it.type]?.label, it.color?.name, SEASONS.find(([k]) => k === it.season)?.[1], ...(it.occasions || [])].filter(Boolean).map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</div>
+    <div class="chips">${[TYPES[it.type]?.label, it.color?.name, SEASONS.find(([k]) => k === it.season)?.[1], ...(it.occasions || []).map(occLabel)].filter(Boolean).map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</div>
     <p class="muted">${n ? `Worn ${n}×` : 'Not worn yet'}${it.brand ? ` · ${esc(it.brand)}` : ''}</p></div>
     <div class="row" style="margin-top:12px"><button class="ghost" id="wcclose">Close</button><button class="ghost" id="wcedit">Edit</button><button class="primary grow" id="wcadd" ${worn ? 'disabled' : ''}>${worn ? 'In your outfit ✓' : '+ Add to outfit'}</button></div>`, esc(it.name));
   $('#wcclose').onclick = closeModal;
@@ -1441,7 +1441,7 @@ function swatchRow(act, cur) {
 function findPieces() {
   const words = FIND.q.toLowerCase().split(/\s+/).filter(Boolean);
   return S.items.filter((i) => (FIND.type === 'all' || i.type === FIND.type) && (FIND.color === 'all' || i.color?.name === FIND.color) && (FIND.occ === 'all' || i.occasions?.includes(FIND.occ))
-    && words.every((w) => `${i.name} ${i.brand || ''} ${i.color?.name || ''} ${(i.tags?.colors || []).join(' ')} ${TYPES[i.type]?.label || ''} ${(i.occasions || []).join(' ')} ${i.season || ''}`.toLowerCase().includes(w)));
+    && words.every((w) => `${i.name} ${i.brand || ''} ${i.color?.name || ''} ${(i.tags?.colors || []).join(' ')} ${TYPES[i.type]?.label || ''} ${(i.occasions || []).flatMap((o) => [o, occLabel(o)]).join(' ')} ${i.season || ''}`.toLowerCase().includes(w)));
 }
 function finderHTML() {
   const list = findPieces(), on = new Set(Object.values(S.outfit));
@@ -1456,7 +1456,7 @@ function finderHTML() {
     <div class="chips findrow" role="group" aria-label="Show only">${chip('ftyp', 'all', FIND.type, 'Everything')}${Object.entries(TYPES).filter(([k]) => S.items.some((i) => i.type === k)).map(([k, t]) => chip('ftyp', k, FIND.type, `<span aria-hidden="true">${t.emoji}</span> ${t.label}`)).join('')}</div>
     <div id="ffilters" ${S.fOpen ? '' : 'hidden'}>
       <div class="swatches findrow" role="group" aria-label="Colour">${swatchRow('fcol', FIND.color)}</div>
-      <div class="chips findrow" role="group" aria-label="Style">${chip('focc', 'all', FIND.occ, 'Any style')}${OCCASIONS.map((o) => chip('focc', o, FIND.occ, `<span aria-hidden="true">${OCCASION_EMOJI[o]}</span> ${o}`)).join('')}</div>
+      <div class="chips findrow" role="group" aria-label="Style">${chip('focc', 'all', FIND.occ, 'Any style')}${OCCASIONS.map((o) => chip('focc', o, FIND.occ, `<span aria-hidden="true">${OCCASION_EMOJI[o]}</span> ${occLabel(o)}`)).join('')}</div>
     </div>
     <p class="muted findcount" role="status">${list.length} piece${list.length === 1 ? '' : 's'}${on.size ? ` · ${on.size} on the model` : ''}</p>${S.importing ? `<p class="muted findcount" id="impstat">${importText()}</p>` : ''}
     ${S.items.length ? `${rows}${list.length ? '' : '<p class="muted">Nothing matches. Try fewer filters.</p>'}` : emptyCloset()}
@@ -1567,8 +1567,8 @@ function tuckBtnHTML(worn) {
 /** Which piece you're fitting: one chip per piece on the doll. */
 function dollFitHTML(worn, fit) {
   if (!dollPack) return '<div id="dollfit"></div>';
-  if (!Object.keys(worn).length) return '<p class="muted dollhint" id="dollfit">Pick something from the wardrobe below to dress the doll.</p>';
-  return `<div class="dollfit" id="dollfit" role="group" aria-label="Pieces on the doll">
+  if (!Object.keys(worn).length) return '<p class="muted dollhint" id="dollfit">Pick something from the wardrobe below to dress the model.</p>';
+  return `<div class="dollfit" id="dollfit" role="group" aria-label="Pieces on the model">
     <div class="chips dfpieces">${slotKeys(worn).map((x) => `<button class="chip ${fit?.id === worn[x].id && S.fitOpen ? 'on' : ''}" aria-pressed="${fit?.id === worn[x].id && S.fitOpen}" data-act="fit" data-id="${worn[x].id}">${slotLabel(x)}: ${esc(worn[x].name)}</button>`).join('')}</div></div>`;
 }
 function refreshDollFit() {
@@ -1734,11 +1734,11 @@ function renderPlanner() {
       ${st ? `<p class="streak" role="status"><span aria-hidden="true">🔥</span> <b>${st}-day outfit streak</b> — keep it going!</p>` : ''}
       <div class="panel" style="margin-top:0"><h3>${new Date(S.date + 'T12:00').toLocaleDateString('default', { weekday: 'long', month: 'short', day: 'numeric' })}</h3>
         ${dayWears.map((w) => `<div class="logrow">${w.photo ? `<button class="lb" data-act="lbopen" data-id="${w.id}" aria-label="Open the photo"><img src="${url('photo:' + w.id, w.photo)}" alt=""></button>` : ''}${w.render ? `<img class="render-thumb" src="${url('render:' + w.id, w.render)}" alt="Photo of this outfit">` : ''}<div class="thumbs">${w.itemIds.map(itemById).filter(Boolean).map((i) => `<img src="${url(i.id)}" alt="${esc(i.name)}" title="${esc(i.name)}">`).join('')}</div>
-          <div class="grow muted">${esc(w.occasion || '')}${w.note ? ' — ' + esc(w.note) : ''}</div>
+          <div class="grow muted">${esc(occLabel(w.occasion || ''))}${w.note ? ' — ' + esc(w.note) : ''}</div>
           <button class="ghost danger" data-act="delwear" data-id="${w.id}" aria-label="Delete this entry"><span aria-hidden="true">×</span></button></div>`).join('') || '<p class="muted">Nothing logged for this day.</p>'}
         <h3 style="margin-top:14px">Log an outfit</h3>
         <p class="muted">Uses whatever is on the mannequin in Try On (${Object.keys(S.outfit).length} pieces).</p>
-        <select id="wocc" aria-label="Occasion"><option value="">Occasion</option>${OCCASIONS.map((o) => `<option>${o}</option>`).join('')}</select>
+        <select id="wocc" aria-label="Occasion"><option value="">Occasion</option>${OCCASIONS.map((o) => `<option value="${o}">${occLabel(o)}</option>`).join('')}</select>
         <input type="text" id="wnote" aria-label="Note" placeholder="Note (e.g. got compliments!)" style="margin-top:6px">
         <div class="row" style="margin-top:8px"><button class="primary" data-act="logday">Log it</button><button class="ghost" data-act="tab-tryon">Edit outfit</button></div></div>
       ${lookbookHTML()}
@@ -1762,11 +1762,11 @@ function renderInspo() {
       <label class="f" for="ipass">Passcode</label><input type="password" id="ipass" autocomplete="current-password" value="${esc(store.get('aipass', ''))}">
       <button type="button" class="ghost" data-act="pinfetch" style="margin-top:8px">Fetch from Pinterest</button><div id="pinmsg" class="muted" role="status" aria-live="polite"></div></details>
     <label class="f" for="iocc">Occasion</label>
-    <select id="iocc"><option value="">Any</option>${OCCASIONS.map((o) => `<option ${d?.occasion === o ? 'selected' : ''}>${o}</option>`).join('')}</select>
+    <select id="iocc"><option value="">Any</option>${OCCASIONS.map((o) => `<option value="${o}" ${d?.occasion === o ? 'selected' : ''}>${occLabel(o)}</option>`).join('')}</select>
     <label class="f" id="iwl">Pieces you can see in the photo</label>
     <div class="chips" id="iwant" role="group" aria-labelledby="iwl">${['dress', 'top', 'bottom', 'outer', 'shoes', 'bag'].map((s) => `<button class="chip ${(d?.wanted || ['top', 'bottom', 'shoes']).includes(s) ? 'on' : ''}" aria-pressed="${(d?.wanted || ['top', 'bottom', 'shoes']).includes(s)}" data-s="${s}">${SLOT_LABEL[s]}</button>`).join('')}</div>
     <div class="row" style="margin-top:12px"><button class="primary" data-act="saveinspo" ${d ? '' : 'disabled'}>📌 Save inspo</button></div>
-    ${S.inspos.length ? `<h3 style="margin-top:16px">Saved inspo</h3><div class="inspo-saved">${S.inspos.map((n) => `<button class="thumbbtn" data-act="loadinspo" data-id="${n.id}" aria-label="Open saved inspo${n.occasion ? ' for ' + esc(n.occasion) : ''}"><img src="${url('inspo:' + n.id)}" alt=""></button>`).join('')}</div>` : ''}
+    ${S.inspos.length ? `<h3 style="margin-top:16px">Saved inspo</h3><div class="inspo-saved">${S.inspos.map((n) => `<button class="thumbbtn" data-act="loadinspo" data-id="${n.id}" aria-label="Open saved inspo${n.occasion ? ' for ' + esc(occLabel(n.occasion)) : ''}"><img src="${url('inspo:' + n.id)}" alt=""></button>`).join('')}</div>` : ''}
   </div><div id="iresult" aria-live="polite">${d ? '' : '<div class="empty"><h2>Shop your own wardrobe</h2><p class="muted">Upload an outfit photo to recreate it from pieces you own and see what’s missing.</p></div>'}</div></div>`;
 
   const drop = $('#drop'), file = $('#ifile');
@@ -2015,7 +2015,7 @@ async function handleClick(e) {
     case 'shopbuy': return shopBuy(v);
     case 'shopuse': return shopUse(v);
     case 'endday': {
-      if (!hasOutfit()) return toast('Dress the doll first');
+      if (!hasOutfit()) return toast('Put something on the model first');
       S.date = iso(new Date()); S.month = new Date(); if (!S.wears.some((w) => w.date === S.date)) await logWear(S.date, S.mood);
       S.game = endDay(S.game); saveGame(); refreshGame(); return;
     }

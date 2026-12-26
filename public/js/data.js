@@ -5,6 +5,9 @@ export const OCCASIONS = [
   'Workout', 'Travel', 'Formal / Event', 'Lounge',
 ];
 
+/** How an occasion is shown. Pieces, looks and backups are stored with 'GNO', so only its label differs. */
+export const occLabel = (o) => (o === 'GNO' ? 'Night Out' : o);
+
 export const OCCASION_EMOJI = {
   'Work / Office': '💼', 'Date Night': '🌹', GNO: '🥂', 'Casual Outing': '🛍️', Brunch: '🥐',
   Dinner: '🍽️', Workout: '🏋️', Travel: '✈️', 'Formal / Event': '✨', Lounge: '🛋️',
