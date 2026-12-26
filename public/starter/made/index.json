@@ -1,5 +1,5 @@
 {
- "version": 1798246224777,
+ "version": 1798246328157,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49939,66 +49939,6 @@
    ],
    "t": 1798159957738
   },
-  "starter-chocolate-brown-tailored-vest": {
-   "kind": "worn",
-   "box": {
-    "x": 146,
-    "y": 248,
-    "w": 614,
-    "h": 736
-   },
-   "v": 5,
-   "color": {
-    "hex": "#4b3227",
-    "name": "Brown"
-   },
-   "colors": [
-    "#4b3227",
-    "#030706",
-    "#c78659",
-    "#875639"
-   ],
-   "t": 1798181853326
-  },
-  "starter-olive-tailored-vest": {
-   "kind": "worn",
-   "box": {
-    "x": 198,
-    "y": 256,
-    "w": 516,
-    "h": 728
-   },
-   "v": 5,
-   "color": {
-    "hex": "#535b38",
-    "name": "Olive"
-   },
-   "colors": [
-    "#535b38",
-    "#292a16",
-    "#170404"
-   ],
-   "t": 1798181880485
-  },
-  "starter-oatmeal-tailored-vest": {
-   "kind": "worn",
-   "box": {
-    "x": 184,
-    "y": 266,
-    "w": 526,
-    "h": 718
-   },
-   "v": 5,
-   "color": {
-    "hex": "#a88455",
-    "name": "Tan"
-   },
-   "colors": [
-    "#a88455",
-    "#765b39"
-   ],
-   "t": 1798245990686
-  },
   "starter-stone-tailored-vest": {
    "kind": "worn",
    "box": {
@@ -50017,36 +49957,6 @@
    ],
    "t": 1798246015721
   },
-  "starter-blush-pink-shoulder-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f6e4dd",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f6e4dd"
-   ],
-   "t": 1798246025855
-  },
-  "starter-mocha-tailored-vest": {
-   "kind": "worn",
-   "box": {
-    "x": 214,
-    "y": 264,
-    "w": 468,
-    "h": 718
-   },
-   "v": 5,
-   "color": {
-    "hex": "#5b4a4b",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#5b4a4b",
-    "#271c19"
-   ],
-   "t": 1798246037690
-  },
   "starter-chocolate-brown-belted-blazer": {
    "kind": "worn",
    "box": {
@@ -50063,25 +49973,7 @@
    "colors": [
     "#4b3933"
    ],
-   "t": 1798246061005
-  },
-  "starter-mocha-belted-blazer": {
-   "kind": "worn",
-   "box": {
-    "x": 142,
-    "y": 256,
-    "w": 576,
-    "h": 694
-   },
-   "v": 5,
-   "color": {
-    "hex": "#252c2c",
-    "name": "Black"
-   },
-   "colors": [
-    "#252c2c"
-   ],
-   "t": 1798246086263
+   "t": 1798246328157
   },
   "starter-oatmeal-belted-blazer": {
    "kind": "worn",
@@ -50100,33 +49992,7 @@
     "#987959",
     "#664c34"
    ],
-   "t": 1798246110447
-  },
-  "starter-espresso-baguette-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#361b18",
-    "name": "Black"
-   },
-   "colors": [
-    "#361b18",
-    "#564949"
-   ],
-   "t": 1798246121368
-  },
-  "starter-silver-huggie-earrings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fbf8f5",
-    "name": "White"
-   },
-   "colors": [
-    "#fbf8f5",
-    "#989696",
-    "#6a6966",
-    "#ccc7c4"
-   ],
-   "t": 1798246126687
+   "t": 1798246328157
   },
   "starter-stone-belted-blazer": {
    "kind": "worn",
@@ -50165,18 +50031,6 @@
    ],
    "t": 1798246154958
   },
-  "starter-gold-envelope-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f5d484",
-    "name": "Yellow"
-   },
-   "colors": [
-    "#f5d484",
-    "#dba954"
-   ],
-   "t": 1798246164406
-  },
   "starter-black-oversized-cardigan": {
    "kind": "worn",
    "box": {
@@ -50193,7 +50047,7 @@
    "colors": [
     "#151617"
    ],
-   "t": 1798246175855
+   "t": 1798246328157
   },
   "starter-espresso-envelope-clutch": {
    "kind": "photo",
@@ -50205,31 +50059,7 @@
     "#342929",
     "#5a5456"
    ],
-   "t": 1798246185699
-  },
-  "starter-gold-layered-necklaces": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f4e9ca",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f4e9ca"
-   ],
-   "t": 1798246189911
-  },
-  "starter-silver-layered-necklaces": {
-   "kind": "photo",
-   "color": {
-    "hex": "#a9a8a9",
-    "name": "Grey"
-   },
-   "colors": [
-    "#a9a8a9",
-    "#faf8f7",
-    "#7a7777"
-   ],
-   "t": 1798246196486
+   "t": 1798246328157
   },
   "starter-white-oversized-cardigan": {
    "kind": "worn",
@@ -50413,6 +50243,12 @@
   ],
   "starter-chocolate-brown-camera-bag": [
    "colour doesn’t look chocolate brown"
+  ],
+  "starter-gold-layered-necklaces": [
+   "chains faint and broken"
+  ],
+  "starter-silver-layered-necklaces": [
+   "a single blob pendant with a grey shadow, not layered chains"
   ]
  },
  "blocked": {
@@ -51378,6 +51214,33 @@
   ],
   "starter-chocolate-brown-envelope-clutch": [
    "garbled body with holes"
+  ],
+  "starter-chocolate-brown-tailored-vest": [
+   "bare arms and shoulders drawn in"
+  ],
+  "starter-oatmeal-tailored-vest": [
+   "bare arms drawn in"
+  ],
+  "starter-olive-tailored-vest": [
+   "dark wedge and ragged edge at the hem"
+  ],
+  "starter-mocha-tailored-vest": [
+   "dark shadow patches on the edge and hem"
+  ],
+  "starter-mocha-belted-blazer": [
+   "garbled, torn-looking shape"
+  ],
+  "starter-blush-pink-shoulder-bag": [
+   "garbled pale blob, no bag"
+  ],
+  "starter-espresso-baguette-bag": [
+   "green holes in the body"
+  ],
+  "starter-silver-huggie-earrings": [
+   "grey display stands left under the hoops"
+  ],
+  "starter-gold-envelope-clutch": [
+   "garbled frame, no clutch"
   ]
  }
 }
