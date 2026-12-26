@@ -1,6 +1,6 @@
 // The Plan tab: weather, a 7-day outfit plan, packing lists, wardrobe gaps and a wishlist.
 // Rendering + click handlers live here; app.js passes in a small context object (state, helpers, navigation).
-import { OCCASIONS, OCCASION_EMOJI, TYPES, SLOT_LABEL, outfitOf } from './data.js';
+import { OCCASIONS, occLabel, OCCASION_EMOJI, TYPES, SLOT_LABEL, outfitOf } from './data.js';
 import { BANDS, bandFor, fetchForecast, geocode, toF, weatherEmoji } from './weather.js';
 import { gapAnalysis } from './insights.js';
 import { packingList, planWeek } from './planner.js';
@@ -81,7 +81,7 @@ function packCard(c) {
     <div class="row"><div><label class="f" for="packdays">Days</label><input type="number" id="packdays" min="1" max="30" value="${p.days}" style="width:90px"></div>
       <div class="grow"><label class="f" for="packband">Weather</label><select id="packband"><option value="auto" ${p.band === 'auto' ? 'selected' : ''}>${S.forecast?.length ? 'From my forecast' : 'Mild (set a city above for real weather)'}</option>${Object.entries(BANDS).map(([k, b]) => `<option value="${k}" ${p.band === k ? 'selected' : ''}>${b.emoji} ${b.label}</option>`).join('')}</select></div></div>
     <p class="muted" id="packmoodl" style="margin:10px 0 4px">What will you be doing? (optional)</p>
-    <div class="chips" role="group" aria-labelledby="packmoodl">${OCCASIONS.map((o) => `<button class="chip ${p.moods.includes(o) ? 'on' : ''}" aria-pressed="${p.moods.includes(o)}" data-act="packmood" data-v="${esc(o)}"><span aria-hidden="true">${OCCASION_EMOJI[o]}</span> ${o}</button>`).join('')}</div>
+    <div class="chips" role="group" aria-labelledby="packmoodl">${OCCASIONS.map((o) => `<button class="chip ${p.moods.includes(o) ? 'on' : ''}" aria-pressed="${p.moods.includes(o)}" data-act="packmood" data-v="${esc(o)}"><span aria-hidden="true">${OCCASION_EMOJI[o]}</span> ${occLabel(o)}</button>`).join('')}</div>
     <button class="primary" data-act="packbuild" style="margin-top:12px" ${S.items.length ? '' : 'disabled'}>Build my packing list</button>
     ${r ? `<div class="pack-result" aria-live="polite"><p><b>${r.outfits}</b> different outfit${r.outfits === 1 ? '' : 's'} from ${Object.values(r.list).flat().length} pieces.</p>
       ${r.missing.length ? `<div class="gap">You don’t have enough ${r.missing.map((m) => `${PLURAL[m.slot].toLowerCase()} (${m.found}/${m.wanted})`).join(', ')} for these conditions — pack what you have or add to your wishlist.</div>` : ''}
@@ -95,7 +95,7 @@ function gapsCard(c) {
   const typeFor = (m) => (m === 'a top' ? 'tops' : m === 'a bottom' ? 'bottoms' : m === 'shoes' ? 'shoes' : null);
   return `<section class="panel" aria-label="Wardrobe gaps"><h3>🔍 Wardrobe gaps</h3>
     ${S.items.length ? (rows.length ? '<p class="muted">Occasions where you can’t yet put together a full outfit from what you own:</p>' : '<p class="muted">Nice — every occasion you’ve tagged has a full outfit.</p>') : '<p class="muted">Add some pieces and tag their occasions to see what you’re missing.</p>'}
-    ${rows.map((g) => `<div class="gap-row"><div><b><span aria-hidden="true">${OCCASION_EMOJI[g.occasion]}</span> ${g.occasion}</b><small class="muted"> — ${g.have.tops} top${g.have.tops === 1 ? '' : 's'} · ${g.have.bottoms} bottom${g.have.bottoms === 1 ? '' : 's'} · ${g.have.dresses} dress${g.have.dresses === 1 ? '' : 'es'} · ${g.have.outerwear} outer · ${g.have.shoes} shoes</small>
+    ${rows.map((g) => `<div class="gap-row"><div><b><span aria-hidden="true">${OCCASION_EMOJI[g.occasion]}</span> ${occLabel(g.occasion)}</b><small class="muted"> — ${g.have.tops} top${g.have.tops === 1 ? '' : 's'} · ${g.have.bottoms} bottom${g.have.bottoms === 1 ? '' : 's'} · ${g.have.dresses} dress${g.have.dresses === 1 ? '' : 'es'} · ${g.have.outerwear} outer · ${g.have.shoes} shoes</small>
       <div>Missing ${g.missing.join(' and ')}${g.have.dresses ? '' : g.missing.some((m) => m !== 'shoes') ? ' (or a dress)' : ''}</div></div>
       <div class="chips">${g.missing.map(typeFor).filter(Boolean).map((t) => `<button class="chip" data-act="wishgapadd" data-type="${t}" data-occ="${esc(g.occasion)}">+ ${TYPES[t].label}</button>`).join('')}</div></div>`).join('')}</section>`;
 }
@@ -104,7 +104,7 @@ function wishCard(c) {
   const { S, esc } = c;
   const safe = (u) => (/^https?:\/\//i.test(u || '') ? u : '');
   return `<section class="panel" aria-label="Wishlist"><h3>🛍️ Wishlist</h3>
-    ${S.wishlist.length ? S.wishlist.map((w) => `<div class="logrow"><span class="dot" style="background:${esc(w.hex || '#888')}"></span><span class="grow"><b>${esc(TYPES[w.type]?.label || w.type)}</b>${w.note ? ` — ${esc(w.note)}` : ''}${w.occasion ? ` <small class="muted">for ${esc(w.occasion)}</small>` : ''}${w.budget ? ` <small class="muted">· up to $${esc(String(w.budget))}</small>` : ''}${safe(w.link) ? ` · <a href="${esc(safe(w.link))}" target="_blank" rel="noopener noreferrer">link</a>` : ''}</span>
+    ${S.wishlist.length ? S.wishlist.map((w) => `<div class="logrow"><span class="dot" style="background:${esc(w.hex || '#888')}"></span><span class="grow"><b>${esc(TYPES[w.type]?.label || w.type)}</b>${w.note ? ` — ${esc(w.note)}` : ''}${w.occasion ? ` <small class="muted">for ${esc(occLabel(w.occasion))}</small>` : ''}${w.budget ? ` <small class="muted">· up to $${esc(String(w.budget))}</small>` : ''}${safe(w.link) ? ` · <a href="${esc(safe(w.link))}" target="_blank" rel="noopener noreferrer">link</a>` : ''}</span>
       <button class="ghost" data-act="wishgot" data-id="${w.id}">Got it</button><button class="ghost danger" data-act="wishdel" data-id="${w.id}" aria-label="Remove from wishlist"><span aria-hidden="true">×</span></button></div>`).join('') : '<p class="muted">Nothing yet. Add what you’re hunting for, or tap “+” on a gap above or on an inspo match.</p>'}
     <details style="margin-top:10px"><summary>Add something</summary>
       <div class="row" style="margin-top:8px"><div><label class="f" for="wtype">Type</label><select id="wtype">${Object.entries(TYPES).map(([k, v]) => `<option value="${k}">${v.label}</option>`).join('')}</select></div>
@@ -120,9 +120,9 @@ function eventsCard(c) {
   const { S, esc } = c, today = c.iso(new Date()), list = S.events.map((e, i) => ({ ...e, i })).filter((e) => e.date >= today).sort((a, b) => a.date.localeCompare(b.date));
   return `<section class="panel" aria-label="Events"><h3>📌 Events</h3>
     <p class="muted">Add what's coming up. On the day, it becomes your dress-up challenge.</p>
-    ${list.length ? `<ul class="evlist">${list.map((e) => `<li><span>${esc(dayName(e.date, true))} · <b>${esc(e.title || e.occasion)}</b>${e.occasion && e.title ? ` <small>(${esc(e.occasion)})</small>` : ''}</span><button class="ghost danger" data-act="evdel" data-i="${e.i}" aria-label="Remove ${esc(e.title || e.occasion)}"><span aria-hidden="true">×</span></button></li>`).join('')}</ul>` : ''}
+    ${list.length ? `<ul class="evlist">${list.map((e) => `<li><span>${esc(dayName(e.date, true))} · <b>${esc(e.title || occLabel(e.occasion))}</b>${e.occasion && e.title ? ` <small>(${esc(occLabel(e.occasion))})</small>` : ''}</span><button class="ghost danger" data-act="evdel" data-i="${e.i}" aria-label="Remove ${esc(e.title || occLabel(e.occasion))}"><span aria-hidden="true">×</span></button></li>`).join('')}</ul>` : ''}
     <div class="row"><div class="grow"><label class="f" for="evdate">Date</label><input type="date" id="evdate" value="${today}" min="${today}"></div>
-      <div class="grow"><label class="f" for="evocc">Dress code</label><select id="evocc">${OCCASIONS.map((o) => `<option>${o}</option>`).join('')}</select></div></div>
+      <div class="grow"><label class="f" for="evocc">Dress code</label><select id="evocc">${OCCASIONS.map((o) => `<option value="${o}">${occLabel(o)}</option>`).join('')}</select></div></div>
     <label class="f" for="evtitle">What is it? (optional)</label><input type="text" id="evtitle" placeholder="e.g. Sam’s birthday dinner" maxlength="40">
     <button class="primary" data-act="evadd" style="margin-top:10px">Add event</button></section>`;
 }

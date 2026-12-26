@@ -163,8 +163,8 @@ export function openCutEditor(o) {
         g.clearRect(0, 0, cv.width, cv.height); g.drawImage(P, 0, 0, cv.width, cv.height);
         const q = S.quad.map(([x, y]) => [x * k, y * k]), sc = cv.width / cv.getBoundingClientRect().width;
         g.fillStyle = 'rgba(0,0,0,.5)'; g.beginPath(); g.rect(0, 0, cv.width, cv.height); g.moveTo(...q[0]); for (const i of [3, 2, 1]) g.lineTo(...q[i]); g.closePath(); g.fill('evenodd');
-        g.strokeStyle = '#f7c8d8'; g.lineWidth = 3 * sc; g.beginPath(); g.moveTo(...q[0]); q.slice(1).forEach((p) => g.lineTo(...p)); g.closePath(); g.stroke();
-        q.forEach(([x, y]) => { g.fillStyle = '#fff'; g.strokeStyle = '#b5517a'; g.lineWidth = 3 * sc; g.beginPath(); g.arc(x, y, 13 * sc, 0, 7); g.fill(); g.stroke(); });
+        g.strokeStyle = '#8fc1c7'; g.lineWidth = 3 * sc; g.beginPath(); g.moveTo(...q[0]); q.slice(1).forEach((p) => g.lineTo(...p)); g.closePath(); g.stroke();
+        q.forEach(([x, y]) => { g.fillStyle = '#fff'; g.strokeStyle = '#1f6f78'; g.lineWidth = 3 * sc; g.beginPath(); g.arc(x, y, 13 * sc, 0, 7); g.fill(); g.stroke(); });
       };
       let drag = -1;
       const at = (e) => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) / r.width * P.width, (e.clientY - r.top) / r.height * P.height, P.width / r.width]; };
@@ -284,8 +284,8 @@ export function openCutEditor(o) {
       const names = () => namesFor(S.type, S.marks);
       const paint = () => {
         const sc = cv.width / cv.getBoundingClientRect().width;
-        g.clearRect(0, 0, cv.width, cv.height); g.fillStyle = '#f3e6ea'; g.fillRect(0, 0, cv.width, cv.height); g.drawImage(cut, 0, 0, cv.width, cv.height);
-        for (const n of names()) { const m = S.marks[n]; if (!m) continue; g.fillStyle = '#e0115f'; g.strokeStyle = '#fff'; g.lineWidth = 3 * sc; g.beginPath(); g.arc(m[0] * cv.width, m[1] * cv.height, 10 * sc, 0, 7); g.fill(); g.stroke(); }
+        g.clearRect(0, 0, cv.width, cv.height); g.fillStyle = '#e6e8e5'; g.fillRect(0, 0, cv.width, cv.height); g.drawImage(cut, 0, 0, cv.width, cv.height);
+        for (const n of names()) { const m = S.marks[n]; if (!m) continue; g.fillStyle = '#1f6f78'; g.strokeStyle = '#fff'; g.lineWidth = 3 * sc; g.beginPath(); g.arc(m[0] * cv.width, m[1] * cv.height, 10 * sc, 0, 7); g.fill(); g.stroke(); }
       };
       let ftimer = 0, ftoken = 0;
       const refit = () => {
@@ -293,7 +293,7 @@ export function openCutEditor(o) {
           if (!pack || !body || !baseImg) return; const my = ++ftoken, msg = root.querySelector('#fitmsg');
           try {
             const res = fitGarment(cut, S.type, S.marks, pack, body, { strapless: isStrapless(o.name), sleeveless: (S.sleeves ?? sleevesFromName(S.type, o.name)) === false }); if (my !== ftoken) return;
-            pg.clearRect(0, 0, prev.width, prev.height); pg.fillStyle = '#f6e9ee'; pg.fillRect(0, 0, prev.width, prev.height); pg.drawImage(baseImg, 0, 0, prev.width, prev.height);
+            pg.clearRect(0, 0, prev.width, prev.height); pg.fillStyle = '#e6e8e5'; pg.fillRect(0, 0, prev.width, prev.height); pg.drawImage(baseImg, 0, 0, prev.width, prev.height);
             if (res) { pg.drawImage(res.canvas, 0, 0, prev.width, prev.height); msg.textContent = ''; } else msg.textContent = 'Some landmarks are missing, so it can’t be fitted yet.';
           } catch { msg.textContent = 'Couldn’t fit it with these landmarks.'; }
         }, 120);

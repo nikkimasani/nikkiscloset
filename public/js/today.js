@@ -1,7 +1,7 @@
 // The Today tab: Vesti, your stylist, hands you a few looks for the day from your own wardrobe,
 // for the weather and what's on (an event you added in Plan, or what you tell her in "Dressing for…").
 // Love or pass on a look and she learns; swap any piece; try it on the model; or wear it (logged in the Diary).
-import { OCCASIONS, SLOT_LABEL, slotOf, outfitOf } from './data.js';
+import { OCCASIONS, occLabel, SLOT_LABEL, slotOf, outfitOf } from './data.js';
 import { BANDS, toF } from './weather.js';
 import { dailyLooks, learn, parseAsk, pinLooks, swapPiece, tuckFor } from './stylist.js';
 import { PINS } from './pins.js';
@@ -89,10 +89,10 @@ export function renderToday(c) {
   $('#main').innerHTML = `<div class="today">
     <section class="t-hero"><p class="muted">${new Date().toLocaleDateString('default', { weekday: 'long', month: 'long', day: 'numeric' })}</p>
       <h2 class="view-title">Today</h2>
-      <div class="chips">${wx}${b.event ? `<span class="chip">${esc(b.event.title || b.event.occasion)}</span>` : ''}</div>${S.importing ? `<p class="muted findcount" id="impstat">Adding your wardrobe: ${S.importing.done.toLocaleString()} of ${S.importing.total.toLocaleString()} pieces…</p>` : ''}</section>
+      <div class="chips">${wx}${b.event ? `<span class="chip">${esc(b.event.title || occLabel(b.event.occasion))}</span>` : ''}</div>${S.importing ? `<p class="muted findcount" id="impstat">Adding your wardrobe: ${S.importing.done.toLocaleString()} of ${S.importing.total.toLocaleString()} pieces…</p>` : ''}</section>
     <section class="panel t-ask" aria-label="Ask your stylist"><label class="f" for="askq">What are you dressing for?</label>
-      <div class="row"><input type="text" id="askq" class="grow" maxlength="80" placeholder="e.g. brunch with the girls, it’s hot" value="${esc(t.ask)}" enterkeyhint="go"><button class="primary" data-act="todayask">Style me</button></div>
-      <div class="chips t-occ" role="group" aria-label="Or pick an occasion">${OCCASIONS.map((o) => `<button class="chip ${b.occasion === o ? 'on' : ''}" aria-pressed="${b.occasion === o}" data-act="todayocc" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div></section>
+      <div class="row"><input type="text" id="askq" class="grow" maxlength="80" placeholder="e.g. dinner out, it’s cold" value="${esc(t.ask)}" enterkeyhint="go"><button class="primary" data-act="todayask">Style me</button></div>
+      <div class="chips t-occ" role="group" aria-label="Or pick an occasion">${OCCASIONS.map((o) => `<button class="chip ${b.occasion === o ? 'on' : ''}" aria-pressed="${b.occasion === o}" data-act="todayocc" data-v="${esc(o)}">${esc(occLabel(o))}</button>`).join('')}</div></section>
     ${looks ? `<div class="t-looks">${looks}</div>` : S.items.length ? `<p class="muted">Not enough pieces for a full look yet. Add a top and a bottom, or a dress.</p>` : `<button class="primary" data-act="add">Add your first piece</button>`}
     ${looks ? '<div class="row t-more"><button class="ghost" data-act="todaymore">More looks</button></div>' : ''}
     <section class="panel t-next" aria-label="Planning ahead"><h3>Planning ahead</h3>

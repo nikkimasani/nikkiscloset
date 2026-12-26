@@ -507,7 +507,7 @@ try {
   await p11.fill('#mpass', 'letmein'); await p11.click('#aitag');
   await p11.waitForFunction(() => /Filled in/.test(document.querySelector('#aimsg').textContent));
   ok((await p11.inputValue('#name')) === 'Satin cami' && (await p11.inputValue('#season')) === 'light', 'Auto-fill sets name and warmth from the photo');
-  ok((await p11.locator('#occs [aria-pressed=true]').allInnerTexts()).sort().join() === 'Date Night,GNO', 'Auto-fill ticks the suggested occasions');
+  ok((await p11.locator('#occs [aria-pressed=true]').allInnerTexts()).sort().join() === 'Date Night,Night Out', 'Auto-fill ticks the suggested occasions');
   ok(aiCalls.length === 1 && aiCalls.every((c) => c.auth === 'Key test-key' && c.hasImage), 'auto-fill called fal with the server-side key and an image');
   await p11.click('#save'); await p11.waitForFunction(() => window.__closet.items.length === 1);
   ok(true, 'the auto-filled piece is saved');

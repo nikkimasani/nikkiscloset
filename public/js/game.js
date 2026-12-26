@@ -1,6 +1,6 @@
 // The little game around your real closet: a daily theme, an explainable outfit rating, coins, energy and mood.
 // Pure functions (no DOM) so the rules are easy to test and to read. Everything is worked out from the tags you gave your pieces.
-import { OCCASIONS, OCCASION_EMOJI, slotOf } from './data.js';
+import { OCCASIONS, OCCASION_EMOJI, occLabel, slotOf } from './data.js';
 import { outfitMeters } from './meters.js';
 import { suitsWeather } from './stylist.js';
 import { BANDS } from './weather.js';
@@ -11,8 +11,8 @@ const STAR_AT = [90, 75, 58, 40]; // score needed for 5, 4, 3, 2 stars (below th
 /** The theme for a day, from (in order) an event you added, a mood you picked, today's weather, or luck. */
 export function pickTheme({ date, events = [], mood = '', band = '', rand = Math.random }) {
   const ev = events.find((e) => e.date === date);
-  if (ev) return { source: 'event', occasion: OCCASIONS.includes(ev.occasion) ? ev.occasion : '', title: ev.title || ev.occasion, emoji: OCCASION_EMOJI[ev.occasion] || '📌', band };
-  if (mood && OCCASIONS.includes(mood)) return { source: 'mood', occasion: mood, title: mood, emoji: OCCASION_EMOJI[mood], band };
+  if (ev) return { source: 'event', occasion: OCCASIONS.includes(ev.occasion) ? ev.occasion : '', title: ev.title || occLabel(ev.occasion), emoji: OCCASION_EMOJI[ev.occasion] || '📌', band };
+  if (mood && OCCASIONS.includes(mood)) return { source: 'mood', occasion: mood, title: occLabel(mood), emoji: OCCASION_EMOJI[mood], band };
   if (band && ['cold', 'hot'].includes(band)) return { source: 'weather', occasion: '', title: band === 'cold' ? 'Bundle up' : 'Stay cool', emoji: band === 'cold' ? '🧣' : '🕶️', band };
   const occasion = OCCASIONS[Math.floor(rand() * OCCASIONS.length)];
   return { source: 'random', occasion, title: occasion, emoji: OCCASION_EMOJI[occasion], band };
@@ -32,7 +32,7 @@ export function rateOutfit({ worn, theme, band = '', counts = {} }) {
   // 1. theme (35)
   if (theme.occasion) {
     const hit = list.filter((i) => i.occasions?.includes(theme.occasion)).length;
-    parts.push({ key: 'theme', label: `Fits “${theme.title}”`, max: 35, got: Math.round((35 * hit) / list.length), note: `${hit} of ${list.length} piece${list.length === 1 ? ' is' : 's are'} tagged ${theme.occasion}` });
+    parts.push({ key: 'theme', label: `Fits “${theme.title}”`, max: 35, got: Math.round((35 * hit) / list.length), note: `${hit} of ${list.length} piece${list.length === 1 ? ' is' : 's are'} tagged ${occLabel(theme.occasion)}` });
   }
   // 2. weather (20, or 55 when the theme is the weather itself)
   const wMax = theme.occasion ? 20 : 55;
@@ -88,17 +88,17 @@ export function endDay(game) {
 /* ───────── the shop: what coins unlock ───────── */
 /** What coins unlock for 📸 Photo mode: kind 'bg' (a backdrop) or 'pose'. price 0 = free from the start. */
 export const CATALOG = [
-  { id: 'bg:blush', kind: 'bg', name: 'Blush', emoji: '🌸', price: 0 },
+  { id: 'bg:blush', kind: 'bg', name: 'Concrete', emoji: '🧱', price: 0 },
   { id: 'bg:studio', kind: 'bg', name: 'Studio', emoji: '📷', price: 0 },
   { id: 'bg:sunset', kind: 'bg', name: 'Sunset', emoji: '🌅', price: 30 },
-  { id: 'bg:garden', kind: 'bg', name: 'Garden', emoji: '🌷', price: 40 },
+  { id: 'bg:garden', kind: 'bg', name: 'Garden', emoji: '🌿', price: 40 },
   { id: 'bg:night', kind: 'bg', name: 'Night city', emoji: '🌃', price: 40 },
   { id: 'bg:confetti', kind: 'bg', name: 'Confetti', emoji: '🎉', price: 50 },
   { id: 'pose:stand', kind: 'pose', name: 'Stand', emoji: '🧍', price: 0 },
-  { id: 'pose:tilt', kind: 'pose', name: 'Chic tilt', emoji: '💁', price: 25 },
+  { id: 'pose:tilt', kind: 'pose', name: 'Lean', emoji: '🧍', price: 25 },
   { id: 'pose:walk', kind: 'pose', name: 'Walk', emoji: '🚶', price: 25 },
-  { id: 'pose:twirl', kind: 'pose', name: 'Twirl', emoji: '💃', price: 40 },
-  { id: 'pose:pop', kind: 'pose', name: 'Pop', emoji: '✨', price: 40 },
+  { id: 'pose:twirl', kind: 'pose', name: 'Turn', emoji: '🔄', price: 40 },
+  { id: 'pose:pop', kind: 'pose', name: 'Pop', emoji: '📸', price: 40 },
 ];
 export const catalogItem = (id) => CATALOG.find((c) => c.id === id) || null;
 /** Free things are always yours. */
