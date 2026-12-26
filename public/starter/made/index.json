@@ -1,5 +1,5 @@
 {
- "version": 1798159957738,
+ "version": 1798246552136,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -49938,110 +49938,246 @@
     "#77030b"
    ],
    "t": 1798159957738
+  },
+  "starter-stone-tailored-vest": {
+   "kind": "worn",
+   "box": {
+    "x": 202,
+    "y": 264,
+    "w": 478,
+    "h": 720
+   },
+   "v": 5,
+   "color": {
+    "hex": "#787776",
+    "name": "Grey"
+   },
+   "colors": [
+    "#787776"
+   ],
+   "t": 1798246015721
+  },
+  "starter-chocolate-brown-belted-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 142,
+    "y": 258,
+    "w": 610,
+    "h": 706
+   },
+   "v": 5,
+   "color": {
+    "hex": "#4b3933",
+    "name": "Charcoal"
+   },
+   "colors": [
+    "#4b3933"
+   ],
+   "t": 1798246328157
+  },
+  "starter-oatmeal-belted-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 134,
+    "y": 270,
+    "w": 636,
+    "h": 714
+   },
+   "v": 5,
+   "color": {
+    "hex": "#987959",
+    "name": "Tan"
+   },
+   "colors": [
+    "#987959",
+    "#664c34"
+   ],
+   "t": 1798246328157
+  },
+  "starter-stone-belted-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 112,
+    "y": 260,
+    "w": 656,
+    "h": 724
+   },
+   "v": 5,
+   "color": {
+    "hex": "#787878",
+    "name": "Grey"
+   },
+   "colors": [
+    "#787878",
+    "#494847"
+   ],
+   "t": 1798246132928
+  },
+  "starter-espresso-belted-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 124,
+    "y": 254,
+    "w": 648,
+    "h": 712
+   },
+   "v": 5,
+   "color": {
+    "hex": "#5a3327",
+    "name": "Brown"
+   },
+   "colors": [
+    "#5a3327"
+   ],
+   "t": 1798246154958
+  },
+  "starter-black-oversized-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 90,
+    "y": 274,
+    "w": 714,
+    "h": 746
+   },
+   "v": 5,
+   "color": {
+    "hex": "#151617",
+    "name": "Black"
+   },
+   "colors": [
+    "#151617"
+   ],
+   "t": 1798246328157
+  },
+  "starter-espresso-envelope-clutch": {
+   "kind": "photo",
+   "color": {
+    "hex": "#342929",
+    "name": "Black"
+   },
+   "colors": [
+    "#342929",
+    "#5a5456"
+   ],
+   "t": 1798246328157
+  },
+  "starter-white-oversized-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 88,
+    "y": 276,
+    "w": 726,
+    "h": 636
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f7f7f4",
+    "name": "White"
+   },
+   "colors": [
+    "#f7f7f4",
+    "#cac7c7"
+   ],
+   "t": 1798246198222
+  },
+  "starter-cream-oversized-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 86,
+    "y": 274,
+    "w": 724,
+    "h": 666
+   },
+   "v": 5,
+   "color": {
+    "hex": "#f5f3e8",
+    "name": "White"
+   },
+   "colors": [
+    "#f5f3e8",
+    "#c9c4ba"
+   ],
+   "t": 1798246220444
   }
  },
  "failed": {
   "starter-beige-structured-tote": [
    "skin-coloured areas (a person or a body form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)",
+   "colour doesn’t look straw",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-straw-sun-hat": [
-   "colour doesn’t look straw"
-  ],
-  "starter-blush-pink-shoulder-bag": [
-   "item is missing or tiny"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-top-handle-bag": [
-   "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-chocolate-brown-leather-blazer": [
    "retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))"
   ],
-  "starter-chocolate-brown-belted-blazer": [
-   "shorts or dark bits showing under the jacket"
-  ],
-  "starter-mocha-belted-blazer": [
-   "shorts or dark bits showing under the jacket"
-  ],
   "starter-burgundy-leather-blazer": [
    "shorts or dark bits showing under the jacket"
   ],
-  "starter-oatmeal-belted-blazer": [
-   "shorts or dark bits showing under the jacket"
-  ],
-  "starter-stone-belted-blazer": [
-   "shorts or dark bits showing under the jacket"
-  ],
-  "starter-espresso-belted-blazer": [
-   "shorts or dark bits showing under the jacket"
-  ],
   "starter-blush-pink-mini-bag": [
-   "skin-coloured areas (a person or a body form?)",
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-stone-mini-bag": [
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-beige-quilted-chain-bag": [
-   "skin-coloured areas (a person or a body form?)",
-   "a light piece on a form: the form could not be removed automatically"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-silver-pendant-necklace": [
    "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-silver-watch": [
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-stone-hobo-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
+   "item is missing or tiny",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+  ],
+  "starter-stone-bucket-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-stone-bucket-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
   "starter-silver-chain-belt": [
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-silver-baguette-bag": [
    "more than the item in the picture (text, a hanger or a prop?)"
-  ],
-  "starter-espresso-baguette-bag": [
-   "a white or grey body shape (a dress form?)"
   ],
   "starter-beige-wool-scarf": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-chocolate-brown-wool-scarf": [
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-stone-woven-tote": [
-   "skin-coloured areas (a person or a body form?)"
+   "item is missing or tiny",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-natural-straw-tote": [
+   "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
@@ -50053,54 +50189,58 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-blush-pink-bow-hair-clip": [
-   "item is missing or tiny",
-   "skin-coloured areas (a person or a body form?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-mocha-tailored-vest": [
-   "Cloudflare said: 3030 AiError: AiError: Your output has been flagged. Please choose another prompt / input image combination (8edd6c68-5533-46e8-94f3-4a0f2457e61e)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-silver-statement-earrings": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "a white or grey body shape (a dress form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-rose-gold-statement-earrings": [
-   "more than the item in the picture (text, a hanger or a prop?)"
-  ],
-  "starter-silver-envelope-clutch": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
+  "starter-silver-envelope-clutch": [
+   "a light piece on a white background (it can’t be cut out cleanly)"
+  ],
   "starter-silver-choker-necklace": [
-   "item is missing or tiny",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-chocolate-brown-tailored-vest": [
-   "bare arms drawn in"
-  ],
-  "starter-oatmeal-tailored-vest": [
-   "bare arms drawn in"
-  ],
-  "starter-olive-tailored-vest": [
-   "dark shadow patches at the hem"
-  ],
-  "starter-stone-tailored-vest": [
-   "dark shadow strips along both edges"
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-ivory-bow-hair-clip": [
-   "grey backdrop around the bow"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-chocolate-brown-bow-hair-clip": [
-   "garbled bow with holes"
-  ],
-  "starter-silver-huggie-earrings": [
-   "grey display stands left under the hoops"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-rose-gold-huggie-earrings": [
-   "garbled, no earrings"
+   "a white or grey body shape (a dress form?)"
   ],
-  "starter-gold-envelope-clutch": [
-   "garbled smear"
+  "starter-rose-gold-choker-necklace": [
+   "item is missing or tiny"
+  ],
+  "starter-stone-envelope-clutch": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
+  ],
+  "starter-tan-camera-bag": [
+   "skin-coloured areas (a person or a body form?)",
+   "colour doesn’t look tan"
+  ],
+  "starter-rose-gold-cuff-bracelet": [
+   "a white or grey body shape (a dress form?)"
+  ],
+  "starter-chocolate-brown-camera-bag": [
+   "colour doesn’t look chocolate brown"
+  ],
+  "starter-gold-layered-necklaces": [
+   "chains faint and broken"
+  ],
+  "starter-silver-layered-necklaces": [
+   "a single blob pendant with a grey shadow, not layered chains"
+  ],
+  "starter-rose-gold-layered-necklaces": [
+   "white backdrop between the chains; chains break apart when it is removed"
   ]
  },
  "blocked": {
@@ -51066,6 +51206,33 @@
   ],
   "starter-chocolate-brown-envelope-clutch": [
    "garbled body with holes"
+  ],
+  "starter-chocolate-brown-tailored-vest": [
+   "bare arms and shoulders drawn in"
+  ],
+  "starter-oatmeal-tailored-vest": [
+   "bare arms drawn in"
+  ],
+  "starter-olive-tailored-vest": [
+   "dark wedge and ragged edge at the hem"
+  ],
+  "starter-mocha-tailored-vest": [
+   "dark shadow patches on the edge and hem"
+  ],
+  "starter-mocha-belted-blazer": [
+   "garbled, torn-looking shape"
+  ],
+  "starter-blush-pink-shoulder-bag": [
+   "garbled pale blob, no bag"
+  ],
+  "starter-espresso-baguette-bag": [
+   "green holes in the body"
+  ],
+  "starter-silver-huggie-earrings": [
+   "grey display stands left under the hoops"
+  ],
+  "starter-gold-envelope-clutch": [
+   "garbled frame, no clutch"
   ]
  }
 }
