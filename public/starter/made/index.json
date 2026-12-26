@@ -1,5 +1,5 @@
 {
- "version": 1798246552136,
+ "version": 1798267139169,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50098,23 +50098,40 @@
     "#c9c4ba"
    ],
    "t": 1798246220444
+  },
+  "starter-beige-oversized-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 86,
+    "y": 260,
+    "w": 732,
+    "h": 784
+   },
+   "v": 5,
+   "color": {
+    "hex": "#ead5c7",
+    "name": "Blush"
+   },
+   "colors": [
+    "#ead5c7",
+    "#b6988a"
+   ],
+   "t": 1798267105574
   }
  },
  "failed": {
   "starter-beige-structured-tote": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
-   "colour doesn’t look straw",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-straw-sun-hat": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-top-handle-bag": [
@@ -50140,8 +50157,7 @@
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-silver-pendant-necklace": [
-   "item is missing or tiny",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "item is missing or tiny"
   ],
   "starter-silver-watch": [
    "more than the item in the picture (text, a hanger or a prop?)",
@@ -50241,6 +50257,9 @@
   ],
   "starter-rose-gold-layered-necklaces": [
    "white backdrop between the chains; chains break apart when it is removed"
+  ],
+  "starter-camel-oversized-cardigan": [
+   "the piece barely shows (it may not have dressed her)"
   ]
  },
  "blocked": {

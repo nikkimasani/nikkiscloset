@@ -1,15 +1,15 @@
-19 made this run · 2707 of 3152 in the wardrobe · 35 failed · stopped: today's share of the free Cloudflare allowance is used (8965 of 9000 neurons; the rest is kept for the app) (the next run carries on)
-starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
+1 made this run · 2696 of 3152 in the wardrobe · 39 failed · stopped: today's share of the free Cloudflare allowance is used (8928 of 9000 neurons; the rest is kept for the app) (the next run carries on)
+starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-tan-check-tote: skin-coloured areas (a person or a body form?)
-starter-woven-straw-tote: colour doesn’t look straw; a light piece on a white background (it can’t be cut out cleanly)
-starter-straw-sun-hat: more than the item in the picture (text, a hanger or a prop?); a light piece on a white background (it can’t be cut out cleanly)
+starter-woven-straw-tote: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-straw-sun-hat: a light piece on a white background (it can’t be cut out cleanly)
 starter-blush-pink-top-handle-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-chocolate-brown-leather-blazer: retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))
 starter-burgundy-leather-blazer: shorts or dark bits showing under the jacket
 starter-blush-pink-mini-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-stone-mini-bag: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?)
 starter-beige-quilted-chain-bag: more than the item in the picture (text, a hanger or a prop?)
-starter-silver-pendant-necklace: item is missing or tiny; a light piece on a white background (it can’t be cut out cleanly)
+starter-silver-pendant-necklace: item is missing or tiny
 starter-silver-watch: more than the item in the picture (text, a hanger or a prop?); a white or grey body shape (a dress form?)
 starter-stone-hobo-bag: item is missing or tiny; a white patch at the top or bottom edge (a form’s neck or stand?)
 starter-stone-bucket-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
@@ -34,3 +34,7 @@ starter-stone-envelope-clutch: a white patch at the top or bottom edge (a form�
 starter-tan-camera-bag: skin-coloured areas (a person or a body form?); colour doesn’t look tan
 starter-rose-gold-cuff-bracelet: a white or grey body shape (a dress form?)
 starter-chocolate-brown-camera-bag: colour doesn’t look chocolate brown
+starter-gold-layered-necklaces: chains faint and broken
+starter-silver-layered-necklaces: a single blob pendant with a grey shadow, not layered chains
+starter-rose-gold-layered-necklaces: white backdrop between the chains; chains break apart when it is removed
+starter-camel-oversized-cardigan: the piece barely shows (it may not have dressed her)
