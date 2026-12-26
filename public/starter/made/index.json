@@ -1,5 +1,5 @@
 {
- "version": 1798246328157,
+ "version": 1798246552136,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50080,17 +50080,6 @@
    ],
    "t": 1798246198222
   },
-  "starter-rose-gold-layered-necklaces": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fdfdfc",
-    "name": "White"
-   },
-   "colors": [
-    "#fdfdfc"
-   ],
-   "t": 1798246213161
-  },
   "starter-cream-oversized-cardigan": {
    "kind": "worn",
    "box": {
@@ -50249,6 +50238,9 @@
   ],
   "starter-silver-layered-necklaces": [
    "a single blob pendant with a grey shadow, not layered chains"
+  ],
+  "starter-rose-gold-layered-necklaces": [
+   "white backdrop between the chains; chains break apart when it is removed"
   ]
  },
  "blocked": {
