@@ -105,7 +105,11 @@ export function goesWith(a, b) {
 
 /** The closest kinds of occasion, for a slot with nothing tagged for the one she picked (joggers for the gym, if she has no gym tops: a casual tee). */
 const NEAR_OCC = { Workout: ['Lounge', 'Casual Outing'], Lounge: ['Casual Outing'], GNO: ['Date Night', 'Dinner'], Dinner: ['Date Night', 'Brunch'], Travel: ['Casual Outing', 'Lounge'], Brunch: ['Casual Outing'], 'Date Night': ['Dinner', 'GNO'], 'Formal / Event': ['Date Night'], 'Work / Office': [], 'Casual Outing': ['Brunch'] };
+/** Clothes she can wear today: not in the laundry. */
+export const clean = (items) => (items.some((i) => i.laundry) ? items.filter((i) => !i.laundry) : items);
+
 export function styleMe(items, occasion, wearCounts = {}, weather = {}) {
+  items = clean(items);
   const { band, rain = 0, avoid = new Set(), boost = {} } = weather;
   const pool = (slot) => {
     const all = items.filter((i) => slotOf(i.type) === slot);
@@ -188,6 +192,7 @@ export function dailyLooks(items, { occasion = '', wearCounts = {}, band, rain =
 
 /** Swap one piece of a look for another that suits the same slot (never the same piece). */
 export function swapPiece(items, look, slot, { occasion = '', wearCounts = {}, band, prefs = {} } = {}) {
+  items = clean(items);
   const cur = look[slot]?.id, boost = prefBoost(prefs);
   const pool = items.filter((i) => slotOf(i.type) === slot && i.id !== cur);
   const fit = pool.filter((i) => !occasion || i.occasions?.includes(occasion));
@@ -297,6 +302,7 @@ export function tuckFor(look, piece = null) {
  * shown: { pinId: days since she last saw it } and seenItems (pieces in looks she saw lately), so each day brings different pins and pieces.
  */
 export function pinLooks(items, pins, { occasion = '', wearCounts = {}, band, rain = 0, prefs = {}, recent = new Set(), shown = {}, seenItems = new Set(), n = 3, random = Math.random } = {}) {
+  items = clean(items);
   const boost = prefBoost(prefs), bySlot = {};
   for (const i of items) (bySlot[slotOf(i.type)] ||= []).push(i);
   const fits = (item, slot) => {
