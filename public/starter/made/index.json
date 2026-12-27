@@ -1,5 +1,5 @@
 {
- "version": 1798332712150,
+ "version": 1798332832136,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50116,57 +50116,7 @@
     "#ead5c7",
     "#b6988a"
    ],
-   "t": 1798267105574
-  },
-  "starter-camel-oversized-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 176,
-    "y": 368,
-    "w": 558,
-    "h": 606
-   },
-   "v": 5,
-   "color": {
-    "hex": "#272828",
-    "name": "Black"
-   },
-   "colors": [
-    "#272828",
-    "#565858"
-   ],
-   "t": 1798332409179
-  },
-  "starter-chocolate-brown-oversized-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 108,
-    "y": 258,
-    "w": 680,
-    "h": 784
-   },
-   "v": 5,
-   "color": {
-    "hex": "#351c15",
-    "name": "Black"
-   },
-   "colors": [
-    "#351c15"
-   ],
-   "t": 1798332443136
-  },
-  "starter-silver-watch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#77767b",
-    "name": "Grey"
-   },
-   "colors": [
-    "#77767b",
-    "#020201",
-    "#474748"
-   ],
-   "t": 1798332460545
+   "t": 1798332832136
   },
   "starter-grey-oversized-cardigan": {
    "kind": "worn",
@@ -50185,7 +50135,7 @@
     "#84868b",
     "#5a5d63"
    ],
-   "t": 1798332468371
+   "t": 1798332832136
   },
   "starter-navy-oversized-cardigan": {
    "kind": "worn",
@@ -50207,20 +50157,6 @@
    ],
    "t": 1798332495830
   },
-  "starter-ivory-bow-hair-clip": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f8f6f5",
-    "name": "White"
-   },
-   "colors": [
-    "#f8f6f5",
-    "#a4a5ab",
-    "#595757",
-    "#e6dbba"
-   ],
-   "t": 1798332519311
-  },
   "starter-olive-oversized-cardigan": {
    "kind": "worn",
    "box": {
@@ -50240,30 +50176,6 @@
     "#060702"
    ],
    "t": 1798332521240
-  },
-  "starter-chocolate-brown-bow-hair-clip": {
-   "kind": "photo",
-   "color": {
-    "hex": "#280801",
-    "name": "Black"
-   },
-   "colors": [
-    "#280801",
-    "#552518",
-    "#a69993"
-   ],
-   "t": 1798332540108
-  },
-  "starter-blush-pink-bow-hair-clip": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e9d6d8",
-    "name": "Blush"
-   },
-   "colors": [
-    "#e9d6d8"
-   ],
-   "t": 1798332545376
   },
   "starter-rose-gold-huggie-earrings": {
    "kind": "photo",
@@ -50297,64 +50209,6 @@
    ],
    "t": 1798332597510
   },
-  "starter-silver-envelope-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#b6b8b8",
-    "name": "Silver"
-   },
-   "colors": [
-    "#b6b8b8",
-    "#e8e8e7",
-    "#888988"
-   ],
-   "t": 1798332608473
-  },
-  "starter-rose-gold-statement-earrings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#cdc1ba",
-    "name": "Silver"
-   },
-   "colors": [
-    "#cdc1ba",
-    "#fdfcfb"
-   ],
-   "t": 1798332613789
-  },
-  "starter-oatmeal-oversized-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 128,
-    "y": 276,
-    "w": 644,
-    "h": 766
-   },
-   "v": 5,
-   "color": {
-    "hex": "#e9d9c5",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e9d9c5",
-    "#baa38b",
-    "#866c55",
-    "#eaab85"
-   ],
-   "t": 1798332620802
-  },
-  "starter-gold-layered-necklaces": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f5ecd8",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f5ecd8",
-    "#c6bca7"
-   ],
-   "t": 1798332641791
-  },
   "starter-stone-oversized-cardigan": {
    "kind": "worn",
    "box": {
@@ -50386,21 +50240,7 @@
     "#190704",
     "#776767"
    ],
-   "t": 1798332649875
-  },
-  "starter-cream-camera-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e6dbca",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e6dbca",
-    "#858483",
-    "#595755",
-    "#b9ab9a"
-   ],
-   "t": 1798332658319
+   "t": 1798332832136
   },
   "starter-espresso-oversized-cardigan": {
    "kind": "worn",
@@ -50420,34 +50260,6 @@
     "#080301"
    ],
    "t": 1798332671504
-  },
-  "starter-espresso-camera-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#251c1a",
-    "name": "Black"
-   },
-   "colors": [
-    "#251c1a",
-    "#564948",
-    "#8a8688"
-   ],
-   "t": 1798332678510
-  },
-  "starter-stone-camera-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#393435",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#393435",
-    "#150c07",
-    "#f7e9d4",
-    "#968b89",
-    "#665856"
-   ],
-   "t": 1798332690556
   }
  },
  "failed": {
@@ -50575,6 +50387,24 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
+  ],
+  "starter-camel-oversized-cardigan": [
+   "garbled, torn-looking shape"
+  ],
+  "starter-chocolate-brown-oversized-cardigan": [
+   "skin showing at the neckline"
+  ],
+  "starter-oatmeal-oversized-cardigan": [
+   "skin at the neckline and hands below the cuffs"
+  ],
+  "starter-cream-camera-bag": [
+   "grey backdrop and green holes"
+  ],
+  "starter-espresso-camera-bag": [
+   "green hole through the front"
+  ],
+  "starter-stone-camera-bag": [
+   "only the outline, no bag body"
   ]
  },
  "blocked": {
@@ -51567,6 +51397,27 @@
   ],
   "starter-gold-envelope-clutch": [
    "garbled frame, no clutch"
+  ],
+  "starter-silver-watch": [
+   "grey backdrop around the watch"
+  ],
+  "starter-ivory-bow-hair-clip": [
+   "grey backdrop around the bow"
+  ],
+  "starter-chocolate-brown-bow-hair-clip": [
+   "garbled bow"
+  ],
+  "starter-blush-pink-bow-hair-clip": [
+   "garbled bow with holes"
+  ],
+  "starter-rose-gold-statement-earrings": [
+   "a single pale blob, no earrings"
+  ],
+  "starter-gold-layered-necklaces": [
+   "chains faint and broken"
+  ],
+  "starter-silver-envelope-clutch": [
+   "grey backdrop under the clutch"
   ]
  }
 }
