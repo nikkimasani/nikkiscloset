@@ -38,7 +38,7 @@ const mock = createServer((req, res) => {
     });
   } else if (req.url.endsWith('/status')) { polls[req.url] = (polls[req.url] || 0) + 1; send({ status: polls[req.url] < 2 ? 'IN_PROGRESS' : 'COMPLETED' }); }
   else if (req.url.startsWith('/fal-ai/fashn/requests/')) send({ images: [{ url: `${base}/media/out.png`, content_type: 'image/png' }] });
-  else if (req.method === 'POST' && (req.url === '/fal-ai/sam2/image' || req.url === '/fal-ai/any-llm/vision')) {
+  else if (req.method === 'POST' && (req.url === '/fal-ai/sam2/image' || req.url === '/openrouter/router/vision')) {
     let b = ''; req.on('data', (d) => (b += d)).on('end', () => {
       const body = JSON.parse(b); aiCalls.push({ path: req.url, auth: req.headers.authorization, hasImage: !!(body.image_url || body.image_urls?.[0])?.startsWith?.('data:image') || !!body.image_urls?.[0]?.startsWith('data:image') });
       if (req.url.includes('sam2')) send(body.prompts?.some((q) => q.label === 1) && body.apply_mask === false ? { image: { url: `${base}/media/mask.png` } } : { detail: 'bad prompts' }, body.prompts ? 200 : 422);
@@ -63,6 +63,7 @@ const mock = createServer((req, res) => {
   else if (req.method === 'POST' && req.url === '/client/v4/accounts/0123456789abcdef0123456789abcdef/ai/run/@cf/google/gemma-4-26b-a4b-it') { // the AI look
     let b = ''; req.on('data', (d) => (b += d)).on('end', () => {
       const body = JSON.parse(b), parts = body.messages?.[0]?.content || [], img = parts.find((p) => p.type === 'image_url')?.image_url?.url, text = parts.find((p) => p.type === 'text')?.text || '';
+      if (/wardrobe assistant/.test(text)) { (cf.tags ||= []).push({ auth: req.headers.authorization, img: /^data:image\/jpeg;base64,/.test(img || '') }); return send({ success: true, result: { response: 'Here you go: {"name":"Satin cami","type":"tanks","season":"light","occasions":["GNO","Date Night"],"brand":""}', usage: { prompt_tokens: 1100, completion_tokens: 40 } } }); }
       if (/List the clothing pieces/.test(text)) { cf.describes = (cf.describes || 0) + 1; return send({ success: true, result: { response: '{"pieces": [{"name": "Camel wrap coat", "type": "outerwear", "colors": ["camel"], "detail": "belted wool wrap coat, knee length"}, {"name": "Black wide-leg trousers", "type": "bottoms", "colors": ["black"], "detail": "high-waisted wide-leg trousers"}, {"name": "Gold hoops", "type": "jewelry", "colors": ["gold"]}]}', usage: { prompt_tokens: 1200, completion_tokens: 80 } } }); } // (an inspo picture's pieces; the hoops aren't a kind it can make, so they're dropped)
       const it = SITEMS.find((i) => text.includes(`"${i.name}"`)); cf.looks.push({ auth: req.headers.authorization, id: it?.id, img: /^data:image\/jpeg;base64,/.test(img || ''), thinking: body.chat_template_kwargs?.enable_thinking });
       const form = it?.id === 'starter-cream-baguette-bag' && cf.looks.filter((l) => l.id === it.id).length === 1; // its first picture is on a white dress form
@@ -503,12 +504,12 @@ try {
   await p11.click('header [data-act=add]'); await p11.setInputFiles('#file', join(out, 'photo.jpg')); await throughEditor(p11);
   await p11.fill('#mpass', 'wrong'); await p11.click('#aitag');
   await p11.waitForFunction(() => /Wrong passcode/.test(document.querySelector('#aimsg').textContent));
-  ok(aiCalls.length === 0, 'a wrong passcode never reaches fal');
+  ok(aiCalls.length === 0 && !cf.tags, 'a wrong passcode never reaches the AI');
   await p11.fill('#mpass', 'letmein'); await p11.click('#aitag');
   await p11.waitForFunction(() => /Filled in/.test(document.querySelector('#aimsg').textContent));
   ok((await p11.inputValue('#name')) === 'Satin cami' && (await p11.inputValue('#season')) === 'light', 'Auto-fill sets name and warmth from the photo');
   ok((await p11.locator('#occs [aria-pressed=true]').allInnerTexts()).sort().join() === 'Date Night,GNO', 'Auto-fill ticks the suggested occasions');
-  ok(aiCalls.length === 1 && aiCalls.every((c) => c.auth === 'Key test-key' && c.hasImage), 'auto-fill called fal with the server-side key and an image');
+  ok(aiCalls.length === 0 && cf.tags?.length === 1 && cf.tags[0].auth?.startsWith('Bearer ') && cf.tags[0].img, 'auto-fill used the free Cloudflare model with an image, and never fal');
   await p11.click('#save'); await p11.waitForFunction(() => window.__closet.items.length === 1);
   ok(true, 'the auto-filled piece is saved');
   await p11.click('[data-view=inspo]'); await p11.locator('summary:has-text("Fetch the picture")').click();
@@ -813,7 +814,7 @@ try {
     ok(cf.tries['starter-cream-crochet-cami'] === 2 && await pS.locator('.startertile.ready[data-id=starter-cream-crochet-cami]').count() === 1, 'a drawing where she isn’t wearing the piece is remade automatically, and the remake is Ready');
     ok(cf.tries['starter-navy-halter-top'] === 3 && /Needs review\s+\S/.test(await pS.locator('.startertile[data-id=starter-navy-halter-top]').innerText()), 'after 2 automatic remakes a piece that still can’t be found is shown as Needs review, with the reason');
     ok(await pS.evaluate(() => window.__closet.items.length) === 0, 'nothing is added before you approve');
-    const spent = () => cf.wears.length * 57.5 + cf.calls.length * 57.6 + cf.looks.length * 10.7 + (cf.describes || 0) * 13.1; // (13.1: an inspo picture looked at by the AI)
+    const spent = () => cf.wears.length * 57.5 + cf.calls.length * 57.6 + cf.looks.length * 10.7 + (cf.describes || 0) * 13.1 + (cf.tags?.length || 0) * 11.1; // (13.1: an inspo picture looked at by the AI)
     const neuronsShown = async () => { for (let t = 0; t < 50; t++) { if (new RegExp(`Neurons used today: ${Math.round(spent()).toLocaleString('en-US')} of 10,000`).test(await pS.locator('.sheet').innerText())) return true; await pS.waitForTimeout(100); } return false; }; // (the last call's count can land a moment after the tiles)
     ok(await neuronsShown(), `neurons used today are tracked (${Math.round(spent())})`);
     const srcs = await pS.locator('.startertile img').evaluateAll((im) => im.map((i) => i.src));

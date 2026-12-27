@@ -100,7 +100,7 @@ The fal request/response fields were written from fal's public docs and tested a
 ## AI helpers (fal.ai, same key + passcode)
 Besides photoreal try-on, three more passcode-protected endpoints use your fal credits (all fail closed without `FAL_KEY` + `APP_PASSCODE`):
 - **Tap-to-select** (`/api/segment`) – SAM 2 point prompts (➕ = label 1, ➖ = label 0) from the Select step; the mask comes back and is applied on the phone.
-- **Auto-fill details** (`/api/tag`) – reads the photo and fills in name, type, warmth and occasions for you to check. Model: `fal-ai/any-llm/vision` (`FAL_VISION_MODEL`, `FAL_VISION_LLM`).
+- **Auto-fill details** (`/api/tag`) – reads the photo and fills in name, type, warmth and occasions for you to check. Uses the free Gemma 4 model on Cloudflare (`CF_ACCOUNT_ID`, `CF_API_TOKEN`); without those it uses fal's `openrouter/router/vision` (`FAL_VISION_MODEL`, `FAL_VISION_LLM`).
 - **Pinterest import** (`/api/pin`) – paste a pin link on the Inspo tab; the server fetches the picture (Pinterest hosts only, redirects re-checked). If Pinterest blocks it, upload the picture instead.
 As with try-on, the fal request/response fields come from fal's public docs and are tested against a mock, not the live API; fal's own error text is shown if a field name is off.
 
