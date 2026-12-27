@@ -93,7 +93,7 @@ export function renderToday(c) {
     <section class="panel t-ask" aria-label="Ask your stylist"><label class="f" for="askq">What are you dressing for?</label>
       <div class="row"><input type="text" id="askq" class="grow" maxlength="80" placeholder="e.g. brunch with the girls, it’s hot" value="${esc(t.ask)}" enterkeyhint="go"><button class="primary" data-act="todayask">Style me</button></div>
       <div class="chips t-occ" role="group" aria-label="Or pick an occasion">${OCCASIONS.map((o) => `<button class="chip ${b.occasion === o ? 'on' : ''}" aria-pressed="${b.occasion === o}" data-act="todayocc" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div></section>
-    ${looks ? `<div class="t-looks">${looks}</div>` : S.items.length ? `<p class="muted">Not enough pieces for a full look yet. Add a top and a bottom, or a dress.</p>` : `<button class="primary" data-act="add">Add your first piece</button>`}
+    ${looks ? `<div class="t-looks">${looks}</div>` : S.items.length ? `<p class="muted">Not enough pieces for a full look yet. Add a top and a bottom, or a dress.</p>` : (c.starterAsk?.() || (S.importing ? '' : '<button class="primary" data-act="add">Add your first piece</button>'))}
     ${looks ? '<div class="row t-more"><button class="ghost" data-act="todaymore">More looks</button></div>' : ''}
     <section class="panel t-next" aria-label="Planning ahead"><h3>Planning ahead</h3>
       <div class="row"><button class="ghost" data-act="todayplan" data-v="week">My week</button><button class="ghost" data-act="todayplan" data-v="pack">Pack a trip</button><button class="ghost" data-act="todayplan" data-v="event">Add event</button></div></section>

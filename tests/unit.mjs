@@ -991,3 +991,13 @@ test('pin stand-ins: a halter bodysuit for a halter one (not long-sleeve), point
   const tan = { name: 'Tan heeled sandals', type: 'shoes', colors: ['tan'], detail: 'strappy, block heel' }, near = { hex: '#c08a6a' };
   assert.ok(recipeScore({ ...it('tan-strappy-heeled-sandals', 'Tan strappy heeled sandals', 'shoes'), color: near }, tan) > recipeScore({ ...it('blush-pink-strappy-heeled-sandals', 'Blush pink strappy heeled sandals', 'shoes'), color: near }, tan), 'the name says tan');
 });
+
+test('pieces in the laundry are never picked for a look', async () => {
+  const { styleMe, dailyLooks, swapPiece } = await import('../public/js/stylist.js');
+  const mk = (id, type, laundry) => ({ id, type, laundry, occasions: ['Casual'], color: { hex: '#222222', name: 'black' }, colors: [] });
+  const items = [mk('t1', 'tops', true), mk('t2', 'tops'), mk('b1', 'bottoms'), mk('b2', 'bottoms', true)];
+  for (let n = 0; n < 25; n++) { const o = styleMe(items, ''); assert.equal(o.top?.id, 't2'); assert.equal(o.bottom?.id, 'b1'); }
+  assert.ok(dailyLooks(items).every((o) => Object.values(o).every((i) => !i.laundry)));
+  const look = { top: items[1], bottom: items[2] };
+  assert.equal(swapPiece(items, look, 'top').top.id, 't2');
+});

@@ -151,14 +151,28 @@ function composeWorker() {
   return (id, url, box, size) => dead ? Promise.reject(new Error('worker failed')) : new Promise((ok, no) => { waiting.set(id, [ok, no]); w.postMessage({ id, url: new URL(url, location.href).href, box, size }); setTimeout(() => waiting.has(id) && fail(), 30000); });
 }
 
+const STARTER_COUNT = '2,695';
 let importRunning = null, indexTries = 0;
 /** Add the preloaded wardrobe (one run at a time; the list tried again shortly when it couldn't be fetched). */
 function importPreloaded() {
   if (!importRunning) importRunning = addPreloaded().then((got) => { importRunning = null; if (got === 'noindex' && ++indexTries < 4) setTimeout(importPreloaded, 4000 * indexTries); }, () => { importRunning = null; });
   return importRunning;
 }
+/** A new closet asks first: nothing downloads until she picks a set. Closets that already have starter pieces carry on as before. */
+const starterChoice = () => store.get('starterset', '') || (store.get('preloaded', '') || S.items.length ? 'all' : '');
+const SMALL_SET = 160;
+/** An even spread across the kinds of clothes, so a small set still makes whole looks. */
+function spread(list, n, typeOf) {
+  const by = new Map(); for (const x of list) { const t = typeOf(x); (by.get(t) || by.set(t, []).get(t)).push(x); }
+  const out = [], rows = [...by.values()].map((l) => { const step = Math.max(1, l.length / Math.ceil(n / by.size)); return l.filter((_, i) => Math.floor(i / step) !== Math.floor((i - 1) / step)); });
+  for (let i = 0; out.length < n && rows.some((r) => r[i]); i++) for (const r of rows) if (r[i] && out.length < n) out.push(r[i]);
+  return out;
+}
+const starterAsk = () => (starterChoice() || S.importing ? '' : `<section class="panel start-ask" aria-label="Fill your closet"><h3>How do you want to start?</h3>
+  <p class="muted">Add your own clothes, or begin with ready-made pieces to play with. You can remove them any time.</p>
+  <div class="start-opts"><button class="primary" data-act="add">Add my own clothes</button><button class="ghost" data-act="starterset" data-v="small">Start with ${SMALL_SET} pieces <small>about 6 MB</small></button><button class="ghost" data-act="starterset" data-v="all">Get all ${STARTER_COUNT} <small>about 106 MB, best on Wi-Fi</small></button></div></section>`);
 async function addPreloaded() {
-  if (store.get('hidestarter', '') === '1') return;
+  if (store.get('hidestarter', '') === '1' || !starterChoice()) return;
   if (!store.get('restore_x_v1', '')) { store.set('starter_removed', '[]'); store.set('preloaded', ''); store.set('restore_x_v1', '1'); } // (the ✕ briefly deleted pieces instead of taking them off: bring them back once)
   let idx; try { const r = await fetch('/starter/made/index.json', { cache: 'no-cache' }); if (!r.ok) return 'noindex'; idx = await r.json(); } catch { return 'noindex'; }
   if (!idx?.pieces) return;
@@ -186,7 +200,8 @@ async function addPreloaded() {
   const byId = new Map(S.items.map((i) => [i.id, i])), bySid = new Map(); for (const i of S.items) if (i.starterId) (bySid.get(i.starterId) || bySid.set(i.starterId, []).get(i.starterId)).push(i);
   const needed = ([sid, p]) => { const it = catalogue.get(sid); if (!it || removed.has(sid)) return false; const mine = byId.get(`pre-${sid}`), same = bySid.get(sid) || [];
     return !(mine ? !starter.isStarter(mine) || ((mine.preloadT || 0) === (p.t || 0) && !repair.has(mine.id)) : same.some((i) => i.worn || i.wornLazy || p.kind !== 'worn' || !starter.isStarter(i))); }; // (not already here as it is, nor one you own)
-  const todo = Object.entries(idx.pieces).filter(needed);
+  let todo = Object.entries(idx.pieces).filter(needed);
+  if (starterChoice() === 'small') { const all = Object.entries(idx.pieces), pick = new Set(spread(all, SMALL_SET, ([sid]) => catalogue.get(sid)?.type).map(([sid]) => sid)); todo = todo.filter(([sid]) => pick.has(sid)); }
   // a long import (a new phone or browser has the whole wardrobe to add) shows its progress and the pieces as they arrive, a page at a time
   S.importing = todo.length > 20 ? { done: 0, total: todo.length } : null; let failed = 0, drawnAt = performance.now();
   if (S.importing && $('#modal').hidden && ['today', 'closet', 'tryon'].includes(S.view)) render(); // (the progress line shows from the start, whichever page is open)
@@ -411,7 +426,7 @@ const RAIL_MAX = 24, GRID_PAGE = 60; // (a rail shows its first pieces and a See
 function renderCloset() {
   const { type, occ, q, color = 'all' } = S.filter;
   const words = q.toLowerCase().split(/\s+/).filter(Boolean);
-  const shown = S.items.filter((i) => (type === 'all' || i.type === type) && (occ === 'all' || i.occasions.includes(occ)) && (color === 'all' || i.color?.name === color)
+  const shown = S.items.filter((i) => (type === 'all' || i.type === type) && (occ === 'all' || i.occasions.includes(occ)) && (color === 'all' || i.color?.name === color) && (!S.filter.wash || i.laundry)
     && words.every((w) => `${i.name} ${i.brand || ''} ${i.color?.name || ''} ${(i.tags?.colors || []).join(' ')} ${TYPES[i.type]?.label || ''} ${(i.occasions || []).join(' ')}`.toLowerCase().includes(w)));
   const g = S.closetGrid && TYPES[S.closetGrid] ? S.closetGrid : null; // one kind of piece as a grid filling the page
   const rails = g ? (() => { const list = shown.filter((i) => i.type === g); return `<section class="rail cgrid-page" aria-label="${TYPES[g].label}"><div class="rail-h"><button class="ghost sm" data-act="cgridclose" aria-label="Back to all pieces">‹ All pieces</button><h3><span aria-hidden="true">${TYPES[g].emoji}</span> ${TYPES[g].label} <small>${list.length}</small></h3></div>
@@ -436,6 +451,7 @@ function renderCloset() {
       <div class="chips findrow" role="group" aria-label="Style">${chip('foccas', 'all', occ, 'Any style')}${OCCASIONS.map((o) => chip('foccas', o, occ, `<span aria-hidden="true">${OCCASION_EMOJI[o]}</span> ${o}`)).join('')}</div>
       </div>
       <p class="muted findcount" role="status">${shown.length} of ${S.items.length} pieces${S.picking ? ' · tap pieces, then Try on' : ''}</p>${S.importing ? `<p class="muted findcount" id="impstat">${importText()}</p>` : ''}
+      ${(() => { const n = S.items.filter((i) => i.laundry).length; return n ? `<div class="chips findrow"><button class="chip ${S.filter.wash ? 'on' : ''}" aria-pressed="${!!S.filter.wash}" data-act="laundryview">In the laundry (${n})</button><button class="chip" data-act="laundrydone">Laundry’s done</button></div>` : ''; })()}
     </section>
     ${rails || emptyCloset()}
     ${S.picking ? pickBar() : ''}
@@ -460,9 +476,8 @@ const pickBar = () => `<div class="pickbar" role="region" aria-label="Chosen pie
 function emptyCloset() {
   if (S.items.length) return `<div class="empty"><h2>Nothing here</h2><p class="muted">No pieces match those filters.</p></div>`;
   return `<div class="empty"><h2 class="view-title">Your wardrobe is empty ✨</h2>
-    <p class="muted">Snap a photo of each piece (flat on a bed or hanging on a plain wall works best) and add it.</p>
-    <div class="row" style="justify-content:center;margin-top:14px">
-      <button class="primary" data-act="add">+ Add your first piece</button></div></div>`;
+    <p class="muted">Snap a photo of each piece. Flat on a bed or hanging on a plain wall works best.</p>
+    ${starterAsk() ? '' : '<div class="row" style="justify-content:center;margin-top:14px"><button class="primary" data-act="add">Add your first piece</button></div>'}</div>${starterAsk()}`;
 }
 
 function pieceCard(i) {
@@ -472,7 +487,7 @@ function pieceCard(i) {
     ${S.picking ? `<span class="pickmark" aria-hidden="true">${picked ? '✓' : ''}</span>` : `<button class="edit" data-act="edit" data-id="${i.id}" aria-label="Edit ${esc(i.name)}"><span aria-hidden="true">✎</span></button><button class="del" data-act="delpiece" data-id="${i.id}" aria-label="Delete ${esc(i.name)} from your wardrobe"><span aria-hidden="true">×</span></button>`}
     <button class="img" data-act="${S.picking ? 'pick' : 'tryit'}" data-id="${i.id}" ${S.picking ? `aria-pressed="${picked}" aria-label="Choose ${esc(i.name)}"` : `aria-label="Try on ${esc(i.name)}"`}><img src="${url(i.id)}" alt="" loading="lazy" decoding="async"></button>
     <div class="name">${esc(i.name)}</div>
-    <div class="meta"><span class="dot" style="background:${i.color?.hex}"></span>${esc(i.color?.name || '')} · worn ${worn}×</div>
+    <div class="meta"><span class="dot" style="background:${i.color?.hex}"></span>${esc(i.color?.name || '')} · ${i.laundry ? '<b>in the laundry</b>' : `worn ${worn}×`}</div>
     ${i.price > 0 ? `<div class="meta price">${worn ? `$${(i.price / worn).toFixed(2)}/wear` : `$${i.price.toFixed(2)} · not worn yet`}</div>` : ''}</article>`;
 }
 
@@ -534,7 +549,7 @@ function openItemModal(existing, preset = {}) {
       <label class="f" for="color">Main colour ${d.color ? `— ${esc(d.color.name)}` : ''}</label>
       <div class="cswatches" role="group" aria-label="Colours found in the photo">${d.palette.map((c) => `<button type="button" class="cswatch ${d.color?.hex === c.hex ? 'on' : ''}" data-hex="${c.hex}" style="background:${c.hex}" aria-label="${esc(colorName(c.hex))}" aria-pressed="${d.color?.hex === c.hex}"></button>`).join('')}<input type="color" id="color" value="${d.color?.hex || '#888888'}" aria-label="Pick any colour" style="width:44px;height:34px;padding:0;border:0;background:none"></div>
       <div class="row" style="margin-top:18px;justify-content:space-between">
-        <span class="row">${existing ? `<button class="ghost danger" id="rm">${starter.isStarter(existing) ? 'Remove' : 'Delete'}</button>` : ''}${starter.isStarter(existing) ? '<button class="ghost" id="ownit">✓ I own this</button>' : ''}</span>
+        <span class="row">${existing ? `<button class="ghost danger" id="rm">${starter.isStarter(existing) ? 'Remove' : 'Delete'}</button>` : ''}${starter.isStarter(existing) ? '<button class="ghost" id="ownit">✓ I own this</button>' : ''}${existing ? `<button class="ghost" id="wash">${existing.laundry ? 'It’s clean' : 'In the laundry'}</button>` : ''}</span>
         <span class="row"><button class="ghost" id="cancel">Cancel</button>${existing ? '' : '<button class="ghost" id="saveadd">Save &amp; add another</button>'}<button class="primary" id="save">Save to wardrobe</button></span></div>`, existing ? 'Edit piece' : 'Add a piece');
     wire();
   };
@@ -690,6 +705,7 @@ function openItemModal(existing, preset = {}) {
       if (r) await adopt(r, false);
     });
     $('.cswatches').onclick = (e) => { const h = e.target.dataset?.hex; if (!h) return; d.color = { hex: h, name: colorName(h) }; d.colorPicked = true; paint(); };
+    if ($('#wash')) { $('#wash').dataset.act = 'laundry'; $('#wash').dataset.id = existing.id; $('#wash').addEventListener('click', () => setTimeout(closeModal)); }
     if ($('#ownit')) $('#ownit').onclick = async () => { // a starter piece becomes yours: same picture and tags, no longer marked Starter
       const it = { ...existing, source: 'own', updatedAt: Date.now() }; await put('items', it); S.items = S.items.map((i) => (i.id === it.id ? it : i));
       closeModal(); render(); toast(`“${it.name}” is yours now ✓`);
@@ -1914,6 +1930,10 @@ async function handleClick(e) {
     case 'pickmode': S.picking = !S.picking; S.pick = []; return renderCloset();
     case 'cftoggle': S.cfOpen = !S.cfOpen; return renderCloset();
     case 'cgrid': S.closetGrid = v; S.gridN = GRID_PAGE; renderCloset(); return window.scrollTo({ top: 0 });
+    case 'starterset': store.set('starterset', v); store.set('preloaded', ''); store.set('hidestarter', ''); importPreloaded(); return render();
+    case 'laundry': { const it = itemById(el.dataset.id); if (!it) return; it.laundry = !it.laundry; it.updatedAt = Date.now(); await put('items', it); if (S.today) { S.today.looks = []; S.today.date = ''; store.set('todaylooks', ''); } render(); return toast(it.laundry ? `${it.name} is in the laundry` : `${it.name} is clean`); }
+    case 'laundrydone': { const l = S.items.filter((i) => i.laundry); for (const i of l) { i.laundry = false; i.updatedAt = Date.now(); await put('items', i); } S.filter.wash = false; if (S.today) { S.today.looks = []; S.today.date = ''; store.set('todaylooks', ''); } render(); return toast(`${l.length} piece${l.length === 1 ? '' : 's'} back in the closet`); }
+    case 'laundryview': S.filter.wash = !S.filter.wash; return render();
     case 'dollretry': dollTries = 0; dollFailed = false; renderTryon(); getDoll(); return importPreloaded();
     case 'cgridmore': S.gridN = (S.gridN || GRID_PAGE) + GRID_PAGE * 2; return renderCloset();
     case 'cgridclose': S.closetGrid = null; return renderCloset();
@@ -2130,7 +2150,7 @@ deEmoji(document.body);
 
 /** Tuck a top in or leave it out (as a look on Today has it), remembered on the piece like the Tuck in button. */
 async function setTuck(it, on) { if (!it || !dollPack || !isTuckable(it, dollPack) || tuckOf(it, dollPack) === on) return; setFit(it, { tuck: on }); await put('items', it); }
-const ctx = { S, $, esc, url, toast, put, del, uid, iso, store, itemById, figure, wearCounts, go, wearIds, setTuck, afterEvent: () => retheme(), openItemModal: (x, p) => openItemModal(x, p) };
+const ctx = { starterAsk, S, $, esc, url, toast, put, del, uid, iso, store, itemById, figure, wearCounts, go, wearIds, setTuck, afterEvent: () => retheme(), openItemModal: (x, p) => openItemModal(x, p) };
 
 /* A picture that won't show (an iPhone can lose its link to a stored picture): read the piece again from storage; if that copy is
    unreadable too, show a preloaded piece straight from the site and have it imported afresh on the next launch. */

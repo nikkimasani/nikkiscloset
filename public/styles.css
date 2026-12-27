@@ -1109,3 +1109,11 @@ label.f { color: var(--muted); font-weight: 500; letter-spacing: .02em; }
 .row > .grow { min-width: 0; }
 .row > .grow input, .row > .grow select { width: 100%; min-width: 0; box-sizing: border-box; }
 input[type="date"] { -webkit-appearance: none; appearance: none; min-height: 44px; }
+
+/* first visit: choose how to fill the closet */
+.start-ask h3 { margin-bottom: 6px; }
+.start-opts { display: grid; gap: 10px; margin-top: 14px; }
+.start-opts button { min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; }
+.start-opts .primary { justify-content: center; }
+.start-opts small { font-weight: 400; opacity: .8; }
+.today .t-hero .chips { margin-bottom: 10px; }
