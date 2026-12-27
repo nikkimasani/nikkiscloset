@@ -1,5 +1,5 @@
 {
- "version": 1798332832136,
+ "version": 1798353264067,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50260,6 +50260,45 @@
     "#080301"
    ],
    "t": 1798332671504
+  },
+  "starter-camel-oversized-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 94,
+    "y": 238,
+    "w": 696,
+    "h": 766
+   },
+   "v": 5,
+   "color": {
+    "hex": "#96846b",
+    "name": "Tan"
+   },
+   "colors": [
+    "#96846b",
+    "#6a5a44",
+    "#372919"
+   ],
+   "t": 1798353214540
+  },
+  "starter-chocolate-brown-oversized-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 88,
+    "y": 250,
+    "w": 710,
+    "h": 768
+   },
+   "v": 5,
+   "color": {
+    "hex": "#351c14",
+    "name": "Black"
+   },
+   "colors": [
+    "#351c14",
+    "#070201"
+   ],
+   "t": 1798353249622
   }
  },
  "failed": {
@@ -50268,17 +50307,23 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-check-tote": [
-   "skin-coloured areas (a person or a body form?)"
+   "skin-coloured areas (a person or a body form?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-woven-straw-tote": [
-   "colour doesn’t look straw"
-  ],
-  "starter-straw-sun-hat": [
-   "colour doesn’t look straw",
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
+  "starter-straw-sun-hat": [
+   "colour doesn’t look straw"
+  ],
   "starter-blush-pink-top-handle-bag": [
-   "item is missing or tiny"
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-chocolate-brown-leather-blazer": [
    "retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))"
@@ -50302,7 +50347,8 @@
   ],
   "starter-silver-pendant-necklace": [
    "item is missing or tiny",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-stone-hobo-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
@@ -50387,12 +50433,6 @@
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
-  ],
-  "starter-camel-oversized-cardigan": [
-   "garbled, torn-looking shape"
-  ],
-  "starter-chocolate-brown-oversized-cardigan": [
-   "skin showing at the neckline"
   ],
   "starter-oatmeal-oversized-cardigan": [
    "skin at the neckline and hands below the cuffs"
