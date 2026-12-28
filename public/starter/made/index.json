@@ -1,5 +1,5 @@
 {
- "version": 1798332832136,
+ "version": 1798419198866,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50260,6 +50260,252 @@
     "#080301"
    ],
    "t": 1798332671504
+  },
+  "starter-camel-oversized-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 94,
+    "y": 238,
+    "w": 696,
+    "h": 766
+   },
+   "v": 5,
+   "color": {
+    "hex": "#96846b",
+    "name": "Tan"
+   },
+   "colors": [
+    "#96846b",
+    "#6a5a44",
+    "#372919"
+   ],
+   "t": 1798419198866
+  },
+  "starter-chocolate-brown-oversized-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 88,
+    "y": 250,
+    "w": 710,
+    "h": 768
+   },
+   "v": 5,
+   "color": {
+    "hex": "#351c14",
+    "name": "Black"
+   },
+   "colors": [
+    "#351c14",
+    "#070201"
+   ],
+   "t": 1798419198866
+  },
+  "starter-ecru-oversized-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 82,
+    "y": 272,
+    "w": 724,
+    "h": 732
+   },
+   "v": 5,
+   "color": {
+    "hex": "#eae4d6",
+    "name": "Cream"
+   },
+   "colors": [
+    "#eae4d6",
+    "#bcb4a7"
+   ],
+   "t": 1798418889872
+  },
+  "starter-chocolate-brown-leather-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 128,
+    "y": 260,
+    "w": 636,
+    "h": 646
+   },
+   "v": 5,
+   "color": {
+    "hex": "#361d15",
+    "name": "Black"
+   },
+   "colors": [
+    "#361d15",
+    "#080301",
+    "#594846",
+    "#857879"
+   ],
+   "t": 1798419198866
+  },
+  "starter-burgundy-leather-blazer": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 258,
+    "w": 640,
+    "h": 664
+   },
+   "v": 5,
+   "color": {
+    "hex": "#481925",
+    "name": "Burgundy"
+   },
+   "colors": [
+    "#481925",
+    "#18080a",
+    "#6b4854"
+   ],
+   "t": 1798418943731
+  },
+  "starter-black-peacoat": {
+   "kind": "worn",
+   "box": {
+    "x": 116,
+    "y": 238,
+    "w": 664,
+    "h": 968
+   },
+   "v": 5,
+   "color": {
+    "hex": "#090907",
+    "name": "Black"
+   },
+   "colors": [
+    "#090907"
+   ],
+   "t": 1798419198866
+  },
+  "starter-stone-envelope-clutch": {
+   "kind": "photo",
+   "color": {
+    "hex": "#c9c4b8",
+    "name": "Silver"
+   },
+   "colors": [
+    "#c9c4b8",
+    "#9c9385"
+   ],
+   "t": 1798419014213
+  },
+  "starter-grey-peacoat": {
+   "kind": "worn",
+   "box": {
+    "x": 112,
+    "y": 236,
+    "w": 668,
+    "h": 968
+   },
+   "v": 5,
+   "color": {
+    "hex": "#83858b",
+    "name": "Grey"
+   },
+   "colors": [
+    "#83858b",
+    "#55565a"
+   ],
+   "t": 1798419030424
+  },
+  "starter-tan-camera-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#d56a36",
+    "name": "Orange"
+   },
+   "colors": [
+    "#d56a36",
+    "#984526",
+    "#e89469",
+    "#581a04",
+    "#fcfcfa"
+   ],
+   "t": 1798419035012
+  },
+  "starter-cream-peacoat": {
+   "kind": "worn",
+   "box": {
+    "x": 138,
+    "y": 236,
+    "w": 614,
+    "h": 904
+   },
+   "v": 5,
+   "color": {
+    "hex": "#edece5",
+    "name": "White"
+   },
+   "colors": [
+    "#edece5",
+    "#b8b5ab"
+   ],
+   "t": 1798419198866
+  },
+  "starter-espresso-camera-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#392729",
+    "name": "Black"
+   },
+   "colors": [
+    "#392729",
+    "#675658",
+    "#898587"
+   ],
+   "t": 1798419059036
+  },
+  "starter-grey-trench-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 124,
+    "y": 236,
+    "w": 658,
+    "h": 1038
+   },
+   "v": 5,
+   "color": {
+    "hex": "#76767a",
+    "name": "Grey"
+   },
+   "colors": [
+    "#76767a",
+    "#151616"
+   ],
+   "t": 1798419078590
+  },
+  "starter-black-silk-headband": {
+   "kind": "photo",
+   "color": {
+    "hex": "#171818",
+    "name": "Black"
+   },
+   "colors": [
+    "#171818",
+    "#454647"
+   ],
+   "t": 1798419093939
+  },
+  "starter-burgundy-trench-coat": {
+   "kind": "worn",
+   "box": {
+    "x": 134,
+    "y": 236,
+    "w": 638,
+    "h": 1100
+   },
+   "v": 5,
+   "color": {
+    "hex": "#560828",
+    "name": "Burgundy"
+   },
+   "colors": [
+    "#560828",
+    "#060102",
+    "#27010b"
+   ],
+   "t": 1798419099223
   }
  },
  "failed": {
@@ -50271,28 +50517,22 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
-   "colour doesn’t look straw"
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-straw-sun-hat": [
    "colour doesn’t look straw",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-top-handle-bag": [
-   "item is missing or tiny"
-  ],
-  "starter-chocolate-brown-leather-blazer": [
-   "retry with the new drawing instructions (was blocked: stray dark patch at the hem (left out by review); matching shorts or trousers and bare skin kept under the jacket (left out by review))"
-  ],
-  "starter-burgundy-leather-blazer": [
-   "shorts or dark bits showing under the jacket"
-  ],
-  "starter-blush-pink-mini-bag": [
-   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
+  "starter-blush-pink-mini-bag": [
+   "item is missing or tiny",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+  ],
   "starter-stone-mini-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
@@ -50300,23 +50540,15 @@
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-silver-pendant-necklace": [
-   "item is missing or tiny",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
   "starter-stone-hobo-bag": [
+   "item is missing or tiny",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-stone-bucket-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white or grey body shape (a dress form?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-silver-chain-belt": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
-  ],
-  "starter-silver-baguette-bag": [
    "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
@@ -50326,18 +50558,13 @@
    "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-chocolate-brown-wool-scarf": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
   "starter-stone-woven-tote": [
-   "item is missing or tiny",
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "skin-coloured areas (a person or a body form?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-natural-straw-tote": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-camel-wide-brim-hat": [
@@ -50352,59 +50579,54 @@
    "a white or grey body shape (a dress form?)"
   ],
   "starter-silver-choker-necklace": [
-   "item is missing or tiny",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-rose-gold-choker-necklace": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-stone-envelope-clutch": [
-   "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "skin-coloured areas (a person or a body form?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-tan-camera-bag": [
-   "skin-coloured areas (a person or a body form?)",
-   "colour doesn’t look tan"
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-rose-gold-cuff-bracelet": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-silver-layered-necklaces": [
-   "item is missing or tiny"
-  ],
   "starter-rose-gold-layered-necklaces": [
+   "item is missing or tiny",
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-mocha-oversized-cardigan": [
    "the piece barely shows (it may not have dressed her)"
   ],
   "starter-silver-chain-bracelet": [
-   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+  ],
+  "starter-rose-gold-signet-ring": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
-  "starter-camel-oversized-cardigan": [
-   "garbled, torn-looking shape"
+  "starter-chocolate-brown-square-sunglasses": [
+   "colour doesn’t look chocolate brown"
   ],
-  "starter-chocolate-brown-oversized-cardigan": [
-   "skin showing at the neckline"
+  "starter-cream-square-sunglasses": [
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
-  "starter-oatmeal-oversized-cardigan": [
-   "skin at the neckline and hands below the cuffs"
+  "starter-tan-belt-bag": [
+   "colour doesn’t look tan"
   ],
-  "starter-cream-camera-bag": [
-   "grey backdrop and green holes"
+  "starter-chocolate-brown-belt-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
-  "starter-espresso-camera-bag": [
-   "green hole through the front"
+  "starter-camel-peacoat": [
+   "skin at the neck and hands at the pockets"
   ],
-  "starter-stone-camera-bag": [
-   "only the outline, no bag body"
+  "starter-rose-gold-chain-bracelet": [
+   "garbled links"
+  ],
+  "starter-silver-signet-ring": [
+   "grey shadow around the ring"
+  ],
+  "starter-ivory-silk-headband": [
+   "grey shadow and green holes"
+  ],
+  "starter-cream-belt-bag": [
+   "grey backdrop around the bag"
+  ],
+  "starter-espresso-belt-bag": [
+   "green holes through the body"
   ]
  },
  "blocked": {
@@ -51418,6 +51640,30 @@
   ],
   "starter-silver-envelope-clutch": [
    "grey backdrop under the clutch"
+  ],
+  "starter-silver-pendant-necklace": [
+   "large grey backdrop disc behind the pendant"
+  ],
+  "starter-oatmeal-oversized-cardigan": [
+   "legs and hands drawn in below the hem"
+  ],
+  "starter-chocolate-brown-wool-scarf": [
+   "garbled, torn-looking shape"
+  ],
+  "starter-silver-baguette-bag": [
+   "grey shadow left under the bag"
+  ],
+  "starter-rose-gold-choker-necklace": [
+   "white backdrop between the chains"
+  ],
+  "starter-silver-layered-necklaces": [
+   "grey backdrop between the chains"
+  ],
+  "starter-cream-camera-bag": [
+   "grey backdrop and green holes"
+  ],
+  "starter-stone-camera-bag": [
+   "drawn as a camera lens, not a bag"
   ]
  }
 }
