@@ -1,5 +1,5 @@
 {
- "version": 1798419198866,
+ "version": 1798443242866,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50506,21 +50506,59 @@
     "#27010b"
    ],
    "t": 1798419099223
+  },
+  "starter-mocha-oversized-cardigan": {
+   "kind": "worn",
+   "box": {
+    "x": 130,
+    "y": 290,
+    "w": 654,
+    "h": 596
+   },
+   "v": 5,
+   "color": {
+    "hex": "#373938",
+    "name": "Charcoal"
+   },
+   "colors": [
+    "#373938",
+    "#070706"
+   ],
+   "t": 1798443201865
+  },
+  "starter-camel-peacoat": {
+   "kind": "worn",
+   "box": {
+    "x": 124,
+    "y": 240,
+    "w": 642,
+    "h": 880
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b87b47",
+    "name": "Tan"
+   },
+   "colors": [
+    "#b87b47",
+    "#885834"
+   ],
+   "t": 1798443234684
   }
  },
  "failed": {
   "starter-beige-structured-tote": [
    "skin-coloured areas (a person or a body form?)",
+   "colour doesn’t look beige",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-check-tote": [
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "colour doesn’t look straw"
   ],
   "starter-straw-sun-hat": [
-   "colour doesn’t look straw",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-top-handle-bag": [
@@ -50549,9 +50587,7 @@
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-silver-chain-belt": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-beige-wool-scarf": [
    "skin-coloured areas (a person or a body form?)",
@@ -50588,9 +50624,6 @@
    "item is missing or tiny",
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
-  "starter-mocha-oversized-cardigan": [
-   "the piece barely shows (it may not have dressed her)"
-  ],
   "starter-silver-chain-bracelet": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
@@ -50609,9 +50642,6 @@
   ],
   "starter-chocolate-brown-belt-bag": [
    "more than the item in the picture (text, a hanger or a prop?)"
-  ],
-  "starter-camel-peacoat": [
-   "skin at the neck and hands at the pockets"
   ],
   "starter-rose-gold-chain-bracelet": [
    "garbled links"
