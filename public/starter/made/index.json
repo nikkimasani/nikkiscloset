@@ -1,5 +1,5 @@
 {
- "version": 1798419110091,
+ "version": 1798419198866,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50279,7 +50279,7 @@
     "#6a5a44",
     "#372919"
    ],
-   "t": 1798353214540
+   "t": 1798419198866
   },
   "starter-chocolate-brown-oversized-cardigan": {
    "kind": "worn",
@@ -50298,38 +50298,7 @@
     "#351c14",
     "#070201"
    ],
-   "t": 1798353249622
-  },
-  "starter-silver-pendant-necklace": {
-   "kind": "photo",
-   "color": {
-    "hex": "#4f5054",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#4f5054"
-   ],
-   "t": 1798418843598
-  },
-  "starter-oatmeal-oversized-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 102,
-    "y": 248,
-    "w": 688,
-    "h": 866
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b69a86",
-    "name": "Beige"
-   },
-   "colors": [
-    "#b69a86",
-    "#866b59",
-    "#e4cab4"
-   ],
-   "t": 1798418846629
+   "t": 1798419198866
   },
   "starter-ecru-oversized-cardigan": {
    "kind": "worn",
@@ -50350,18 +50319,6 @@
    ],
    "t": 1798418889872
   },
-  "starter-chocolate-brown-wool-scarf": {
-   "kind": "photo",
-   "color": {
-    "hex": "#170501",
-    "name": "Black"
-   },
-   "colors": [
-    "#170501",
-    "#542515"
-   ],
-   "t": 1798418914621
-  },
   "starter-chocolate-brown-leather-blazer": {
    "kind": "worn",
    "box": {
@@ -50381,7 +50338,7 @@
     "#594846",
     "#857879"
    ],
-   "t": 1798418921469
+   "t": 1798419198866
   },
   "starter-burgundy-leather-blazer": {
    "kind": "worn",
@@ -50403,42 +50360,6 @@
    ],
    "t": 1798418943731
   },
-  "starter-silver-baguette-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#c9c9c6",
-    "name": "Silver"
-   },
-   "colors": [
-    "#c9c9c6",
-    "#f6f6f5",
-    "#454546",
-    "#777878"
-   ],
-   "t": 1798418956445
-  },
-  "starter-rose-gold-choker-necklace": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fcfcfb",
-    "name": "White"
-   },
-   "colors": [
-    "#fcfcfb"
-   ],
-   "t": 1798418958397
-  },
-  "starter-silver-layered-necklaces": {
-   "kind": "photo",
-   "color": {
-    "hex": "#5c5d60",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#5c5d60"
-   ],
-   "t": 1798418963871
-  },
   "starter-black-peacoat": {
    "kind": "worn",
    "box": {
@@ -50455,27 +50376,7 @@
    "colors": [
     "#090907"
    ],
-   "t": 1798418965566
-  },
-  "starter-camel-peacoat": {
-   "kind": "worn",
-   "box": {
-    "x": 122,
-    "y": 236,
-    "w": 658,
-    "h": 998
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d39a68",
-    "name": "Camel"
-   },
-   "colors": [
-    "#d39a68",
-    "#99643c",
-    "#0b0b05"
-   ],
-   "t": 1798419002315
+   "t": 1798419198866
   },
   "starter-stone-envelope-clutch": {
    "kind": "photo",
@@ -50488,19 +50389,6 @@
     "#9c9385"
    ],
    "t": 1798419014213
-  },
-  "starter-rose-gold-chain-bracelet": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f2f2f1",
-    "name": "White"
-   },
-   "colors": [
-    "#f2f2f1",
-    "#d6c8ba",
-    "#27130a"
-   ],
-   "t": 1798419027224
   },
   "starter-grey-peacoat": {
    "kind": "worn",
@@ -50536,31 +50424,6 @@
    ],
    "t": 1798419035012
   },
-  "starter-cream-camera-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#b6b5b5",
-    "name": "Silver"
-   },
-   "colors": [
-    "#b6b5b5",
-    "#f4e8d5"
-   ],
-   "t": 1798419040846
-  },
-  "starter-silver-signet-ring": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e8e3da",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e8e3da",
-    "#888174",
-    "#565859"
-   ],
-   "t": 1798419045607
-  },
   "starter-cream-peacoat": {
    "kind": "worn",
    "box": {
@@ -50578,7 +50441,7 @@
     "#edece5",
     "#b8b5ab"
    ],
-   "t": 1798419052809
+   "t": 1798419198866
   },
   "starter-espresso-camera-bag": {
    "kind": "photo",
@@ -50592,17 +50455,6 @@
     "#898587"
    ],
    "t": 1798419059036
-  },
-  "starter-stone-camera-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#181818",
-    "name": "Black"
-   },
-   "colors": [
-    "#181818"
-   ],
-   "t": 1798419066572
   },
   "starter-grey-trench-coat": {
    "kind": "worn",
@@ -50635,19 +50487,6 @@
    ],
    "t": 1798419093939
   },
-  "starter-ivory-silk-headband": {
-   "kind": "photo",
-   "color": {
-    "hex": "#a8a8a9",
-    "name": "Grey"
-   },
-   "colors": [
-    "#a8a8a9",
-    "#e9e9e7",
-    "#161616"
-   ],
-   "t": 1798419096803
-  },
   "starter-burgundy-trench-coat": {
    "kind": "worn",
    "box": {
@@ -50667,34 +50506,6 @@
     "#27010b"
    ],
    "t": 1798419099223
-  },
-  "starter-cream-belt-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#999997",
-    "name": "Grey"
-   },
-   "colors": [
-    "#999997",
-    "#676767",
-    "#f5e8d7"
-   ],
-   "t": 1798419104589
-  },
-  "starter-espresso-belt-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#483734",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#483734",
-    "#e8e8e9",
-    "#1d1819",
-    "#776968",
-    "#a8a9a8"
-   ],
-   "t": 1798419110091
   }
  },
  "failed": {
@@ -50798,6 +50609,24 @@
   ],
   "starter-chocolate-brown-belt-bag": [
    "more than the item in the picture (text, a hanger or a prop?)"
+  ],
+  "starter-camel-peacoat": [
+   "skin at the neck and hands at the pockets"
+  ],
+  "starter-rose-gold-chain-bracelet": [
+   "garbled links"
+  ],
+  "starter-silver-signet-ring": [
+   "grey shadow around the ring"
+  ],
+  "starter-ivory-silk-headband": [
+   "grey shadow and green holes"
+  ],
+  "starter-cream-belt-bag": [
+   "grey backdrop around the bag"
+  ],
+  "starter-espresso-belt-bag": [
+   "green holes through the body"
   ]
  },
  "blocked": {
@@ -51811,6 +51640,30 @@
   ],
   "starter-silver-envelope-clutch": [
    "grey backdrop under the clutch"
+  ],
+  "starter-silver-pendant-necklace": [
+   "large grey backdrop disc behind the pendant"
+  ],
+  "starter-oatmeal-oversized-cardigan": [
+   "legs and hands drawn in below the hem"
+  ],
+  "starter-chocolate-brown-wool-scarf": [
+   "garbled, torn-looking shape"
+  ],
+  "starter-silver-baguette-bag": [
+   "grey shadow left under the bag"
+  ],
+  "starter-rose-gold-choker-necklace": [
+   "white backdrop between the chains"
+  ],
+  "starter-silver-layered-necklaces": [
+   "grey backdrop between the chains"
+  ],
+  "starter-cream-camera-bag": [
+   "grey backdrop and green holes"
+  ],
+  "starter-stone-camera-bag": [
+   "drawn as a camera lens, not a bag"
   ]
  }
 }
