@@ -1,5 +1,5 @@
 {
- "version": 1798505958412,
+ "version": 1798530128681,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50808,6 +50808,46 @@
     "#464647"
    ],
    "t": 1798505958412
+  },
+  "starter-chocolate-brown-zip-up-workout-jacket": {
+   "kind": "worn",
+   "box": {
+    "x": 126,
+    "y": 254,
+    "w": 644,
+    "h": 632
+   },
+   "v": 5,
+   "color": {
+    "hex": "#452c1c",
+    "name": "Brown"
+   },
+   "colors": [
+    "#452c1c",
+    "#050301"
+   ],
+   "t": 1798530074368
+  },
+  "starter-oatmeal-zip-up-hoodie": {
+   "kind": "worn",
+   "box": {
+    "x": 114,
+    "y": 272,
+    "w": 672,
+    "h": 842
+   },
+   "v": 5,
+   "color": {
+    "hex": "#b8b8b8",
+    "name": "Silver"
+   },
+   "colors": [
+    "#b8b8b8",
+    "#888888",
+    "#ba8775",
+    "#575858"
+   ],
+   "t": 1798530114557
   }
  },
  "failed": {
@@ -50823,12 +50863,9 @@
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-straw-sun-hat": [
-   "colour doesn’t look straw",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "colour doesn’t look straw"
   ],
   "starter-blush-pink-top-handle-bag": [
-   "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
@@ -50849,8 +50886,8 @@
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-silver-chain-belt": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-beige-wool-scarf": [
    "skin-coloured areas (a person or a body form?)",
@@ -50915,9 +50952,6 @@
   "starter-camel-fedora-hat": [
    "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-chocolate-brown-zip-up-workout-jacket": [
-   "skin showing at the neckline"
-  ],
   "starter-stone-belt-bag": [
    "only the outline, no bag body"
   ],
@@ -50929,9 +50963,6 @@
   ],
   "starter-ivory-pearl-hair-clip": [
    "grey shadow under the pearls"
-  ],
-  "starter-oatmeal-zip-up-hoodie": [
-   "legs and shorts drawn in below the hem"
   ]
  },
  "blocked": {
