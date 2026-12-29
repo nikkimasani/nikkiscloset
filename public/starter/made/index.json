@@ -1,5 +1,5 @@
 {
- "version": 1798505533363,
+ "version": 1798505620823,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50507,25 +50507,6 @@
    ],
    "t": 1798419099223
   },
-  "starter-mocha-oversized-cardigan": {
-   "kind": "worn",
-   "box": {
-    "x": 130,
-    "y": 290,
-    "w": 654,
-    "h": 596
-   },
-   "v": 5,
-   "color": {
-    "hex": "#373938",
-    "name": "Charcoal"
-   },
-   "colors": [
-    "#373938",
-    "#070706"
-   ],
-   "t": 1798443201865
-  },
   "starter-camel-peacoat": {
    "kind": "worn",
    "box": {
@@ -50562,7 +50543,7 @@
     "#6c9684",
     "#486857"
    ],
-   "t": 1798505215278
+   "t": 1798505620823
   },
   "starter-black-zip-up-workout-jacket": {
    "kind": "worn",
@@ -50599,29 +50580,7 @@
     "#868786",
     "#595958"
    ],
-   "t": 1798505274426
-  },
-  "starter-stone-mini-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f5ead6",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f5ead6"
-   ],
-   "t": 1798505285740
-  },
-  "starter-silver-choker-necklace": {
-   "kind": "photo",
-   "color": {
-    "hex": "#b6b7bc",
-    "name": "Silver"
-   },
-   "colors": [
-    "#b6b7bc"
-   ],
-   "t": 1798505303354
+   "t": 1798505620823
   },
   "starter-sage-green-zip-up-workout-jacket": {
    "kind": "worn",
@@ -50661,51 +50620,7 @@
     "#262a59",
     "#060717"
    ],
-   "t": 1798505333095
-  },
-  "starter-rose-gold-chain-bracelet": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fdfcf9",
-    "name": "White"
-   },
-   "colors": [
-    "#fdfcf9",
-    "#f7d9b7",
-    "#e9b689"
-   ],
-   "t": 1798505354027
-  },
-  "starter-chocolate-brown-zip-up-workout-jacket": {
-   "kind": "worn",
-   "box": {
-    "x": 122,
-    "y": 254,
-    "w": 648,
-    "h": 632
-   },
-   "v": 5,
-   "color": {
-    "hex": "#3b2824",
-    "name": "Black"
-   },
-   "colors": [
-    "#3b2824",
-    "#050302"
-   ],
-   "t": 1798505356150
-  },
-  "starter-silver-signet-ring": {
-   "kind": "photo",
-   "color": {
-    "hex": "#868689",
-    "name": "Grey"
-   },
-   "colors": [
-    "#868689",
-    "#5a5957"
-   ],
-   "t": 1798505373033
+   "t": 1798505620823
   },
   "starter-oatmeal-zip-up-workout-jacket": {
    "kind": "worn",
@@ -50726,31 +50641,6 @@
     "#6b6b65"
    ],
    "t": 1798505382013
-  },
-  "starter-chocolate-brown-belt-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#4a241a",
-    "name": "Brown"
-   },
-   "colors": [
-    "#4a241a",
-    "#190904"
-   ],
-   "t": 1798505396925
-  },
-  "starter-cream-square-sunglasses": {
-   "kind": "photo",
-   "color": {
-    "hex": "#a6a5aa",
-    "name": "Grey"
-   },
-   "colors": [
-    "#a6a5aa",
-    "#160d08",
-    "#f9ecd6"
-   ],
-   "t": 1798505409432
   },
   "starter-grey-zip-up-hoodie": {
    "kind": "worn",
@@ -50783,19 +50673,6 @@
     "#e9e8e8"
    ],
    "t": 1798505425379
-  },
-  "starter-ivory-silk-headband": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e5dac7",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e5dac7",
-    "#c8b489",
-    "#262626"
-   ],
-   "t": 1798505428472
   },
   "starter-burgundy-silk-headband": {
    "kind": "photo",
@@ -50830,20 +50707,6 @@
    ],
    "t": 1798505435543
   },
-  "starter-stone-belt-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#251a16",
-    "name": "Black"
-   },
-   "colors": [
-    "#251a16",
-    "#492917",
-    "#574944",
-    "#a2968d"
-   ],
-   "t": 1798505440726
-  },
   "starter-navy-silk-headband": {
    "kind": "photo",
    "color": {
@@ -50877,43 +50740,6 @@
    ],
    "t": 1798505457977
   },
-  "starter-cream-saddle-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e8d9c5",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e8d9c5",
-    "#bba994"
-   ],
-   "t": 1798505465902
-  },
-  "starter-olive-saddle-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#a69a77",
-    "name": "Camel"
-   },
-   "colors": [
-    "#a69a77",
-    "#544528"
-   ],
-   "t": 1798505471990
-  },
-  "starter-ivory-pearl-hair-clip": {
-   "kind": "photo",
-   "color": {
-    "hex": "#d7d6c8",
-    "name": "Cream"
-   },
-   "colors": [
-    "#d7d6c8",
-    "#999ca3",
-    "#676868"
-   ],
-   "t": 1798505475438
-  },
   "starter-black-fedora-hat": {
    "kind": "photo",
    "color": {
@@ -50925,26 +50751,6 @@
     "#454646"
    ],
    "t": 1798505480516
-  },
-  "starter-oatmeal-zip-up-hoodie": {
-   "kind": "worn",
-   "box": {
-    "x": 126,
-    "y": 260,
-    "w": 644,
-    "h": 854
-   },
-   "v": 5,
-   "color": {
-    "hex": "#d9d9d8",
-    "name": "Silver"
-   },
-   "colors": [
-    "#d9d9d8",
-    "#999996",
-    "#b27c58"
-   ],
-   "t": 1798505483240
   },
   "starter-espresso-saddle-bag": {
    "kind": "photo",
@@ -50958,7 +50764,7 @@
     "#665857",
     "#0b0502"
    ],
-   "t": 1798505489348
+   "t": 1798505620823
   },
   "starter-cream-fedora-hat": {
    "kind": "photo",
@@ -50989,7 +50795,7 @@
     "#543a38",
     "#281b16"
    ],
-   "t": 1798505516093
+   "t": 1798505620823
   },
   "starter-black-crescent-bag": {
    "kind": "photo",
@@ -51001,7 +50807,7 @@
     "#1a1b1b",
     "#464647"
    ],
-   "t": 1798505533363
+   "t": 1798505620823
   }
  },
  "failed": {
@@ -51108,6 +50914,24 @@
   ],
   "starter-camel-fedora-hat": [
    "skin-coloured areas (a person or a body form?)"
+  ],
+  "starter-chocolate-brown-zip-up-workout-jacket": [
+   "skin showing at the neckline"
+  ],
+  "starter-stone-belt-bag": [
+   "only the outline, no bag body"
+  ],
+  "starter-cream-saddle-bag": [
+   "grey shadow and holes at the bottom"
+  ],
+  "starter-olive-saddle-bag": [
+   "garbled with green patches"
+  ],
+  "starter-ivory-pearl-hair-clip": [
+   "grey shadow under the pearls"
+  ],
+  "starter-oatmeal-zip-up-hoodie": [
+   "legs and shorts drawn in below the hem"
   ]
  },
  "blocked": {
@@ -52145,6 +51969,30 @@
   ],
   "starter-stone-camera-bag": [
    "drawn as a camera lens, not a bag"
+  ],
+  "starter-mocha-oversized-cardigan": [
+   "garbled, shredded-looking shape"
+  ],
+  "starter-stone-mini-bag": [
+   "garbled lace-like shape"
+  ],
+  "starter-silver-choker-necklace": [
+   "large grey backdrop disc behind the chain"
+  ],
+  "starter-rose-gold-chain-bracelet": [
+   "white backdrop inside the links"
+  ],
+  "starter-silver-signet-ring": [
+   "garbled, grey backdrop"
+  ],
+  "starter-chocolate-brown-belt-bag": [
+   "garbled body"
+  ],
+  "starter-cream-square-sunglasses": [
+   "grey backdrop around the frames"
+  ],
+  "starter-ivory-silk-headband": [
+   "ragged, torn edges"
   ]
  }
 }
