@@ -80,9 +80,12 @@ export async function connect() {
   }, () => { clearTimeout(timer); store.ready = false; store.note = 'The connection to your entries was lost. Reload the page to carry on.'; rebuild(); });
 }
 export function clearSamples() {
-  const mine = [...saved.keys(), ...pending.keys()].filter(isSample);
+  // An example someone rewrote in a form is theirs now, so it stays.
+  const orig = new Map(samples(today()).map(d => [d.id, d])), name = d => d.title ?? d.name ?? d.text ?? d.amount;
+  const yours = d => d && d.k !== 'gone' && (d.mine || (orig.has(d.id) && d.k !== 'tick' && name(d) !== name(orig.get(d.id))));
+  const mine = [...new Set([...saved.keys(), ...pending.keys()])].filter(id => isSample(id) && !yours(pending.get(id) || saved.get(id)));
   // Spending you logged under an example category keeps that category, as your own.
-  const own = all('tx').filter(t => !isSample(t.id) && isSample(t.cat)), cats = [...new Set(own.map(t => t.cat))].map(get).filter(Boolean);
+  const own = all('tx').filter(t => (!isSample(t.id) || yours(t)) && isSample(t.cat) && !yours(get(t.cat))), cats = [...new Set(own.map(t => t.cat))].map(get).filter(Boolean);
   if (own.length) put(...cats.map(c => ({ ...c, id: 'my' + c.id })), ...own.map(t => ({ ...t, cat: 'my' + t.cat })));
   if (setSettings({ samples: false }) && mine.length) del(...new Set(mine));
 }

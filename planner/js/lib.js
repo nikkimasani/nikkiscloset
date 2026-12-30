@@ -29,9 +29,9 @@ export function inYear(ev, y) {
   return md === '02-29' && daysIn(`${y}-02`) < 29 ? `${y}-02-28` : `${y}-${md}`;
 }
 
-export const LIGHT = ['#4a86d8', '#e0609a', '#d99a1c', '#199e78', '#8566d6', '#d9653b', '#8d8794'];
-export const DARK = ['#5a92e6', '#d9578f', '#c08412', '#8f6fe6', '#199e78', '#7c86ad'];
-export const PASTEL = ['#aecbfa', '#f9b3d4', '#b9e0c3', '#fbd98d', '#c5b8f8', '#d9bda2'];
+export const LIGHT = ['#2f74b5', '#c8652f', '#7a6bc0', '#b98a1a', '#149078', '#8a959b'];
+export const DARK = ['#4f8fd0', '#cf7038', '#8a7ad0', '#b98a24', '#2f9c88', '#8797a0'];
+export const PASTEL = ['#bccfde', '#dcc9b8', '#c3d2c4', '#e2d3a6', '#c9cbdc', '#cdd2d4'];
 
 export const bar = (p, c = '') => `<span class="bar ${c}"><i style="width:${clamp(p, 0, 100)}%"></i></span>`;
 export const stars = n => `<span class="stars" role="img" aria-label="${num(n)} out of 5 stars">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= n ? 'on' : ''}">★</i>`).join('')}</span>`;
@@ -68,18 +68,7 @@ export function lines(w, series, labels, fmt) {
 }
 
 // Drawings
-export const clip = `<svg class="clip" viewBox="0 0 120 92" aria-hidden="true"><defs><linearGradient id="gold" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#f1dcae"/><stop offset=".5" stop-color="#c9a869"/><stop offset="1" stop-color="#8f6f38"/></linearGradient></defs><path fill="url(#gold)" d="M38 48c0-8 6-9 6-16h32c0 7 6 8 6 16v22H38z"/><circle cx="60" cy="24" r="22" fill="url(#gold)"/><circle cx="60" cy="24" r="15" fill="none" stroke="#a5834a" stroke-width="2"/><circle cx="60" cy="24" r="9" fill="var(--paper)" stroke="#8f6f38"/><rect x="4" y="66" width="112" height="20" rx="5" fill="url(#gold)"/><path stroke="#fff6dd" stroke-width="2" opacity=".7" d="M9 70h102"/></svg>`;
-const star = 'M50 6l13 27 30 4-22 21 6 30-27-14-27 14 6-30L7 37l30-4z';
-export const sticker = {
-  star: `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${star}" fill="#f7a8c8" stroke="#f7a8c8" stroke-width="12" stroke-linejoin="round"/><path d="${star}" fill="#cf8397"/><g fill="#f5d6d2">${Array.from({ length: 26 }, (_, i) => `<circle cx="${28 + (i * 37) % 46}" cy="${32 + (i * 23) % 40}" r="${1 + i % 3 * .6}"/>`).join('')}</g></svg>`,
-  heart: `<svg viewBox="0 0 100 100" aria-hidden="true"><path fill="#f0609d" d="M50 90S8 62 8 34A22 22 0 0 1 50 24a22 22 0 0 1 42 10c0 28-42 56-42 56z"/><path fill="#ffb7d6" d="M20 36c0-9 6-14 13-14 5 0 5 5 1 7-6 3-7 7-8 12-1 4-6 1-6-5z"/><path fill="#d03d80" opacity=".5" d="M50 90s42-28 42-56c0-3-1-6-2-9 0 30-26 46-54 54 8 7 14 11 14 11z"/></svg>`,
-  flower: `<svg viewBox="0 0 100 100" aria-hidden="true">${[0, 72, 144, 216, 288].map((a, i) => `<ellipse cx="50" cy="25" rx="17" ry="22" fill="${['#d9c8fb', '#c5e3fb', '#fbd2e6', '#fdeabf', '#cdeedd'][i]}" stroke="#fff" stroke-width="2" transform="rotate(${a} 50 50)"/>`).join('')}<circle cx="50" cy="50" r="12" fill="#f0b43c"/></svg>`,
-};
-export const decor = [
-  `<svg viewBox="0 0 40 56" aria-hidden="true"><path fill="#5f9b74" d="M20 36C8 34 5 22 8 12c8 4 12 12 12 24zM20 36c12-2 15-14 12-24-8 4-12 12-12 24zM17 36c-3-12 0-24 3-30 3 6 6 18 3 30z"/><path fill="#f4eee6" d="M9 35h22l-3 21H12z"/></svg>`,
-  `<svg viewBox="0 0 40 56" aria-hidden="true"><path fill="#ffc34d" d="M20 8c5 7 5 12 0 14-5-2-5-7 0-14z"/><path stroke="#333" d="M20 20v6"/><rect x="8" y="26" width="24" height="30" rx="3" fill="#f3d9c7"/><rect x="8" y="35" width="24" height="12" fill="#fff8ef"/></svg>`,
-  `<svg viewBox="0 0 64 56" style="width:58px" aria-hidden="true"><path fill="#f4e6d6" d="M4 44c0-14 12-20 26-20 16 0 28 8 28 20 0 8-6 12-14 12H14C8 56 4 52 4 44z"/><path fill="#e8a15e" d="M30 24c10-2 24 4 27 14-8 2-22 0-27-14zM6 34l-1-13 9 6 7 0 8-6 1 13c0 8-6 12-12 12S6 42 6 34z"/><path stroke="#5b3b28" stroke-width="1.500" fill="none" d="M10 35q2 2 4 0M20 35q2 2 4 0M16 39l1 1 1-1"/></svg>`,
-];
+export const plant = `<svg viewBox="0 0 40 56" aria-hidden="true"><path fill="#5f9b74" d="M20 36C8 34 5 22 8 12c8 4 12 12 12 24zM20 36c12-2 15-14 12-24-8 4-12 12-12 24zM17 36c-3-12 0-24 3-30 3 6 6 18 3 30z"/><path fill="#f4eee6" d="M9 35h22l-3 21H12z"/></svg>`;
 const food = {
   waffle: `<rect x="42" y="38" width="76" height="68" rx="16" fill="#d9943f"/><path stroke="#b87327" stroke-width="5" d="M61 40v64M80 38v68M99 40v64M44 55h72M42 72h76M44 89h72"/><path fill="#8dbb58" d="M58 56q26-22 44 4-20 12-44-4z"/><path fill="#c9de8b" d="M66 56q17-12 29 3-13 6-29-3z"/><circle cx="60" cy="86" r="8" fill="#dc4a3d"/><circle cx="96" cy="88" r="9" fill="#dc4a3d"/>`,
   peppers: [[55, 52, '#e4572e'], [104, 54, '#f2b632'], [57, 98, '#f2b632'], [104, 98, '#e4572e']].map(([x, y, c]) => `<path fill="${c}" d="M${x - 21} ${y}c-2-20 12-22 21-15 9-7 23-5 21 15 0 16-10 21-21 21s-21-5-21-21z"/><circle cx="${x}" cy="${y + 2}" r="13" fill="#fff7e3"/><circle cx="${x}" cy="${y + 2}" r="6.500" fill="#f5b51f"/>`).join(''),
@@ -88,7 +77,7 @@ const food = {
   soup: `<circle cx="80" cy="73" r="44" fill="#3f4a5a"/><circle cx="80" cy="73" r="37" fill="#e26a2c"/><path fill="none" stroke="#fff3dc" stroke-width="5" stroke-linecap="round" d="M58 72c6-18 40-20 42 0 1 14-24 16-26 3"/><path fill="#4f9b58" d="M84 58q8-12 16 0-8 8-16 0zM62 90q8-9 15 0-7 7-15 0z"/>`,
   bowl: `<path fill="#fbe3a2" d="M42 73h76c0 24-16 36-38 36S42 97 42 73z"/><circle cx="60" cy="68" r="15" fill="#7fb069"/><circle cx="84" cy="62" r="17" fill="#e4572e"/><circle cx="104" cy="70" r="13" fill="#f2b632"/>`,
   cake: `<path fill="#f7c6d9" d="M44 62l72-14v18H44z"/><path fill="#8a5536" d="M44 66h72v13H44zM44 85h72v15H44z"/><path fill="#fff3ea" d="M44 79h72v7H44z"/><circle cx="101" cy="45" r="8" fill="#d62f4b"/>`,
-  drink: `<path fill="#dfeadb" d="M55 38h50l-7 72H62z"/><path fill="#7da65a" d="M57 56h46l-5 48H62z"/><g fill="#eef6e6" opacity=".8"><rect x="64" y="60" width="13" height="13" rx="3"/><rect x="82" y="66" width="13" height="13" rx="3"/></g><path stroke="#c96f9b" stroke-width="5" d="M92 24L82 90"/>`,
+  drink: `<path fill="#dfeadb" d="M55 38h50l-7 72H62z"/><path fill="#7da65a" d="M57 56h46l-5 48H62z"/><g fill="#eef6e6" opacity=".8"><rect x="64" y="60" width="13" height="13" rx="3"/><rect x="82" y="66" width="13" height="13" rx="3"/></g><path stroke="#8a959b" stroke-width="5" d="M92 24L82 90"/>`,
 };
 export const FOODS = Object.keys(food);
 export const dish = (k, i = 0) => `<svg class="dish" viewBox="0 0 160 146" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="-80" y="-80" width="320" height="320" fill="${PASTEL[i % 6]}"/>${k === 'drink' ? '' : '<circle cx="80" cy="76" r="62" fill="#00000014"/><circle cx="80" cy="73" r="61" fill="#fff"/><circle cx="80" cy="73" r="50" fill="#f4f1ee"/>'}${food[k] || food.bowl}</svg>`;

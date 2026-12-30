@@ -2,7 +2,7 @@ import { esc, num, pct, today, daysIn, shiftMonth, monthName, addDays, bar, pad,
 import { all, get, put, del } from './store.js';
 import { A, FORMS, head, btn, check, openForm, remove, saver } from './ui.js';
 
-const st = { m: today().slice(0, 7) }, WK = [PASTEL[1], PASTEL[0], PASTEL[2], PASTEL[3], '#dcd8dc'];
+const st = { m: today().slice(0, 7) }, WK = [PASTEL[1], PASTEL[0], PASTEL[2], PASTEL[3], '#dcdfe0'];
 export const habitsOf = f => all('habit').filter(h => h.freq === f).sort((a, b) => num(a.order) - num(b.order));
 const on = (h, m) => get(`tick-${h}-${m}`)?.on || [];
 export const isOn = (h, date) => on(h, date.slice(0, 7)).includes(+date.slice(8));
@@ -14,7 +14,7 @@ export function habits() {
   const total = D.reduce((t, h) => t + on(h.id, m).filter(d => d <= past).length, 0), best = D.map(h => [h, streak(h.id)]).sort((a, b) => b[1] - a[1])[0];
   const nm = h => `<button type="button" class="bare hn" data-act="editHabit" data-id="${esc(h.id)}">${esc(h.name)}</button>`;
   const add = f => btn('newHabit', 'Add', { f }, 'soft');
-  return head('Habit tracker', 'All my habits', 'star') + `<div class="sheetp"><div class="row"><div class="step">${btn('hm', '‹', { n: -1 }, 'sq')}<h2>${monthName(m)}</h2>${btn('hm', '›', { n: 1 }, 'sq')}</div>${add('day').replace('Add', 'Add a daily habit')}</div>
+  return head('All my habits') + `<div class="sheetp"><div class="row"><div class="step">${btn('hm', '‹', { n: -1 }, 'sq')}<h2>${monthName(m)}</h2>${btn('hm', '›', { n: 1 }, 'sq')}</div>${add('day').replace('Add', 'Add a daily habit')}</div>
     <dl class="kpis pale"><div><dt>Done so far</dt><dd>${pct(total, D.length * past)}%</dd></div><div><dt>Longest streak now</dt><dd>${best?.[1] ? best[1] + (best[1] > 1 ? ' days' : ' day') : 'None yet'}</dd>${best?.[1] ? `<dd class="s">${esc(best[0].name)}</dd>` : ''}</div><div><dt>Boxes ticked</dt><dd>${total}</dd></div></dl>
     <div class="scroll" data-keep="habits" id="hgrid"><table class="hab"><caption class="sr">Daily habits for ${monthName(m)}</caption><thead><tr><th class="name" rowspan="2">Daily habits</th>${[1, 2, 3, 4, 5].slice(0, wk).map((w, i) => `<th colspan="${Math.min(7, n - i * 7)}" style="background:${WK[i]}">${i < 4 ? 'Week ' + w : 'Extra'}</th>`).join('')}<th rowspan="2">Done</th></tr>
       <tr>${days.map(d => `<th class="${`${m}-${pad(d)}` === now ? 'now' : ''}" style="background:${WK[wn(d)]}">${d}</th>`).join('')}</tr></thead>

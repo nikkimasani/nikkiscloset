@@ -1,4 +1,4 @@
-import { esc, num, sum, pct, today, nice, hash, bar, stars, donut, columns, decor, DARK, PASTEL, MONTHS, clamp } from './lib.js';
+import { esc, num, sum, pct, today, nice, hash, bar, stars, donut, columns, plant, DARK, PASTEL, MONTHS, clamp } from './lib.js';
 import { all, get, put, settings, setSettings } from './store.js';
 import { A, C, FORMS, VIEWS, head, btn, select, openView, openForm, remove, saver, src, toast } from './ui.js';
 
@@ -10,7 +10,7 @@ export const progress = b => b.status === 'finished' ? 100 : clamp(pct(num(b.pag
 
 export function cover(b) {
   if (src(b.photo)) return `<img class="cover" src="${esc(src(b.photo))}" alt="Cover of ${esc(b.title)}" loading="lazy">`;
-  const h = hash(b.title), bg = ['#23395d', '#b83a5e', '#1f6f5c', '#d3772a', '#5b3f8c', '#161a2c', '#a3386f', '#2f6d9e'][h % 8], c = PASTEL[(h >>> 4) % 6];
+  const h = hash(b.title), bg = ['#23395d', '#8a4a35', '#1f6f5c', '#a8722d', '#4a4f6e', '#2b3338', '#6b5a45', '#2f6d9e'][h % 8], c = PASTEL[(h >>> 4) % 6];
   const m = [`<circle cx="50" cy="96" r="34" fill="${c}"/>`, `<path fill="${c}" d="M0 150V96l34-30 22 24 18-14 26 26v48z"/>`, `<path fill="${c}" d="M50 124S18 102 18 82a16 16 0 0 1 32-5 16 16 0 0 1 32 5c0 20-32 42-32 42z"/>`, `<g fill="${c}"><rect x="12" y="66" width="9" height="84"/><rect x="33" y="84" width="9" height="66"/><rect x="54" y="60" width="9" height="90"/><rect x="75" y="76" width="9" height="74"/></g>`][(h >>> 7) % 4];
   return `<span class="cover" style="background:${bg}" role="img" aria-label="${esc(b.title)} by ${esc(b.author)}"><svg viewBox="0 0 100 150" preserveAspectRatio="xMidYMax slice">${m}</svg><b>${esc(b.title)}</b><i>${esc(b.author)}</i></span>`;
 }
@@ -31,7 +31,7 @@ function shelf(name, list, i) {
     const h = hash(b.title);
     return `<button type="button" class="spine" style="--h:${96 + h % 32}px;height:var(--h);background:${PASTEL[h % 5]}" data-act="book" data-id="${esc(b.id)}" aria-label="${esc(b.title)} by ${esc(b.author)}" data-tip="${esc(b.title)}, ${esc(b.author)}"><span>${esc(b.title)}</span></button>`;
   });
-  return `<div class="shelf"><h3>${esc(name)} <small>${list.length}</small></h3><div class="plank">${spines.join('')}<span class="dec">${decor[i % 3]}</span></div></div>`;
+  return `<div class="shelf"><h3>${esc(name)} <small>${list.length}</small></h3><div class="plank">${spines.join('')}${i % 3 ? '' : `<span class="dec">${plant}</span>`}</div></div>`;
 }
 
 export function books() {
@@ -44,7 +44,7 @@ export function books() {
   const by = s => B.filter(b => b.status === s && hit(b)), reading = by('reading'), next = by('next'), wish = by('wishlist'), fav = B.filter(b => b.fav && hit(b));
   const row = (title, list, sub, empty) => `<section class="panel"><h2>${title}</h2>${list.length ? `<div class="minis">${list.map(b => mini(b, sub(b))).join('')}</div>` : `<p class="empty">${empty}</p>`}</section>`;
   const month = MONTHS.map((_, i) => inY.filter(b => +b.end.slice(5, 7) === i + 1).length);
-  return head('Book tracker', 'Every book I read', 'heart') + `<div class="navy">
+  return head('Every book I read') + `<div class="navy">
     <div class="tools">${btn('newBook', 'Add a book', {}, 'go')}<label class="find"><span class="sr">Search books</span><input id="bk-q" type="search" placeholder="Search title or author" value="${esc(st.q)}" data-in="bookQ"></label></div>
     <dl class="kpis">${[['In my library', owned.length], ['Finished', done.length], ['Pages read', sum(B, b => b.status === 'finished' ? b.pages : b.page).toLocaleString()], ['Top genre', top(done, b => b.genre)], ['Top format', top(done, b => b.format)], ['Top author', top(done, b => b.author)]].map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>
     <section class="panel"><h2>What I’m reading</h2>${reading.length ? `<div class="reading">${reading.map(b => `<article><button type="button" class="bare" data-act="book" data-id="${esc(b.id)}">${cover(b)}</button><div><h3>${esc(b.title)}</h3><p>${esc(b.author)}</p>${bar(progress(b))}

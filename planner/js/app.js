@@ -8,11 +8,11 @@ import { habits } from './habits.js';
 import { moneyTab, quickAdd } from './money.js';
 import { esc } from './lib.js';
 
-const TABS = { home: ['Home', home, '#c96f9b'], books: ['Books', books, '#7f9fe8'], year: ['Year', year, '#f0a8c8'], recipes: ['Recipes', recipes, '#8cc79c'], habits: ['Habits', habits, '#a493f0'], money: ['Money', moneyTab, '#eebd55'] };
+const TABS = { home: ['Home', home], books: ['Books', books], year: ['Year', year], recipes: ['Recipes', recipes], habits: ['Habits', habits], money: ['Money', moneyTab] };
 const $ = id => document.getElementById(id), main = $('main');
 let drawn = null, late = false;
 
-$('tabs').innerHTML = Object.entries(TABS).map(([k, [n, , c]]) => `<a href="#${k}" style="--c:${c}">${n}</a>`).join('');
+$('tabs').innerHTML = Object.entries(TABS).map(([k, [n]]) => `<a href="#${k}">${n}</a>`).join('');
 const typing = () => { const a = document.activeElement; return main.contains(a) && a.matches('input:not([type=search]),select') && a.dataset.dirty; };
 
 function render() {

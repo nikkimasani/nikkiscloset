@@ -1,5 +1,5 @@
 // Actions, dialogs and forms. Buttons carry data-act="name", inputs that save carry data-ch="name".
-import { esc, uid, clip, sticker } from './lib.js';
+import { esc, uid } from './lib.js';
 import { store, put, del, get } from './store.js';
 
 export const A = {}, C = {}, FORMS = {}, VIEWS = {};
@@ -20,8 +20,7 @@ export function remove(ids, label) {
   if (del(...old.map(d => d.id))) toast(`Deleted ${label}`, () => put(...old));
 }
 
-export const head = (pill, title, s) => `<header class="head"><p class="pill">${pill}</p><h1>${title}</h1></header>
-  <div class="clipped">${clip}<span class="stk a">${sticker[s]}</span><span class="stk b">${sticker.star}</span></div>`;
+export const head = (title, sub = '') => `<header class="head"><h1>${title}</h1>${sub ? `<p>${sub}</p>` : ''}</header>`;
 export const btn = (act, label, data = {}, cls = '') => `<button type="button" class="${cls}" data-act="${act}"${Object.entries(data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('')}>${label}</button>`;
 export const check = (act, on, label, data = {}) => `<button type="button" role="checkbox" aria-checked="${!!on}" aria-label="${esc(label)}" class="box" data-act="${act}"${Object.entries(data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('')}></button>`;
 export const select = (id, opts, val, label, ch) => `<label class="sel"><span>${label}</span><select id="${id}" data-ch="${ch}">${opts.map(o => { const [v, t] = Array.isArray(o) ? o : [o, o]; return `<option value="${esc(v)}"${String(v) === String(val) ? ' selected' : ''}>${esc(t)}</option>`; }).join('')}</select></label>`;
@@ -94,4 +93,4 @@ async function keepPhoto(file) {
   const blob = await new Promise(r => c.toBlob(r, 'image/jpeg', .85));
   try { return 'a:' + (await store.assets.upload(blob)).id; } catch { throw new Error('The photo didn’t upload. Try again.'); }
 }
-export const saver = (k, old, extra = {}) => o => put({ ...old, ...extra, ...o, id: old?.id || uid(), k });
+export const saver = (k, old, extra = {}) => o => put({ ...old, ...extra, ...o, id: old?.id || uid(), k, mine: true });
