@@ -1,5 +1,5 @@
 {
- "version": 1798592050823,
+ "version": 1798614998739,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50965,10 +50965,13 @@
    "colour doesn’t look straw"
   ],
   "starter-straw-sun-hat": [
-   "colour doesn’t look straw"
+   "colour doesn’t look straw",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-top-handle-bag": [
-   "item is missing or tiny"
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-blush-pink-mini-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
@@ -50985,9 +50988,9 @@
    "item is missing or tiny"
   ],
   "starter-silver-chain-belt": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "a white or grey body shape (a dress form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-beige-wool-scarf": [
    "more than the item in the picture (text, a hanger or a prop?)",
