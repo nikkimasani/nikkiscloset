@@ -1,5 +1,5 @@
 {
- "version": 1798591947998,
+ "version": 1798592050823,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50826,28 +50826,7 @@
     "#452c1c",
     "#050301"
    ],
-   "t": 1798530074368
-  },
-  "starter-oatmeal-zip-up-hoodie": {
-   "kind": "worn",
-   "box": {
-    "x": 114,
-    "y": 272,
-    "w": 672,
-    "h": 842
-   },
-   "v": 5,
-   "color": {
-    "hex": "#b8b8b8",
-    "name": "Silver"
-   },
-   "colors": [
-    "#b8b8b8",
-    "#888888",
-    "#ba8775",
-    "#575858"
-   ],
-   "t": 1798530114557
+   "t": 1798592050823
   },
   "starter-navy-zip-up-hoodie": {
    "kind": "worn",
@@ -50867,99 +50846,7 @@
     "#18132a",
     "#070508"
    ],
-   "t": 1798591606771
-  },
-  "starter-stone-woven-tote": {
-   "kind": "photo",
-   "color": {
-    "hex": "#462d23",
-    "name": "Brown"
-   },
-   "colors": [
-    "#462d23",
-    "#e6dbc6",
-    "#b5a79c",
-    "#6a5b56"
-   ],
-   "t": 1798591719015
-  },
-  "starter-rose-gold-signet-ring": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f9edc6",
-    "name": "Cream"
-   },
-   "colors": [
-    "#f9edc6",
-    "#2a1206"
-   ],
-   "t": 1798591742845
-  },
-  "starter-chocolate-brown-square-sunglasses": {
-   "kind": "photo",
-   "color": {
-    "hex": "#050101",
-    "name": "Black"
-   },
-   "colors": [
-    "#050101",
-    "#585457",
-    "#867b76",
-    "#362827",
-    "#a7a6a8"
-   ],
-   "t": 1798591752027
-  },
-  "starter-ivory-pearl-hair-clip": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f9f9f8",
-    "name": "White"
-   },
-   "colors": [
-    "#f9f9f8",
-    "#858587",
-    "#d4ccb8",
-    "#4a4a45"
-   ],
-   "t": 1798591782602
-  },
-  "starter-chocolate-brown-fedora-hat": {
-   "kind": "photo",
-   "color": {
-    "hex": "#291915",
-    "name": "Black"
-   },
-   "colors": [
-    "#291915",
-    "#553226"
-   ],
-   "t": 1798591815415
-  },
-  "starter-chocolate-brown-saddle-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#462927",
-    "name": "Black"
-   },
-   "colors": [
-    "#462927",
-    "#6b5354",
-    "#1a110d"
-   ],
-   "t": 1798591824646
-  },
-  "starter-cream-saddle-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#a6a6a8",
-    "name": "Grey"
-   },
-   "colors": [
-    "#a6a6a8",
-    "#f9ecd4"
-   ],
-   "t": 1798591829404
+   "t": 1798592050823
   },
   "starter-cream-skinny-belt": {
    "kind": "photo",
@@ -50974,20 +50861,7 @@
     "#565659",
     "#878994"
    ],
-   "t": 1798591836315
-  },
-  "starter-olive-saddle-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#48341a",
-    "name": "Brown"
-   },
-   "colors": [
-    "#48341a",
-    "#fbfbfb",
-    "#281d15"
-   ],
-   "t": 1798591853106
+   "t": 1798592050823
   },
   "starter-tan-crescent-bag": {
    "kind": "photo",
@@ -50998,7 +50872,7 @@
    "colors": [
     "#d57a2b"
    ],
-   "t": 1798591879942
+   "t": 1798592050823
   },
   "starter-chocolate-brown-crescent-bag": {
    "kind": "photo",
@@ -51010,7 +50884,7 @@
     "#4a2b24",
     "#886a63"
    ],
-   "t": 1798591882826
+   "t": 1798592050823
   },
   "starter-cream-crescent-bag": {
    "kind": "photo",
@@ -51023,7 +50897,7 @@
     "#323239",
     "#b7aa97"
    ],
-   "t": 1798591888475
+   "t": 1798592050823
   },
   "starter-black-structured-tote": {
    "kind": "photo",
@@ -51050,21 +50924,7 @@
     "#f7b36b",
     "#692508"
    ],
-   "t": 1798591918713
-  },
-  "starter-cream-structured-tote": {
-   "kind": "photo",
-   "color": {
-    "hex": "#96989c",
-    "name": "Grey"
-   },
-   "colors": [
-    "#96989c",
-    "#e9e5d9",
-    "#3c3935",
-    "#a3947d"
-   ],
-   "t": 1798591930031
+   "t": 1798592050823
   },
   "starter-navy-structured-tote": {
    "kind": "photo",
@@ -51076,7 +50936,7 @@
     "#4a536c",
     "#1c2539"
    ],
-   "t": 1798591934164
+   "t": 1798592050823
   },
   "starter-burgundy-structured-tote": {
    "kind": "photo",
@@ -51197,6 +51057,12 @@
   ],
   "starter-chocolate-brown-structured-tote": [
    "more than the item in the picture (text, a hanger or a prop?)"
+  ],
+  "starter-chocolate-brown-fedora-hat": [
+   "garbled crown and brim"
+  ],
+  "starter-cream-structured-tote": [
+   "grey backdrop around the bag"
   ]
  },
  "blocked": {
@@ -52258,6 +52124,30 @@
   ],
   "starter-ivory-silk-headband": [
    "ragged, torn edges"
+  ],
+  "starter-oatmeal-zip-up-hoodie": [
+   "legs and hands drawn in below the hem"
+  ],
+  "starter-stone-woven-tote": [
+   "only the outline, no bag body"
+  ],
+  "starter-rose-gold-signet-ring": [
+   "garbled smear"
+  ],
+  "starter-chocolate-brown-square-sunglasses": [
+   "only part of the frame"
+  ],
+  "starter-ivory-pearl-hair-clip": [
+   "grey shadow under the pearls"
+  ],
+  "starter-chocolate-brown-saddle-bag": [
+   "green holes through the flap"
+  ],
+  "starter-cream-saddle-bag": [
+   "grey backdrop and holes"
+  ],
+  "starter-olive-saddle-bag": [
+   "green patches through the body"
   ]
  }
 }
