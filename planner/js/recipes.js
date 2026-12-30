@@ -1,12 +1,11 @@
-import { esc, num, uid, dish, hash, FOODS } from './lib.js';
+import { esc, num } from './lib.js';
 import { all, get, put } from './store.js';
 import { A, C, FORMS, VIEWS, head, btn, select, openView, openForm, remove, saver, src, toast } from './ui.js';
 
 const COURSES = ['Breakfast', 'Starter', 'Main', 'Side', 'Salad', 'Dessert', 'Snack', 'Drink'];
-const ART = { Breakfast: 'waffle', Starter: 'toast', Main: 'soup', Side: 'peppers', Salad: 'bowl', Dessert: 'cake', Snack: 'toast', Drink: 'drink' };
 const UNITS = ['cup', 'cups', 'tsp', 'tbsp', 'g', 'kg', 'ml', 'l', 'oz', 'lb', 'clove', 'cloves', 'handful', 'pinch', 'can', 'cans', 'slice', 'slices', 'pack'];
 const st = { c: 'All', q: '', serve: {}, got: new Set() };
-export const pic = r => src(r.photo) ? `<img class="dish" src="${esc(src(r.photo))}" alt="${esc(r.title)}" loading="lazy">` : dish(FOODS.includes(r.art) ? r.art : ART[r.course], hash(r.title));
+export const pic = r => src(r.photo) ? `<img class="dish" src="${esc(src(r.photo))}" alt="${esc(r.title)}" loading="lazy">` : '';
 const FR = { .13: '⅛', .25: '¼', .33: '⅓', .38: '⅜', .5: '½', .63: '⅝', .67: '⅔', .75: '¾', .88: '⅞' };
 export const qty = n => { if (!n) return ''; const w = Math.floor(n + .001), f = Math.round((n - w) * 100) / 100, k = Object.keys(FR).find(x => Math.abs(x - f) < .011); return n >= 20 ? String(Math.round(n)) : k ? (w || '') + FR[k] : String(Math.round(n * 100) / 100); };
 // "1 1/2 cups flour (Pantry)" -> {q, u, n, c}
@@ -25,14 +24,14 @@ export function recipes() {
   const R = all('recipe'), q = st.q.toLowerCase();
   const list = R.filter(r => (st.c === 'All' || (st.c === 'Favourites' ? r.fav : r.course === st.c)) && (!q || (r.title + ' ' + r.ingredients.map(i => i.n).join(' ')).toLowerCase().includes(q)));
   const cs = ['All', 'Favourites', ...COURSES.filter(c => R.some(r => r.course === c))];
-  return head('Every recipe I make') + `<div class="sheetp"><div class="tools">${btn('newRecipe', 'Add a recipe', {}, 'go')}<label class="find"><span class="sr">Search recipes</span><input id="rc-q" type="search" placeholder="Search a dish or an ingredient" value="${esc(st.q)}" data-in="recQ"></label>${btn('pick', 'Pick for me', {}, 'soft')}</div>
-    <div class="chips" role="group" aria-label="Course">${cs.map(c => `<button type="button" aria-pressed="${st.c === c}" data-act="course" data-c="${c}">${c}</button>`).join('')}</div>
-    <div class="recs">${list.map(r => `<article><button type="button" class="bare" data-act="recipe" data-id="${esc(r.id)}">${pic(r)}<h3>${esc(r.title)}</h3><p>${num(r.prep) + num(r.cook)} min, ${num(r.cal)} calories</p><p><strong>${num(r.protein)}g</strong> protein, <strong>${num(r.carbs)}g</strong> carbs</p></button></article>`).join('') || `<p class="empty">${R.length ? 'No recipes match. Try another word or course.' : 'No recipes yet. Add the one you make most often.'}</p>`}</div></div>`;
+  const line = r => `<li><button type="button" class="dishline" data-act="recipe" data-id="${esc(r.id)}">${pic(r)}<span><b>${esc(r.title)}</b><small>${num(r.prep) + num(r.cook)} minutes, ${num(r.cal)} calories</small></span><em>${num(r.protein)}<small>g protein</small></em><em>${num(r.carbs)}<small>g carbs</small></em></button></li>`;
+  return head('Recipes', `${R.length} I know how to make`) + `<div class="tools">${btn('newRecipe', 'Add a recipe', {}, 'go')}<label class="find"><span class="sr">Search recipes</span><input id="rc-q" type="search" placeholder="Search a dish or an ingredient" value="${esc(st.q)}" data-in="recQ"></label>${btn('pick', 'Pick for me', {}, 'soft')}</div>
+    <div class="seg" role="group" aria-label="Course">${cs.map(c => `<button type="button" aria-pressed="${st.c === c}" data-act="course" data-c="${c}">${c}</button>`).join('')}</div>
+    <div class="recs">${COURSES.filter(c => list.some(r => r.course === c)).map(c => `<section><h2>${c}</h2><ul class="lines">${list.filter(r => r.course === c).map(line).join('')}</ul></section>`).join('') || `<p class="empty">${R.length ? 'No recipes match. Try another word or course.' : 'No recipes yet. Add the one you make most often.'}</p>`}</div>`;
 }
 VIEWS.recipe = id => {
   const r = get(id); if (!r) return ''; const s = st.serve[id] || num(r.servings) || 1, k = s / (num(r.servings) || 1);
-  return `<div class="rech">${pic(r)}<div><h2>${esc(r.title)}</h2><p>${esc(r.course)}</p><dl class="facts">${[['Prep', num(r.prep) + ' min'], ['Cook', num(r.cook) + ' min'], ['Calories', num(r.cal)]].map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl><div class="step">${btn('serve', '−', { id, n: s - 1 }, 'sq')}<b>${s} serving${s > 1 ? 's' : ''}</b>${btn('serve', '+', { id, n: s + 1 }, 'sq')}</div></div></div>
-    <dl class="macros">${[['Protein', r.protein], ['Carbs', r.carbs], ['Fat', r.fat], ['Fiber', r.fiber]].map(([a, b]) => `<div><dt>${a}</dt><dd>${num(b)}g</dd></div>`).join('')}</dl><p class="c"><small>Calories and macros are per serving</small></p>
+  return `<div class="rech${r.photo ? ' ph' : ''}">${pic(r)}<div><h2>${esc(r.title)}</h2><p>${esc(r.course)}. Numbers are for one serving.</p><dl class="facts">${[['Prep', num(r.prep) + ' min'], ['Cook', num(r.cook) + ' min'], ['Calories', num(r.cal)], ['Protein', num(r.protein) + 'g'], ['Carbs', num(r.carbs) + 'g'], ['Fat', num(r.fat) + 'g'], ['Fiber', num(r.fiber) + 'g']].map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl><div class="step">${btn('serve', '−', { id, n: s - 1 }, 'sq')}<b>${s} serving${s > 1 ? 's' : ''}</b>${btn('serve', '+', { id, n: s + 1 }, 'sq')}</div></div></div>
     <div class="two"><section><h3>Ingredients</h3><ul class="ing">${r.ingredients.map((i, n) => `<li class="${st.got.has(id + n) ? 'done' : ''}">${btn('got', `<b>${qty(i.q * k)} ${esc(i.u)}</b><span>${esc(i.n)}</span><small>${esc(i.c)}</small>`, { id: id + n }, 'bare')}</li>`).join('')}</ul></section><section><h3>Steps</h3><ol class="steps">${r.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol></section></div>
     <div class="row">${btn('favR', r.fav ? 'Remove from favourites' : 'Add to favourites', { id }, 'soft')}${btn('editRecipe', 'Edit', { id }, 'soft')}${/^https:\/\//.test(r.link || '') ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">Original recipe</a>` : ''}</div>`;
 };

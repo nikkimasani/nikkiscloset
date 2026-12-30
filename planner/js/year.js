@@ -1,4 +1,4 @@
-import { esc, pad, num, pct, today, daysIn, parse, nice, uid, bar, inYear, nextDate, PASTEL, MONTHS, DOW } from './lib.js';
+import { esc, pad, num, pct, today, daysIn, parse, nice, uid, bar, inYear, nextDate, INKS, MONTHS, DOW } from './lib.js';
 import { all, get, put, settings } from './store.js';
 import { A, C, FORMS, VIEWS, head, btn, check, openView, openForm, remove, saver } from './ui.js';
 
@@ -16,7 +16,7 @@ export function year() {
   const head7 = Array.from({ length: 7 }, (_, i) => `<i>${DOW[(i + ws) % 7][0]}</i>`).join('');
   const cal = MONTHS.map((m, i) => {
     const k = `${y}-${pad(i + 1)}`, off = (new Date(y, i, 1).getDay() - ws + 7) % 7;
-    return `<div class="cal" style="--c:${PASTEL[i % 6]}"><button type="button" class="calh" data-act="toMonth" data-m="${i}">${m}</button><div class="g">${head7}${'<i></i>'.repeat(off)}${Array.from({ length: daysIn(k) }, (_, d) => {
+    return `<div class="cal" style="--c:${INKS[i]}"><button type="button" class="calh" data-act="toMonth" data-m="${i}">${m}</button><div class="g">${head7}${'<i></i>'.repeat(off)}${Array.from({ length: daysIn(k) }, (_, d) => {
       const s = `${k}-${pad(d + 1)}`, ev = dates[s]; return `<button type="button" class="${s === now ? 'now' : ''}${ev ? ' ev' : tasks[s] ? ' has' : ''}" data-act="day" data-d="${s}" aria-label="${m} ${d + 1}${ev ? ', ' + esc(ev.map(e => e.title).join(', ')) : ''}"${ev ? ` data-tip="${esc(ev.map(e => e.title).join(', '))}"` : ''}>${d + 1}</button>`;
     }).join('')}</div></div>`;
   }).join('');
@@ -24,20 +24,19 @@ export function year() {
   const cols = MONTHS.map((m, i) => {
     const k = `${y}-${pad(i + 1)}`, n = daysIn(k), through = now.slice(0, 7) > k ? n : now.slice(0, 7) < k ? 0 : +now.slice(8), p = pct(through, n);
     const mt = Object.keys(tasks).filter(d => d.startsWith(k)).flatMap(d => tasks[d]), mg = all('mgoal').filter(g => g.month === k), dn = mt.filter(t => t.done).length;
-    return `<section class="mon" id="m-${i}" style="--c:${PASTEL[i % 6]}" aria-label="${m}"><h3>${m}</h3>
-      <div class="ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="40" class="v" stroke-dasharray="${p * 2.513} 252"/></svg><b>${p}%</b></div><p class="c">${through} of ${n} days gone</p>
+    return `<section class="mon" id="m-${i}" style="--c:${INKS[i]}" aria-label="${m}"><h3>${m}</h3>${bar(p)}
       <h4>Focus</h4><input id="focus-${k}" class="focus" type="text" value="${esc(get(`focus-${k}`)?.text ?? get(`s-focus-${k}`)?.text ?? '')}" placeholder="What matters this month?" aria-label="Focus for ${m}" data-ch="focus" data-m="${k}">
-      <h4>To-do list <small>${dn} of ${mt.length} done</small></h4>${bar(pct(dn, mt.length))}
+      <h4>To do list <small>${dn} of ${mt.length} done</small></h4>
       <ol class="days">${Array.from({ length: n }, (_, d) => { const s = `${k}-${pad(d + 1)}`; return `<li class="${s === now ? 'now' : ''}"><button type="button" class="dn" data-act="day" data-d="${s}" aria-label="Open ${dayName(s)}">${DOW[new Date(y, i, d + 1).getDay()]} <b>${pad(d + 1)}</b></button><ul>${(dates[s] || []).map(e => `<li class="evt">${esc(e.title)}</li>`).join('')}${(tasks[s] || []).map(taskRow).join('')}</ul></li>`; }).join('')}</ol>
       <h4>Goals</h4><ul class="list">${mg.map(g => `<li class="${g.done ? 'done' : ''}">${check('goal', g.done, g.text, { id: g.id })}<span>${esc(g.text)}</span>${btn('delGoal', '×', { id: g.id }, 'xs')}</li>`).join('')}</ul><input id="mg-${k}" type="text" placeholder="Add a goal, then press enter" aria-label="Add a goal for ${m}" data-add="mgoal" data-m="${k}"></section>`;
   }).join('');
-  return head('My whole year') + `<div class="sheetp"><div class="row"><div class="step">${btn('yr', '‹', { n: -1 }, 'sq')}<h2>${y}</h2>${btn('yr', '›', { n: 1 }, 'sq')}</div><label class="sel"><span>Week starts</span><select id="wk" data-ch="weekStart"><option value="0">Sunday</option><option value="1"${ws ? ' selected' : ''}>Monday</option></select></label></div>
-    <p class="yp">${Math.floor(gone / days * 100)}% of ${y} is behind me <small>${gone} of ${days} days</small></p>${bar(pct(gone, days), 'fat yel')}
+  return `<header class="head"><div class="step">${btn('yr', '‹', { n: -1 }, 'sq')}<h1>${y}</h1>${btn('yr', '›', { n: 1 }, 'sq')}</div><label class="sel"><span>Week starts</span><select id="wk" data-ch="weekStart"><option value="0">Sunday</option><option value="1"${ws ? ' selected' : ''}>Monday</option></select></label></header>
+    <div class="ruler" role="img" aria-label="${gone} of ${days} days gone">${MONTHS.map((m, i) => { const k = `${y}-${pad(i + 1)}`, n = daysIn(k), t = now.slice(0, 7); return `<span style="--c:${INKS[i]};flex:${n}"><i style="width:${t > k ? 100 : t < k ? 0 : +now.slice(8) / n * 100}%"></i></span>`; }).join('')}</div><p class="key">${gone ? `${gone} days gone, ${days - gone} left.` : `${days} days, none used yet.`} Filled days are birthdays and holidays. Underlined days have something to do.</p>
     <div class="cals">${cal}</div>
-    <div class="two"><section><div class="row"><h2>Birthdays and holidays</h2>${btn('newDate', 'Add a date', {}, 'soft')}</div><ul class="list dates">${evs.map(({ e, d }) => `<li><button type="button" class="bare line" data-act="editDate" data-id="${esc(e.id)}"><time>${nice(d)}</time><span>${esc(e.title)}</span><em class="${e.type === 'birthday' ? 'bd' : 'hd'}">${e.type === 'birthday' ? 'Birthday' : e.type === 'holiday' ? 'Holiday' : 'Date'}</em></button></li>`).join('') || '<li class="empty">Add a birthday so you don’t forget it.</li>'}</ul></section>
-    <section><h2>My goals</h2><p>${gd} of ${goals.length} done</p>${bar(pct(gd, goals.length), 'fat')}<ul class="list">${goals.map(g => `<li class="${g.done ? 'done' : ''}">${check('goal', g.done, g.text, { id: g.id })}<span>${esc(g.text)}</span>${btn('delGoal', '×', { id: g.id }, 'xs')}</li>`).join('')}</ul><input id="yg-add" type="text" placeholder="Add a goal, then press enter" aria-label="Add a goal for ${y}" data-add="ygoal"></section></div>
-    <div class="row months-h"><h2>Month by month</h2><div>${btn('slide', '‹', { n: -1 }, 'sq')}${btn('slide', '›', { n: 1 }, 'sq')}</div></div>
-    <div class="months" id="months" data-keep="months" tabindex="0" aria-label="Months">${cols}</div></div>`;
+    <div class="spread"><section><div class="row"><h2>Birthdays and holidays</h2>${btn('newDate', 'Add a date', {}, 'soft')}</div><ul class="list dates">${evs.map(({ e, d }) => `<li><button type="button" class="bare line" data-act="editDate" data-id="${esc(e.id)}"><time>${nice(d)}</time><span>${esc(e.title)}</span><em>${e.type === 'birthday' ? 'birthday' : e.type === 'holiday' ? 'holiday' : ''}</em></button></li>`).join('') || '<li class="empty">Add a birthday so you don’t forget it.</li>'}</ul></section>
+    <section><h2>My goals</h2><p>${gd} of ${goals.length} done</p><ul class="list">${goals.map(g => `<li class="${g.done ? 'done' : ''}">${check('goal', g.done, g.text, { id: g.id })}<span>${esc(g.text)}</span>${btn('delGoal', '×', { id: g.id }, 'xs')}</li>`).join('')}</ul><input id="yg-add" type="text" placeholder="Add a goal, then press enter" aria-label="Add a goal for ${y}" data-add="ygoal"></section></div>
+    <div class="row months-h"><h2>Every day</h2><div>${btn('slide', '‹', { n: -1 }, 'sq')}${btn('slide', '›', { n: 1 }, 'sq')}</div></div>
+    <div class="months" id="months" data-keep="months" tabindex="0" aria-label="Months">${cols}</div>`;
 }
 year.after = first => { if (first && st.y === +today().slice(0, 4)) goMonth(+today().slice(5, 7) - 1, 'auto'); };
 const goMonth = (i, behavior = 'smooth') => { const w = document.getElementById('months'), m = document.getElementById('m-' + i); if (w && m) w.scrollTo({ left: m.offsetLeft - w.offsetLeft, behavior }); };

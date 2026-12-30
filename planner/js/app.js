@@ -1,4 +1,4 @@
-import { store, connect } from './store.js';
+import { store, connect, settings } from './store.js';
 import { A, C, ui, drawView, openForm, openView, formState, toast } from './ui.js';
 import { home } from './home.js';
 import { books } from './books.js';
@@ -6,7 +6,7 @@ import { year } from './year.js';
 import { recipes } from './recipes.js';
 import { habits } from './habits.js';
 import { moneyTab, quickAdd } from './money.js';
-import { esc } from './lib.js';
+import { INKS } from './lib.js';
 
 const TABS = { home: ['Home', home], books: ['Books', books], year: ['Year', year], recipes: ['Recipes', recipes], habits: ['Habits', habits], money: ['Money', moneyTab] };
 const $ = id => document.getElementById(id), main = $('main');
@@ -21,7 +21,8 @@ function render() {
   if (typing()) { late = true; return; }
   late = false;
   const [, view] = TABS[ui.tab], first = drawn !== ui.tab, act = document.activeElement, keep = main.contains(act) && !first ? key(act) : null, sel = keep && act.type === 'search' ? act.selectionStart : null;
-  const scr = {}, quick = {}; if (!first) { main.querySelectorAll('[data-keep]').forEach(e => scr[e.dataset.keep] = e.scrollLeft); main.querySelectorAll('.quick input,.quick select,[data-add]').forEach(e => quick[e.id] = e.value); }
+  const scr = {}, quick = {}; if (!first) { main.querySelectorAll('[data-keep]').forEach(e => scr[e.dataset.keep] = e.scrollLeft); main.querySelectorAll('.quick input,.quick select,[data-add]').forEach(e => { if (e.matches('select') || e.value !== e.defaultValue) quick[e.id] = e.value; }); }
+  document.documentElement.style.setProperty('--i', INKS[(settings().ink || new Date().getMonth() + 1) - 1]);
   main.innerHTML = view(); drawn = ui.tab; main.className = 't-' + ui.tab;
   charts();
   for (const id in quick) { const e = $(id); if (e && quick[id]) { const o = e.value; e.value = quick[id]; if (e.value !== quick[id]) e.value = o; } }

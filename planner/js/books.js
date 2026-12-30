@@ -1,4 +1,4 @@
-import { esc, num, sum, pct, today, nice, hash, bar, stars, donut, columns, plant, DARK, PASTEL, MONTHS, clamp } from './lib.js';
+import { esc, num, sum, pct, today, nice, hash, stars, tally, columns, INKS, MONTHS, clamp } from './lib.js';
 import { all, get, put, settings, setSettings } from './store.js';
 import { A, C, FORMS, VIEWS, head, btn, select, openView, openForm, remove, saver, src, toast } from './ui.js';
 
@@ -8,31 +8,23 @@ const STATUS = [['reading', 'Reading now'], ['next', 'Up next'], ['finished', 'F
 const st = { by: 'genre', q: '', year: today().slice(0, 4) };
 export const progress = b => b.status === 'finished' ? 100 : clamp(pct(num(b.page), num(b.pages)), 0, 100);
 
-export function cover(b) {
-  if (src(b.photo)) return `<img class="cover" src="${esc(src(b.photo))}" alt="Cover of ${esc(b.title)}" loading="lazy">`;
-  const h = hash(b.title), bg = ['#23395d', '#8a4a35', '#1f6f5c', '#a8722d', '#4a4f6e', '#2b3338', '#6b5a45', '#2f6d9e'][h % 8], c = PASTEL[(h >>> 4) % 6];
-  const m = [`<circle cx="50" cy="96" r="34" fill="${c}"/>`, `<path fill="${c}" d="M0 150V96l34-30 22 24 18-14 26 26v48z"/>`, `<path fill="${c}" d="M50 124S18 102 18 82a16 16 0 0 1 32-5 16 16 0 0 1 32 5c0 20-32 42-32 42z"/>`, `<g fill="${c}"><rect x="12" y="66" width="9" height="84"/><rect x="33" y="84" width="9" height="66"/><rect x="54" y="60" width="9" height="90"/><rect x="75" y="76" width="9" height="74"/></g>`][(h >>> 7) % 4];
-  return `<span class="cover" style="background:${bg}" role="img" aria-label="${esc(b.title)} by ${esc(b.author)}"><svg viewBox="0 0 100 150" preserveAspectRatio="xMidYMax slice">${m}</svg><b>${esc(b.title)}</b><i>${esc(b.author)}</i></span>`;
+const cloth = b => INKS[hash(b.title) % 12];
+export const cover = b => src(b.photo) ? `<img class="cover" src="${esc(src(b.photo))}" alt="Cover of ${esc(b.title)}">` : `<span class="cover" style="--b:${cloth(b)}" aria-hidden="true"><span><b>${esc(b.title)}</b><i>${esc(b.author)}</i></span></span>`;
+// A book lying flat: as long as it has pages, inked in as far as it has been read.
+export function flat(b, max) {
+  const p = progress(b);
+  return `<button type="button" class="flat" data-act="book" data-id="${esc(b.id)}" style="--b:${cloth(b)};width:${clamp(num(b.pages) / max * 100, 58, 100)}%" aria-label="${esc(b.title)}, ${p}% read"><i style="width:${p}%"></i><span class="t">${esc(b.title)}</span><span class="t w" style="clip-path:inset(0 ${100 - p}% 0 0)" aria-hidden="true">${esc(b.title)}</span></button>`;
 }
-const mini = (b, sub) => `<button type="button" class="mini" data-act="book" data-id="${esc(b.id)}">${cover(b)}<b>${esc(b.title)}</b><span>${sub}</span></button>`;
 const group = (list, f) => { const m = new Map(); list.forEach(b => { const k = f(b) || 'Other'; m.set(k, (m.get(k) || 0) + 1); }); return m; };
 const top = (list, f) => [...group(list, f)].sort((a, b) => b[1] - a[1])[0]?.[0] || 'None yet';
-function parts(list, f, order) {
-  const m = group(list, f), known = order.filter(k => m.has(k)), extra = [...m.keys()].filter(k => !order.includes(k));
-  const out = known.filter(k => order.indexOf(k) < 5).map(k => ({ label: k, value: m.get(k), color: DARK[order.indexOf(k)] }));
-  const rest = [...known.filter(k => order.indexOf(k) >= 5), ...extra].reduce((t, k) => t + m.get(k), 0);
-  return rest ? [...out, { label: 'Other', value: rest, color: DARK[5] }] : out;
-}
 const RATE = ['5 stars', '4 stars', '3 stars', '2 stars', '1 star'];
 const rate = b => b.rating ? (b.rating > 1 ? b.rating + ' stars' : '1 star') : 'Not rated';
 
-function shelf(name, list, i) {
-  const spines = [...list].sort((a, b) => a.title.localeCompare(b.title)).map(b => {
-    const h = hash(b.title);
-    return `<button type="button" class="spine" style="--h:${96 + h % 32}px;height:var(--h);background:${PASTEL[h % 5]}" data-act="book" data-id="${esc(b.id)}" aria-label="${esc(b.title)} by ${esc(b.author)}" data-tip="${esc(b.title)}, ${esc(b.author)}"><span>${esc(b.title)}</span></button>`;
-  });
-  return `<div class="shelf"><h3>${esc(name)} <small>${list.length}</small></h3><div class="plank">${spines.join('')}${i % 3 ? '' : `<span class="dec">${plant}</span>`}</div></div>`;
-}
+const spine = b => {
+  const p = progress(b), ht = 132 + hash(b.title) % 44, w = clamp(Math.round(num(b.pages) / 11), 26, 60);
+  return `<button type="button" class="spine" style="--b:${cloth(b)};--w:${w - 4}px;width:${w}px;height:${ht}px" data-act="book" data-id="${esc(b.id)}" aria-label="${esc(b.title)} by ${esc(b.author)}" data-tip="${esc(b.title)}, ${num(b.pages)} pages${b.status === 'finished' ? '' : `, ${p}% read`}"><i style="height:${p}%"></i><span>${esc(b.title)}</span>${p ? `<u style="height:${p}%" aria-hidden="true"><span class="w" style="height:${ht - 18}px">${esc(b.title)}</span></u>` : ''}</button>`;
+};
+const shelf = (name, list) => `<div class="shelf"><div class="plank">${[...list].sort((a, b) => a.title.localeCompare(b.title)).map(spine).join('')}</div><h3>${esc(name)} <small>${list.length}</small></h3></div>`;
 
 export function books() {
   const B = all('book'), done = B.filter(b => b.status === 'finished'), owned = B.filter(b => b.status !== 'wishlist');
@@ -42,30 +34,27 @@ export function books() {
   const f = { genre: b => b.genre || 'Other', format: b => b.format || 'Other', rating: rate }[st.by], order = { genre: GENRES, format: FORMATS, rating: RATE }[st.by];
   const vis = owned.filter(hit), names = [...group(vis, f).keys()].sort((a, b) => (order.indexOf(a) + 1 || 99) - (order.indexOf(b) + 1 || 99));
   const by = s => B.filter(b => b.status === s && hit(b)), reading = by('reading'), next = by('next'), wish = by('wishlist'), fav = B.filter(b => b.fav && hit(b));
-  const row = (title, list, sub, empty) => `<section class="panel"><h2>${title}</h2>${list.length ? `<div class="minis">${list.map(b => mini(b, sub(b))).join('')}</div>` : `<p class="empty">${empty}</p>`}</section>`;
-  const month = MONTHS.map((_, i) => inY.filter(b => +b.end.slice(5, 7) === i + 1).length);
-  return head('Every book I read') + `<div class="navy">
-    <div class="tools">${btn('newBook', 'Add a book', {}, 'go')}<label class="find"><span class="sr">Search books</span><input id="bk-q" type="search" placeholder="Search title or author" value="${esc(st.q)}" data-in="bookQ"></label></div>
-    <dl class="kpis">${[['In my library', owned.length], ['Finished', done.length], ['Pages read', sum(B, b => b.status === 'finished' ? b.pages : b.page).toLocaleString()], ['Top genre', top(done, b => b.genre)], ['Top format', top(done, b => b.format)], ['Top author', top(done, b => b.author)]].map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>
-    <section class="panel"><h2>What I’m reading</h2>${reading.length ? `<div class="reading">${reading.map(b => `<article><button type="button" class="bare" data-act="book" data-id="${esc(b.id)}">${cover(b)}</button><div><h3>${esc(b.title)}</h3><p>${esc(b.author)}</p>${bar(progress(b))}
-      <p class="pg"><label>Page <input id="pg-${esc(b.id)}" type="number" inputmode="numeric" min="0" max="${num(b.pages)}" value="${num(b.page)}" data-ch="page" data-id="${esc(b.id)}"></label> of ${num(b.pages)}, ${progress(b)}%</p>${btn('finish', 'I finished it', { id: b.id }, 'soft')}</div></article>`).join('')}</div>` : `<p class="empty">Nothing on the go. Open a book from Up next and press Start reading.</p>`}</section>
-    <section class="panel goal"><div class="row"><h2>My goal</h2>${select('bk-y', years, st.year, 'Year', 'bookYear')}</div>
-      <p class="big"><b>${inY.length}</b> of <input id="bk-goal" type="number" inputmode="numeric" min="1" value="${goal}" aria-label="Books I want to finish in ${esc(st.year)}" data-ch="bookGoal"> books finished in ${esc(st.year)}</p>${bar(pct(inY.length, goal), 'fat')}
-      <div data-chart="months"></div><script type="application/json">${JSON.stringify(month)}</script></section>
-    <section class="shelves"><div class="row"><h2>My shelves</h2><div class="seg" role="group" aria-label="Group shelves by">${[['genre', 'Genre'], ['format', 'Format'], ['rating', 'Rating']].map(([k, t]) => `<button type="button" aria-pressed="${st.by === k}" data-act="shelfBy" data-by="${k}">${t}</button>`).join('')}</div></div>
-      <div class="split"><div class="case">${names.map((n, i) => shelf(n, vis.filter(b => f(b) === n), i)).join('') || `<p class="empty">${q ? 'No books match that search.' : 'Your shelves are empty. Add your first book above.'}</p>`}</div>
-      <div class="panel">${donut(parts(owned, f, order.filter(x => x !== 'Other')), owned.length)}</div></div></section>
-    ${row('Up next', next, b => esc(b.author), 'Add books you own and want to read next.')}
-    ${row('Wishlist', wish, b => b.price ? `<strong>${cash(b.price)}</strong>` : esc(b.author), 'Save books you want to buy.')}
-    ${row('My favourites', fav, b => stars(b.rating), 'Open a book and press Add to favourites.')}</div>`;
+  const row = (title, list, sub, empty) => `<section><h2>${title}</h2>${list.length ? `<ul class="lines">${list.map(b => `<li><button type="button" class="line" data-act="book" data-id="${esc(b.id)}">${src(b.photo) ? cover(b) : ''}<span>${esc(b.title)}<small>${esc(b.author)}</small></span><em>${sub(b)}</em></button></li>`).join('')}</ul>` : `<p class="empty">${empty}</p>`}</section>`;
+  const month = MONTHS.map((_, i) => inY.filter(b => +b.end.slice(5, 7) === i + 1).length), max = Math.max(1, ...reading.map(b => num(b.pages)));
+  const counts = [...group(owned, f)].sort((a, b) => b[1] - a[1]);
+  return head('Books', `${done.length} read, ${owned.length - done.length} to go`) + `<div class="tools">${btn('newBook', 'Add a book', {}, 'go')}<label class="find"><span class="sr">Search books</span><input id="bk-q" type="search" placeholder="Search title or author" value="${esc(st.q)}" data-in="bookQ"></label></div>
+    <section class="shelves"><div class="case">${names.map(n => shelf(n, vis.filter(b => f(b) === n))).join('') || `<p class="empty">${q ? 'No books match that search.' : 'Your shelf is empty. Add the book you’re reading now.'}</p>`}</div>
+      <div class="row"><p class="key">Thicker books have more pages. A book fills with ink as you read it.</p><div class="seg" role="group" aria-label="Group shelves by">${[['genre', 'Genre'], ['format', 'Format'], ['rating', 'Rating']].map(([k, t]) => `<button type="button" aria-pressed="${st.by === k}" data-act="shelfBy" data-by="${k}">${t}</button>`).join('')}</div></div></section>
+    <div class="spread"><div><section><h2>Reading now</h2>${reading.length ? `<div class="reading">${reading.map(b => `<article>${flat(b, max)}<p class="pg"><label>I’m on page <input id="pg-${esc(b.id)}" type="number" inputmode="numeric" min="0" max="${num(b.pages)}" value="${num(b.page)}" data-ch="page" data-id="${esc(b.id)}"></label> of ${num(b.pages)}<em>${progress(b)}%</em>${btn('finish', 'Finished it', { id: b.id }, 'soft')}</p></article>`).join('')}</div>` : `<p class="empty">Nothing on the go. Open a book and press Start reading.</p>`}</section>
+    <section class="goal"><div class="row"><h2>My goal</h2>${select('bk-y', years, st.year, 'Year', 'bookYear')}</div>
+      <p class="big"><b>${inY.length}</b> of <input id="bk-goal" type="number" inputmode="numeric" min="1" value="${goal}" aria-label="Books I want to finish in ${esc(st.year)}" data-ch="bookGoal"> books</p><div data-chart="months"></div><script type="application/json">${JSON.stringify(month)}</script></section>
+    <section><h2>What I own, by ${st.by}</h2>${tally(counts)}<p class="key">${sum(B, b => b.status === 'finished' ? b.pages : b.page).toLocaleString()} pages read. Most read author: ${esc(top(done, b => b.author))}.</p></section></div>
+    <div>${row('Up next', next, b => `${num(b.pages)} pages`, 'Add books you own and want to read next.')}
+    ${row('Want to buy', wish, b => b.price ? cash(b.price) : '', 'Save books you want to buy.')}
+    ${row('Favourites', fav, b => stars(b.rating), 'Open a book and press Add to favourites.')}</div></div>`;
 }
 const cash = v => new Intl.NumberFormat(undefined, { style: 'currency', currency: settings().currency }).format(num(v));
-books.charts = { months: (w, el) => { const v = JSON.parse(el.nextElementSibling.textContent); return columns(w, v, MONTHS.map(m => m.slice(0, w < 480 ? 1 : 3)), { color: DARK[0], tip: i => `${MONTHS[i]}: ${v[i]} finished` }); } };
+books.charts = { months: (w, el) => { const v = JSON.parse(el.nextElementSibling.textContent); return columns(w, v, MONTHS.map(m => m.slice(0, w < 480 ? 1 : 3)), { tip: i => `${MONTHS[i]}: ${v[i]} finished` }); } };
 
 VIEWS.book = id => {
   const b = get(id); if (!b) return '';
   return `<div class="bookv">${cover(b)}<div><h2>${esc(b.title)}</h2><p>${esc(b.author)}</p><div class="rate" role="group" aria-label="My rating">${[1, 2, 3, 4, 5].map(i => `<button type="button" class="${i <= b.rating ? 'on' : ''}" aria-label="${i} star${i > 1 ? 's' : ''}" aria-pressed="${i === num(b.rating)}" data-act="rate" data-id="${esc(id)}" data-n="${i}">★</button>`).join('')}</div>
-    ${b.status === 'wishlist' ? '' : bar(progress(b)) + `<p>${b.status === 'finished' ? `${num(b.pages)} pages` : `Page ${num(b.page)} of ${num(b.pages)}`}</p>`}</div></div>
+    ${b.status === 'wishlist' ? '' : `<p>${b.status === 'finished' ? `${num(b.pages)} pages` : `Page ${num(b.page)} of ${num(b.pages)}`}</p>`}</div></div>
     <dl class="facts">${[['Shelf', STATUS.find(s => s[0] === b.status)?.[1]], ['Genre', b.genre], ['Format', b.format], ['Started', nice(b.start)], ['Finished', nice(b.end)], ['Price', b.price ? cash(b.price) : '']].filter(x => x[1]).map(([a, c]) => `<div><dt>${a}</dt><dd>${esc(c)}</dd></div>`).join('')}</dl>
     <h3>What I thought</h3><p>${b.review ? esc(b.review) : '<span class="empty">No review yet. Press Edit to write one.</span>'}</p>${b.quote ? `<h3>Favourite quote</h3><blockquote>${esc(b.quote)}</blockquote>` : ''}
     <div class="row">${b.status === 'reading' ? btn('finish', 'I finished it', { id }, 'go') : b.status !== 'finished' ? btn('start', 'Start reading', { id }, 'go') : ''}${btn('fav', b.fav ? 'Remove from favourites' : 'Add to favourites', { id }, 'soft')}${btn('editBook', 'Edit', { id }, 'soft')}</div>`;
