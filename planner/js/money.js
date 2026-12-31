@@ -1,6 +1,6 @@
 import { esc, num, sum, pct, today, uid, pad, daysIn, shiftMonth, monthName, addDays, nice, bar, tally, donut, flow, icon, COLORS, clamp } from './lib.js';
 import { all, get, put, del, settings, setSettings } from './store.js';
-import { A, C, FORMS, page, segs, group, stepper, btn, check, select, openForm, remove, saver, toast } from './ui.js';
+import { A, C, FORMS, page, at, segs, group, stepper, btn, check, select, openForm, remove, saver, toast } from './ui.js';
 
 export const G = [['income', 'Income'], ['expense', 'Expenses'], ['bill', 'Bills'], ['debt', 'Debt'], ['saving', 'Savings']];
 export const money = (v, d = 2) => new Intl.NumberFormat(undefined, { style: 'currency', currency: settings().currency, minimumFractionDigits: d, maximumFractionDigits: d }).format(num(v));
@@ -20,15 +20,16 @@ const COL = { expense: COLORS[0], bill: COLORS[1], saving: COLORS[2], debt: COLO
 export function moneyTab() {
   st.m ||= current();
   const b = budget(st.m), { spent, plan, by, cats, tx, roll } = b, s = settings(), had = spent.income + roll;
-  const top = page('Money', { add: ['newTx', 'Add money in or out'], seg: segs('monTab', [['now', 'Overview'], ['plan', 'Budget'], ['list', 'Entries']], st.v, 'Money') }) + stepper('bm', monthName(st.m));
+  const lvl = clamp(had > 0 ? b.left / had : 0, 0, 1);
+  const top = page('The vault', { room: 'vault', scene: `<img class="gold" src="rooms/vault-gold.webp" alt="" style="clip-path:inset(${(67.4 - lvl * 15.2).toFixed(1)}% 0 0 0)"><div class="engr"><span>Left to spend</span><b>${money(b.left)}</b><span>${had > 0 ? `${Math.round(lvl * 100)}% of the gold is still here` : 'Add your income to fill the vault'}</span></div>`, add: ['newTx', 'Add money in or out'], seg: segs('monTab', [['now', 'Overview'], ['plan', 'Budget'], ['list', 'Entries']], st.v, 'Money') }) + stepper('bm', monthName(st.m));
   if (!cats.length) return top + `<div class="card blank"><p>Start with common categories like rent and groceries. Then tap each one to put in your own amount.</p>${btn('starters', 'Set up my budget', {}, 'pill')}</div>`;
   if (st.v === 'now') {
     const big = cats.filter(c => ['expense', 'bill', 'debt'].includes(c.group) && by[c.id] > 0).sort((x, y) => by[y.id] - by[x.id]).slice(0, 10), inNow = today() >= b.from && today() <= b.to, days = Math.max(1, Math.round((new Date(b.to) - new Date(today())) / 864e5) + 1);
     const parts = ['expense', 'bill', 'saving', 'debt'].map(g => ({ label: G.find(x => x[0] === g)[1], value: Math.round(spent[g] * 100) / 100, color: COL[g] }));
-    return top + `<div class="cols"><div>${group('Left to spend', `<div class="pad"><p class="huge">${money(b.left)}</p>${bar(pct(b.out, had), 'green')}<dl class="two"><div><dt>Came in</dt><dd>${money(had)}</dd></div><div><dt>Spent</dt><dd>${money(b.out)}</dd></div></dl></div>`, { cls: 'left', foot: b.left < 0 ? 'You’ve spent more than came in.' : inNow && days === 1 ? 'Today is the last day of this month’s budget.' : inNow ? `About ${money(b.left / days)} a day until ${nice(b.to)}.` : '' })}
+    return top + `<div class="cols"><div>${group('This month', `<div class="pad">${bar(pct(b.out, had), 'green')}<dl class="two"><div><dt>Came in</dt><dd>${money(had)}</dd></div><div><dt>Spent</dt><dd>${money(b.out)}</dd></div></dl></div>`, { cls: 'left', foot: b.left < 0 ? 'You’ve spent more than came in.' : inNow && days === 1 ? 'Today is the last day of this month’s budget.' : inNow ? `About ${money(b.left / days)} a day until ${nice(b.to)}.` : '' })}
       ${group('Where it goes', `<div class="pad pie">${donut(parts, money(b.out, 0), 'spent', v => money(v, 0))}<ul class="legend">${parts.map(p => `<li><i style="background:${p.color}"></i><span>${p.label}</span><em>${money(p.value, 0)}</em></li>`).join('')}</ul></div>`)}</div>
       <div>${group('Biggest spends', `<div class="pad">${big.length ? tally(big.map(c => [c.name, by[c.id]]), v => money(v, 0)) : '<p class="sub">Your top 10 will show here.</p>'}</div>`)}</div></div>
-      ${group('Day by day', `<div class="pad"><ul class="legend in"><li><i style="background:${COLORS[2]}"></i><span>In</span></li><li><i style="background:${COLORS[1]}"></i><span>Out</span></li></ul><div data-chart="daily"></div></div>`)}`;
+      ${group('Day by day', `<div class="pad"><ul class="legend in"><li><i style="background:${COLORS[0]}"></i><span>In</span></li><li><i style="background:${COLORS[1]}"></i><span>Out</span></li></ul><div data-chart="daily"></div></div>`)}`;
   }
   if (st.v === 'plan') {
     const table = ([g, name]) => group(name, `<ul class="rows">${cats.filter(c => c.group === g).map(c => { const v = num(by[c.id]), over = g !== 'income' && g !== 'saving' && v > num(c.budget) + .004; return `<li>${g === 'bill' ? check('payBill', v > 0, `${c.name} paid`, { id: c.id }) : ''}<button type="button" class="tap cat" data-act="editCat" data-id="${esc(c.id)}"><span>${esc(c.name)}${c.due ? `<small>Due on day ${c.due}</small>` : ''}</span><em class="${over ? 'over' : ''}">${money(v, 0)}<small>of ${money(c.budget, 0)}${over ? ', over' : ''}</small></em>${bar(pct(v, num(c.budget)), over ? 'red' : '')}</button></li>`; }).join('')}<li>${btn('newCat', `${icon('plus')}<span>Add to ${name.toLowerCase()}</span>`, { g }, 'tap addrow')}</li></ul>`, { cls: 'gt', right: `<span class="sub">${money(spent[g], 0)} of ${money(plan[g], 0)}</span>` });

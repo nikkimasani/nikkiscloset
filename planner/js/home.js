@@ -1,6 +1,6 @@
 import { esc, num, pct, today, nice, parse, bar, icon, MONTHS } from './lib.js';
 import { all, settings, backup, restore, clearSamples, setSettings } from './store.js';
-import { A, FORMS, page, group, addLine, btn, check, openForm, toast } from './ui.js';
+import { A, FORMS, page, at, group, addLine, btn, check, openForm, toast } from './ui.js';
 import { cover, progress } from './books.js';
 import { taskRow, upcoming } from './year.js';
 import { thumb } from './recipes.js';
@@ -13,10 +13,11 @@ export function home() {
   const s = settings(), t = today(), d = parse(t), ts = all('task').filter(x => x.date === t), late = all('task').filter(x => x.date < t && !x.done).length;
   const H = habitsOf('day'), R = all('book').filter(b => b.status === 'reading'), b = budget(), rs = all('recipe').filter(r => r.course !== 'Drink'), r = rs[(st.r + d.getDate()) % (rs.length || 1)], had = b.roll + b.spent.income;
   const away = x => { const n = Math.round((parse(x) - d) / 864e5); return n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : `${n} days`; };
-  return page(s.name ? `Hi, ${esc(s.name)}` : 'Today', { over: `${DAYS[d.getDay()]}, ${MONTHS[d.getMonth()]} ${d.getDate()}` }) + `
+  const h = new Date().getHours(), open = ts.filter(x => !x.done).length;
+  return page(`Good ${h < 12 ? 'morning' : h < 18 ? 'afternoon' : 'evening'}${s.name ? `, ${esc(s.name)}` : ''}`, { room: 'hall', sub: open ? `${open} ${open === 1 ? 'thing' : 'things'} to do today` : 'Nothing left to do today', scene: `<div class="mirror" style="${at(38, 24, 24, 26)}"><span>${DAYS[d.getDay()]}</span><b>${d.getDate()}</b><span>${MONTHS[d.getMonth()]}</span></div>` }) + `
   ${s.samples !== false ? `<div class="card eg"><p>Everything here is an example, so you can look around.</p>${btn('clear', 'Start with my own', {}, 'pill')}</div>` : ''}
   <div class="cols"><div>
-    ${group('To do', `<ul class="rows">${ts.map(taskRow).join('')}${addLine('home-add', 'task', 'Add a task', `data-d="${t}"`)}</ul>`, { cls: 'h-today', right: more('year', 'Calendar'), foot: late ? `${late} older ${late > 1 ? 'tasks' : 'task'} not done. ${btn('moveLate', 'Move to today', {}, 'link')}` : '' })}
+    ${group('To do', `<ul class="rows">${ts.map(taskRow).join('')}${addLine('home-add', 'task', 'Add a task', `data-d="${t}"`)}</ul>`, { cls: 'h-today', right: more('year', 'The study'), foot: late ? `${late} older ${late > 1 ? 'tasks' : 'task'} not done. ${btn('moveLate', 'Move to today', {}, 'link')}` : '' })}
     ${group('Habits', H.length ? `<ul class="rows">${H.map(x => { const o = isOn(x.id, t), n = streak(x.id); return `<li>${check('tick', o, x.name, { h: x.id, m: t.slice(0, 7), d: +t.slice(8) })}<span>${esc(x.name)}</span><em>${n > 1 ? n + ' day streak' : ''}</em></li>`; }).join('')}</ul>` : `<div class="blank"><p>What do you want to do every day?</p>${btn('newHabit', 'Add a habit', { f: 'day' }, 'pill')}</div>`, { cls: 'h-hab', right: more('habits', 'See all') })}
   </div><div>
     ${group('Left to spend', `<div class="pad"><p class="huge">${money(b.left)}</p>${bar(pct(b.out, had), 'green')}<p class="sub">${money(b.out, 0)} spent of ${money(had, 0)}</p>${btn('newTx', 'Add spending', {}, 'pill')}</div>`, { cls: 'h-money', right: more('money', 'See all') })}

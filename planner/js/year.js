@@ -1,6 +1,6 @@
 import { esc, pad, num, today, daysIn, parse, nice, uid, icon, shiftMonth, inYear, nextDate, MCOL, MONTHS, DOW } from './lib.js';
 import { all, get, put, settings } from './store.js';
-import { A, C, FORMS, page, segs, group, addLine, stepper, btn, check, select, openForm, remove, saver } from './ui.js';
+import { A, C, FORMS, page, at, segs, group, addLine, stepper, btn, check, select, openForm, remove, saver } from './ui.js';
 
 const st = { v: 'month', m: today().slice(0, 7), d: today() };
 export const taskRow = t => `<li class="${t.done ? 'done' : ''}">${check('task', t.done, t.text, { id: t.id })}<button type="button" class="tap" data-act="editTask" data-id="${esc(t.id)}"><span>${esc(t.text)}</span></button></li>`;
@@ -11,7 +11,9 @@ export function year() {
   const y = +st.m.slice(0, 4), now = today(), ws = num(settings().weekStart), tasks = {}, dates = {};
   all('task').forEach(t => { (tasks[t.date] ||= []).push(t); });
   const evs = all('date').map(e => ({ e, d: inYear(e, y) })).filter(x => x.d).sort((a, b) => a.d < b.d ? -1 : 1); evs.forEach(x => (dates[x.d] ||= []).push(x.e));
-  const top = page('Calendar', { add: st.v === 'dates' ? ['newDate', 'Add a birthday or date'] : ['newTask', 'Add a task'], seg: segs('calTab', [['month', 'Month'], ['year', 'Year'], ['dates', 'Birthdays']], st.v, 'Calendar') });
+  const wall = MONTHS.map((m, i) => { const k = `${y}-${pad(i + 1)}`, T = Object.keys(tasks).filter(d => d.startsWith(k)).flatMap(d => tasks[d]), left = T.filter(t => !t.done).length, ev = evs.filter(x => x.d.startsWith(k)).length;
+    return `<button type="button" class="fr ${k === now.slice(0, 7) ? 'lit' : ''} ${st.v === 'month' && k === st.m ? 'on' : ''}" style="${at(7.4 + (i % 3) * 30.6, 19.5 + Math.floor(i / 3) * 10.93, 24, 7.6)}" data-act="toMonth" data-m="${k}" aria-label="Open ${m} ${y}"><b>${m}</b><span>${left ? `${left} to do` : T.length ? 'All done' : ''}${ev ? `<i>${ev} ${ev > 1 ? 'dates' : 'date'}</i>` : ''}</span></button>`; }).join('');
+  const top = page('The study', { room: 'study', sub: String(y), scene: wall, add: st.v === 'dates' ? ['newDate', 'Add a birthday or date'] : ['newTask', 'Add a task'], seg: segs('calTab', [['month', 'Month'], ['year', 'Year'], ['dates', 'Birthdays']], st.v, 'Calendar') });
   const grid = (k, big) => { const n = daysIn(k), off = (parse(k + '-01').getDay() - ws + 7) % 7;
     return `<div class="g ${big ? 'big' : ''}">${Array.from({ length: 7 }, (_, i) => `<i>${DOW[(i + ws) % 7][0]}</i>`).join('')}${'<span></span>'.repeat(off)}${Array.from({ length: n }, (_, d) => {
       const s = `${k}-${pad(d + 1)}`, ev = dates[s], ts = tasks[s], c = `${s === now ? 'now' : ''} ${big && s === st.d ? 'sel' : ''}`;
@@ -33,7 +35,7 @@ export function year() {
   return top + group('', `<ul class="rows">${evs.map(({ e, d }) => `<li><button type="button" class="tap" data-act="editDate" data-id="${esc(e.id)}"><time style="color:${MCOL[+d.slice(5, 7) - 1]}"><b>${+d.slice(8)}</b>${MONTHS[+d.slice(5, 7) - 1].slice(0, 3)}</time><span>${esc(e.title)}<small>${e.type === 'birthday' ? 'Birthday' : e.type === 'holiday' ? 'Holiday' : ''}</small></span>${icon('next')}</button></li>`).join('') || `<li class="sub">Add a birthday so you don’t forget it.</li>`}</ul>`) + group('', `<div class="pad">${select('wk', [[0, 'Sunday'], [1, 'Monday']], ws, 'Weeks start on', 'weekStart')}</div>`);
 }
 A.calTab = d => { st.v = d.v; return true; };
-A.toMonth = d => { st.v = 'month'; st.m = d.m; scrollTo(0, 0); return true; };
+A.toMonth = d => { st.v = 'month'; st.m = d.m; return true; };
 A.mo = d => { st.m = shiftMonth(st.m, +d.n); return true; };
 A.day = d => { st.d = d.d; st.m = d.d.slice(0, 7); return true; };
 A.task = d => { const t = get(d.id); put({ ...t, done: !t.done }); }; A.goal = A.task;

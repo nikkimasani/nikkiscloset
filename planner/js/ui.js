@@ -20,8 +20,10 @@ export function remove(ids, label) {
   if (del(...old.map(d => d.id))) toast(`Deleted ${label}`, () => put(...old));
 }
 
-// A screen: large title, an add button, and an optional switch between its parts.
-export const page = (title, { over = '', add, seg = '' } = {}) => `<header class="head"><div>${over ? `<p>${over}</p>` : ''}<h1>${title}</h1></div>${add ? `<button type="button" class="plus" data-act="${add[0]}"${Object.entries(add[2] || {}).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('')} aria-label="${esc(add[1])}">${icon('plus')}</button>` : ''}</header>${seg}`;
+// Every tab is a room. `scene` is what stands in it; the lists follow underneath.
+export const page = (title, { room, sub = '', scene = '', add, seg = '' } = {}) => `<div class="room r-${room}"><div class="pic"><img src="rooms/${room}.jpg" alt="" width="760" height="1352">${scene}</div><header><h1>${title}</h1>${sub ? `<p>${sub}</p>` : ''}</header></div>
+  ${seg || add ? `<div class="bar2">${seg}${add ? `<button type="button" class="plus" data-act="${add[0]}"${Object.entries(add[2] || {}).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('')} aria-label="${esc(add[1])}">${icon('plus')}</button>` : ''}</div>` : ''}`;
+export const at = (x, y, w, h) => `left:${x}%;top:${y}%;width:${w}%;height:${h}%`;
 export const segs = (act, opts, cur, label) => `<div class="seg" role="group" aria-label="${label}">${opts.map(([k, t]) => `<button type="button" aria-pressed="${k === cur}" data-act="${act}" data-v="${esc(k)}">${esc(t)}</button>`).join('')}</div>`;
 // A titled white group of rows, as in a phone's settings.
 export const group = (title, body, { right = '', foot = '', cls = '' } = {}) => `<section class="${cls}">${title ? `<div class="gh"><h2>${title}</h2>${right}</div>` : ''}<div class="card">${body}</div>${foot ? `<p class="foot">${foot}</p>` : ''}</section>`;

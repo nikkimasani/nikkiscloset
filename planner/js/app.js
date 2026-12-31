@@ -6,13 +6,12 @@ import { year } from './year.js';
 import { recipes } from './recipes.js';
 import { habits } from './habits.js';
 import { moneyTab } from './money.js';
-import { icon } from './lib.js';
 
-const TABS = { home: ['Today', home], books: ['Books', books], year: ['Calendar', year], recipes: ['Recipes', recipes], habits: ['Habits', habits], money: ['Money', moneyTab] };
+const TABS = { home: ['Hall', home], books: ['Library', books], recipes: ['Kitchen', recipes], year: ['Study', year], habits: ['Studio', habits], money: ['Vault', moneyTab] };
 const $ = id => document.getElementById(id), main = $('main');
 let drawn = null, late = false;
 
-$('tabs').innerHTML = Object.entries(TABS).map(([k, [n]]) => `<a href="#${k}">${icon(k)}<span>${n}</span></a>`).join('');
+$('tabs').innerHTML = Object.entries(TABS).map(([k, [n]]) => `<a href="#${k}">${n}</a>`).join('');
 const typing = () => { const a = document.activeElement; return main.contains(a) && a.matches('input:not([type=search]),select') && a.dataset.dirty; };
 
 function render() {
@@ -22,7 +21,7 @@ function render() {
   late = false;
   const [, view] = TABS[ui.tab], first = drawn !== ui.tab, act = document.activeElement, keep = main.contains(act) && !first ? key(act) : null, sel = keep && act.type === 'search' ? act.selectionStart : null;
   const scr = {}, quick = {}; if (!first) { main.querySelectorAll('[data-keep]').forEach(e => scr[e.dataset.keep] = e.scrollLeft); main.querySelectorAll('[data-add]').forEach(e => { if (e.value) quick[e.id] = e.value; }); }
-  main.innerHTML = view(); drawn = ui.tab; main.className = 't-' + ui.tab;
+  main.innerHTML = view(); drawn = ui.tab; main.className = 't-' + ui.tab; if (first) main.firstElementChild.classList.add('enter');
   charts();
   for (const id in quick) { const e = $(id); if (e && quick[id]) { const o = e.value; e.value = quick[id]; if (e.value !== quick[id]) e.value = o; } }
   main.querySelectorAll('[data-keep]').forEach(e => { if (e.dataset.keep in scr) e.scrollLeft = scr[e.dataset.keep]; });
@@ -64,3 +63,4 @@ hot?.snapshot?.(() => ({ tab: ui.tab, view: ui.view, form: formState() }));
 hot?.ready ? hot.ready(start) : start(hot?.data);
 // A planner left open overnight moves on to the new day by itself.
 let day = new Date().toDateString(); setInterval(() => { const n = new Date().toDateString(); if (n !== day) { day = n; render(); } }, 60000);
+for (const r of ['library.jpg', 'kitchen.jpg', 'study.jpg', 'studio.jpg', 'vault.jpg', 'vault-gold.webp']) new Image().src = 'rooms/' + r; // so walking between rooms is instant

@@ -29,9 +29,9 @@ export function inYear(ev, y) {
   return md === '02-29' && daysIn(`${y}-02`) < 29 ? `${y}-02-28` : `${y}-${md}`;
 }
 
-export const COLORS = ['#0a78f0', '#e8590c', '#2b9e5b', '#8a5be0', '#d99a00', '#8e8e93'];
+export const COLORS = ['#4f8fd0', '#cf7038', '#8a7ad0', '#b98a24', '#2f9c88', '#a08c74'];
 // Months are colour-coded, in the order of the year.
-export const MCOL = ['#0062cc', '#c42f60', '#1f7d45', '#8f5e00', '#7a4bd0', '#94593a', '#08709a', '#c03c08', '#367c28', '#7f5400', '#5d47bb', '#b92424'];
+export const MCOL = ['#8fb8e8', '#e8a0a0', '#9ccf9c', '#e8c46b', '#c0a8ea', '#dca883', '#7fcbd6', '#f0a07a', '#b3cc7a', '#e6b25c', '#b4b0ea', '#ee9a8c'];
 
 const I = {
   home: '<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>', books: '<path d="M5 4h4v16H5zM9 4h4v16H9zM14 5.500l3.800-1 3.700 15-3.800 1z"/>', year: '<path d="M4 6h16v14H4zM4 10.500h16M8.500 3.500V8M15.500 3.500V8"/>', recipes: '<path d="M7 3v7M4.500 3v5a2.500 2.500 0 0 0 5 0V3M7 10.500V21M17 21v-7h-3V8c0-3 1.500-5 3-5z"/>',
@@ -63,5 +63,5 @@ export function columns(w, vals, labels, tip) {
 export function flow(w, up, down, labels, fmt) {
   const h = 220, l = 34, b = 24, t = 8, n = labels.length, a = Math.max(1, ...up), z = Math.max(1, ...down), k = (h - b - t) / (a + z), y0 = t + a * k, cw = (w - l) / n, st = step(Math.max(a, z)), every = Math.ceil(n / Math.max(2, Math.floor(w / 90)));
   let g = ''; for (let v = -Math.floor(z / st) * st; v <= a; v += st) g += `<line class="${v ? 'grid' : 'axis'}" x1="${l}" x2="${w}" y1="${y0 - v * k}" y2="${y0 - v * k}"/><text class="sub" x="${l - 8}" y="${y0 - v * k + 4}" text-anchor="end">${Math.abs(v) >= 1000 ? Math.abs(v) / 1000 + 'k' : Math.abs(v)}</text>`;
-  return `<svg width="${w}" height="${h}" role="img" aria-label="Money in and out for each day">${g}${labels.map((x, i) => { const X = l + i * cw, W = Math.max(2, cw - 2); return `<g class="hov" data-tip="${esc(x)}: in ${esc(fmt(up[i]))}, out ${esc(fmt(down[i]))}"><rect class="hit" x="${X}" y="0" width="${cw}" height="${h - b}"/>${up[i] ? `<path fill="${COLORS[2]}" d="${cap(X + 1, y0, W, up[i] * k)}"/>` : ''}${down[i] ? `<path fill="${COLORS[1]}" d="${cap(X + 1, y0, W, -Math.max(2, down[i] * k))}"/>` : ''}${i % every ? '' : `<text class="sub" x="${X}" y="${h - 5}">${esc(x)}</text>`}</g>`; }).join('')}</svg>`;
+  return `<svg width="${w}" height="${h}" role="img" aria-label="Money in and out for each day">${g}${labels.map((x, i) => { const X = l + i * cw, W = Math.max(2, cw - 2); return `<g class="hov" data-tip="${esc(x)}: in ${esc(fmt(up[i]))}, out ${esc(fmt(down[i]))}"><rect class="hit" x="${X}" y="0" width="${cw}" height="${h - b}"/>${up[i] ? `<path fill="${COLORS[0]}" d="${cap(X + 1, y0, W, up[i] * k)}"/>` : ''}${down[i] ? `<path fill="${COLORS[1]}" d="${cap(X + 1, y0, W, -Math.max(2, down[i] * k))}"/>` : ''}${i % every ? '' : `<text class="sub" x="${X}" y="${h - 5}">${esc(x)}</text>`}</g>`; }).join('')}</svg>`;
 }

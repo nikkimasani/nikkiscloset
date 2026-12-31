@@ -1,10 +1,10 @@
 import { esc, num, icon } from './lib.js';
 import { all, get, put } from './store.js';
-import { A, C, FORMS, VIEWS, page, segs, group, btn, openView, openForm, remove, saver, src, toast } from './ui.js';
+import { A, C, FORMS, VIEWS, page, at, segs, group, btn, openView, openForm, remove, saver, src, toast } from './ui.js';
 
 const COURSES = ['Breakfast', 'Starter', 'Main', 'Side', 'Salad', 'Dessert', 'Snack', 'Drink'];
 const UNITS = ['cup', 'cups', 'tsp', 'tbsp', 'g', 'kg', 'ml', 'l', 'oz', 'lb', 'clove', 'cloves', 'handful', 'pinch', 'can', 'cans', 'slice', 'slices', 'pack'];
-const st = { c: 'All', q: '', serve: {}, got: new Set() };
+const st = { c: 'All', q: '', serve: {}, got: new Set(), n: 0 };
 export const thumb = r => src(r.photo) ? `<img class="thumb" src="${esc(src(r.photo))}" alt="">` : `<span class="thumb none">${icon('recipes')}</span>`;
 const FR = { .13: '⅛', .25: '¼', .33: '⅓', .38: '⅜', .5: '½', .63: '⅝', .67: '⅔', .75: '¾', .88: '⅞' };
 export const qty = n => { if (!n) return ''; const w = Math.floor(n + .001), f = Math.round((n - w) * 100) / 100, k = Object.keys(FR).find(x => Math.abs(x - f) < .011); return n >= 20 ? String(Math.round(n)) : k ? (w || '') + FR[k] : String(Math.round(n * 100) / 100); };
@@ -23,7 +23,8 @@ const line = i => [qty(i.q), i.u, i.n].filter(Boolean).join(' ') + (i.c ? ` (${i
 export function recipes() {
   const R = all('recipe'), q = st.q.toLowerCase(), cs = ['All', 'Favourites', ...COURSES.filter(c => R.some(r => r.course === c))];
   const list = R.filter(r => (st.c === 'All' || (st.c === 'Favourites' ? r.fav : r.course === st.c)) && (!q || (r.title + ' ' + r.ingredients.map(i => i.n).join(' ')).toLowerCase().includes(q)));
-  return page('Recipes', { add: ['newRecipe', 'Add a recipe'] }) + `<div class="tools"><label class="find"><span class="sr">Search recipes</span><input id="rc-q" type="search" placeholder="Search" value="${esc(st.q)}" data-in="recQ"></label>${btn('pick', 'Pick for me', {}, 'pill grey')}</div>
+  const eat = R.filter(r => r.course !== 'Drink'), pot = eat[(new Date().getDate() + st.n) % (eat.length || 1)];
+  return page('The kitchen', { room: 'kitchen', sub: `${R.length} recipes`, scene: pot ? `<span class="steam" style="${at(30, 52, 18, 9)}" aria-hidden="true"><i></i><i></i><i></i></span><div class="slate"><button type="button" class="bare" data-act="recipe" data-id="${esc(pot.id)}"><small>On the stove tonight</small><b>${esc(pot.title)}</b></button>${btn('stir', 'Swap', {}, 'link')}</div>` : '' }) + `<div class="tools"><label class="find"><span class="sr">Search recipes</span><input id="rc-q" type="search" placeholder="Search" value="${esc(st.q)}" data-in="recQ"></label>${btn('pick', 'Pick for me', {}, 'pill grey')}<button type="button" class="plus" data-act="newRecipe" aria-label="Add a recipe">${icon('plus')}</button></div>
     <div class="chips" data-keep="chips">${segs('course', cs.map(c => [c, c]), st.c, 'Course')}</div>
     <div class="recs">${COURSES.filter(c => list.some(r => r.course === c)).map(c => group(c, `<ul class="rows">${list.filter(r => r.course === c).map(r => `<li><button type="button" class="tap" data-act="recipe" data-id="${esc(r.id)}">${thumb(r)}<span><b>${esc(r.title)}</b><small>${num(r.prep) + num(r.cook)} min, ${num(r.cal)} calories, ${num(r.protein)}g protein</small></span>${icon('next')}</button></li>`).join('')}</ul>`)).join('') || `<div class="card blank"><p>${R.length ? 'No recipes match that.' : 'Add the dish you make most often.'}</p>${R.length ? '' : btn('newRecipe', 'Add a recipe', {}, 'pill')}</div>`}</div>`;
 }
@@ -49,5 +50,6 @@ A.recipe = d => openView('recipe', d.id); A.newRecipe = () => openForm('recipe')
 A.course = d => { st.c = d.v; return true; }; A.serve = d => { st.serve[d.id] = Math.min(50, Math.max(1, +d.n)); return true; };
 A.got = d => { st.got.has(d.id) ? st.got.delete(d.id) : st.got.add(d.id); return true; };
 A.favR = d => { const r = get(d.id); put({ ...r, fav: !r.fav }); };
+A.stir = () => { st.n++; return true; };
 A.pick = () => { const R = all('recipe').filter(r => r.course !== 'Drink'); R.length ? openView('recipe', R[Math.floor(Math.random() * R.length)].id) : toast('Add a recipe first'); };
 C.recQ = v => { st.q = v; return true; };

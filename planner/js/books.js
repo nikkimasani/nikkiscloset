@@ -1,13 +1,13 @@
 import { esc, num, sum, pct, today, nice, hash, bar, stars, tally, donut, columns, icon, COLORS, MONTHS, clamp } from './lib.js';
 import { all, get, put, settings, setSettings } from './store.js';
-import { A, C, FORMS, VIEWS, page, segs, group, btn, select, openView, openForm, remove, saver, src, toast } from './ui.js';
+import { A, C, FORMS, VIEWS, page, at, segs, group, btn, select, openView, openForm, remove, saver, src, toast } from './ui.js';
 
 const GENRES = ['Romance', 'Thriller', 'Fantasy', 'Fiction', 'Mystery', 'Self-help', 'Sci-fi', 'Non-fiction', 'Biography', 'Other'];
 const FORMATS = ['Paperback', 'Hardcover', 'E-book', 'Audiobook'], RATE = ['5 stars', '4 stars', '3 stars', '2 stars', '1 star'];
 const STATUS = [['reading', 'Reading now'], ['next', 'Up next'], ['finished', 'Finished'], ['wishlist', 'Wishlist'], ['stopped', 'Didn’t finish']];
 const st = { v: 'now', by: 'genre', q: '', year: today().slice(0, 4) };
 export const progress = b => b.status === 'finished' ? 100 : clamp(pct(num(b.page), num(b.pages)), 0, 100);
-const JACKET = ['#1d3557', '#7f1d1d', '#14532d', '#3b2f63', '#9a4a12', '#0f4c5c', '#2f3437', '#6b4f1d'];
+const JACKET = ['#1d4568', '#7d211c', '#1b5540', '#46326f', '#8f4717', '#145564', '#3d4650', '#745818'];
 export const cover = b => src(b.photo) ? `<img class="cover" src="${esc(src(b.photo))}" alt="">` : `<span class="cover" style="background:${JACKET[hash(b.title) % 8]}" aria-hidden="true"><b>${esc(b.title)}</b><i>${esc(b.author)}</i></span>`;
 const cash = v => new Intl.NumberFormat(undefined, { style: 'currency', currency: settings().currency }).format(num(v));
 const rate = b => b.rating ? (b.rating > 1 ? b.rating + ' stars' : '1 star') : 'Not rated';
@@ -15,9 +15,28 @@ const count = (list, f) => { const m = new Map(); list.forEach(b => { const k = 
 const row = (b, right) => `<li><button type="button" class="tap" data-act="book" data-id="${esc(b.id)}">${cover(b)}<span><b>${esc(b.title)}</b><small>${esc(b.author)}</small></span><em>${right}</em></button></li>`;
 const rows = (list, f, empty) => `<ul class="rows">${list.map(b => row(b, f(b))).join('') || `<li class="sub">${empty}</li>`}</ul>`;
 
+// Your books stand lit on the middle shelves, a cubby for each genre. Unlit books are set dressing.
+const BAY = [[12.2, 33.1], [39.6, 60.4], [66.5, 87.4]], FLOOR = [20.5, 27.1, 33.4, 39.8, 46.1, 52.2, 58.2, 64.5], DUST = ['#14403a', '#6e1f1c', '#1d2f4f', '#7a4a17', '#3c4a2a', '#8a6a2a'];
+function shelves(B) {
+  const cub = []; [2, 3, 4, 5, 1, 6, 7, 0].forEach(r => BAY.forEach(b => cub.push([r, b])));
+  const by = new Map(); B.forEach(b => { const g = b.genre || 'Other'; by.has(g) || by.set(g, []); by.get(g).push(b); });
+  let n = 0, out = '';
+  for (const [g, L] of [...by].sort((a, b) => b[1].length - a[1].length)) {
+    let x = 99, c;
+    for (const b of L) {
+      const w = clamp(num(b.pages) / 95, 3, 5.4), h = 4.4 + hash(b.title) % 9 / 10;
+      if (!c || x + w > c[1][1]) { if (n >= cub.length) break; c = cub[n++]; x = c[1][0] + .6; }
+      out += `<button type="button" class="sp${b.status === 'finished' ? '' : ' new'}" style="${at(x, FLOOR[c[0]] - h, w, h)};background-color:${JACKET[hash(b.title) % 8]}" data-act="book" data-id="${esc(b.id)}" data-tip="${esc(b.title)}" aria-label="${esc(b.title)}, ${esc(g)}"></button>`; x += w + .15;
+    }
+  }
+  let sd = 11; const R = () => (sd = sd * 16807 % 2147483647) / 2147483647;
+  for (; n < cub.length; n++) { const [r, [a, z]] = cub[n]; let x = a + .5; const end = z - R() * 9; while (x < end - 2) { const w = 1.3 + R() * 1.5, h = 3.6 + R() * 1.5; out += `<i class="sp old" style="${at(x.toFixed(2), (FLOOR[r] - h).toFixed(2), w.toFixed(2), h.toFixed(2))};background-color:${DUST[R() * 6 | 0]}"></i>`; x += w + .1; } }
+  return out;
+}
+
 export function books() {
   const B = all('book'), done = B.filter(b => b.status === 'finished'), by = s => B.filter(b => b.status === s);
-  const top = page('Books', { add: ['newBook', 'Add a book'], seg: segs('bookTab', [['now', 'Reading'], ['shelf', 'Shelves'], ['stats', 'My year']], st.v, 'Books') });
+  const top = page('The library', { room: 'library', sub: `${done.length} read, ${by('reading').length} on the go`, scene: shelves(B.filter(b => b.status !== 'wishlist')), add: ['newBook', 'Add a book'], seg: segs('bookTab', [['now', 'Reading'], ['shelf', 'Shelves'], ['stats', 'My year']], st.v, 'Books') });
   if (st.v === 'now') {
     const R = by('reading');
     return top + `<div class="cols"><div>${group('Reading now', R.length ? `<ul class="rows reading">${R.map(b => `<li><button type="button" class="bare" data-act="book" data-id="${esc(b.id)}" aria-label="Open ${esc(b.title)}">${cover(b)}</button><div><b>${esc(b.title)}</b><small>${esc(b.author)}, ${progress(b)}% read</small>${bar(progress(b))}<p class="pg"><label>Page <input id="pg-${esc(b.id)}" type="number" inputmode="numeric" min="0" max="${num(b.pages)}" value="${num(b.page)}" data-ch="page" data-id="${esc(b.id)}"></label> of ${num(b.pages)}</p>${btn('finish', 'I finished it', { id: b.id }, 'pill grey')}</div></li>`).join('')}</ul>` : `<div class="blank"><p>What are you reading?</p>${btn('newBook', 'Add a book', {}, 'pill')}</div>`)}</div>
