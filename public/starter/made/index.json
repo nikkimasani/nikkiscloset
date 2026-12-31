@@ -1,5 +1,5 @@
 {
- "version": 1798678209789,
+ "version": 1798678292687,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50952,65 +50952,6 @@
    ],
    "t": 1798591947998
   },
-  "starter-silver-statement-earrings": {
-   "kind": "photo",
-   "color": {
-    "hex": "#989799",
-    "name": "Grey"
-   },
-   "colors": [
-    "#989799",
-    "#f9f8f6",
-    "#cac7c6"
-   ],
-   "t": 1798678057252
-  },
-  "starter-rose-gold-layered-necklaces": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e9e8e7",
-    "name": "White"
-   },
-   "colors": [
-    "#e9e8e7"
-   ],
-   "t": 1798678062570
-  },
-  "starter-rose-gold-cuff-bracelet": {
-   "kind": "photo",
-   "color": {
-    "hex": "#fefdfb",
-    "name": "White"
-   },
-   "colors": [
-    "#fefdfb"
-   ],
-   "t": 1798678075139
-  },
-  "starter-silver-chain-bracelet": {
-   "kind": "photo",
-   "color": {
-    "hex": "#969696",
-    "name": "Grey"
-   },
-   "colors": [
-    "#969696",
-    "#e9e9e8",
-    "#6a6b69"
-   ],
-   "t": 1798678079769
-  },
-  "starter-blush-pink-silk-headband": {
-   "kind": "photo",
-   "color": {
-    "hex": "#262626",
-    "name": "Black"
-   },
-   "colors": [
-    "#262626"
-   ],
-   "t": 1798678094062
-  },
   "starter-camel-fedora-hat": {
    "kind": "photo",
    "color": {
@@ -51025,44 +50966,6 @@
    ],
    "t": 1798678098134
   },
-  "starter-cream-belt-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#8d8d92",
-    "name": "Grey"
-   },
-   "colors": [
-    "#8d8d92",
-    "#e6dbc7",
-    "#484848"
-   ],
-   "t": 1798678106668
-  },
-  "starter-chocolate-brown-fedora-hat": {
-   "kind": "photo",
-   "color": {
-    "hex": "#38231b",
-    "name": "Black"
-   },
-   "colors": [
-    "#38231b"
-   ],
-   "t": 1798678111111
-  },
-  "starter-silver-crescent-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#a7a9a7",
-    "name": "Grey"
-   },
-   "colors": [
-    "#a7a9a7",
-    "#d8d8d7",
-    "#676868",
-    "#373837"
-   ],
-   "t": 1798678123513
-  },
   "starter-espresso-crescent-bag": {
    "kind": "photo",
    "color": {
@@ -51073,7 +50976,7 @@
     "#241c1a",
     "#4b4544"
    ],
-   "t": 1798678127640
+   "t": 1798678292687
   },
   "starter-cream-structured-tote": {
    "kind": "photo",
@@ -51097,7 +51000,7 @@
     "#382a28",
     "#635b59"
    ],
-   "t": 1798678145455
+   "t": 1798678292687
   },
   "starter-black-pouch-clutch": {
    "kind": "photo",
@@ -51122,58 +51025,7 @@
     "#c89c56",
     "#fbc648"
    ],
-   "t": 1798678164931
-  },
-  "starter-silver-pouch-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f7f6f6",
-    "name": "White"
-   },
-   "colors": [
-    "#f7f6f6",
-    "#a8a8a7",
-    "#262625"
-   ],
-   "t": 1798678169744
-  },
-  "starter-ivory-pouch-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f8f4e9",
-    "name": "White"
-   },
-   "colors": [
-    "#f8f4e9",
-    "#d8c8a8"
-   ],
-   "t": 1798678173164
-  },
-  "starter-espresso-pouch-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#392825",
-    "name": "Black"
-   },
-   "colors": [
-    "#392825",
-    "#675957",
-    "#0b0704",
-    "#978885"
-   ],
-   "t": 1798678177927
-  },
-  "starter-ivory-beaded-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#cac9cb",
-    "name": "Silver"
-   },
-   "colors": [
-    "#cac9cb",
-    "#f3ead7"
-   ],
-   "t": 1798678187032
+   "t": 1798678292687
   },
   "starter-black-beaded-bag": {
    "kind": "photo",
@@ -51186,32 +51038,7 @@
     "#373738",
     "#676768"
    ],
-   "t": 1798678191352
-  },
-  "starter-gold-beaded-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f6d779",
-    "name": "Yellow"
-   },
-   "colors": [
-    "#f6d779",
-    "#d7a848",
-    "#985808"
-   ],
-   "t": 1798678195859
-  },
-  "starter-espresso-beaded-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#392625",
-    "name": "Black"
-   },
-   "colors": [
-    "#392625",
-    "#685656"
-   ],
-   "t": 1798678205375
+   "t": 1798678292687
   }
  },
  "failed": {
@@ -51306,6 +51133,24 @@
   ],
   "starter-stone-beaded-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)"
+  ],
+  "starter-silver-pouch-clutch": [
+   "garbled with holes"
+  ],
+  "starter-ivory-pouch-clutch": [
+   "ragged, torn edges"
+  ],
+  "starter-espresso-pouch-clutch": [
+   "green holes through the body"
+  ],
+  "starter-ivory-beaded-bag": [
+   "grey backdrop and green holes"
+  ],
+  "starter-gold-beaded-bag": [
+   "green holes through the beads"
+  ],
+  "starter-espresso-beaded-bag": [
+   "green holes in the handle fittings and body"
   ]
  },
  "blocked": {
@@ -52391,6 +52236,30 @@
   ],
   "starter-olive-saddle-bag": [
    "green patches through the body"
+  ],
+  "starter-silver-statement-earrings": [
+   "grey shadow under the earrings"
+  ],
+  "starter-rose-gold-layered-necklaces": [
+   "white backdrop between the chains"
+  ],
+  "starter-rose-gold-cuff-bracelet": [
+   "garbled outline, no cuff"
+  ],
+  "starter-silver-chain-bracelet": [
+   "cut off flat at the top edge"
+  ],
+  "starter-blush-pink-silk-headband": [
+   "only two dark corners, no headband"
+  ],
+  "starter-cream-belt-bag": [
+   "grey backdrop around the bag"
+  ],
+  "starter-chocolate-brown-fedora-hat": [
+   "garbled crown"
+  ],
+  "starter-silver-crescent-bag": [
+   "grey shadow under the bag"
   ]
  }
 }
