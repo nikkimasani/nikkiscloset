@@ -1,37 +1,35 @@
-import { esc, num, pct, today, daysIn, shiftMonth, monthName, addDays, pad } from './lib.js';
-import { all, get, put, del } from './store.js';
-import { A, FORMS, head, btn, check, openForm, remove, saver } from './ui.js';
+import { esc, num, pct, today, daysIn, shiftMonth, monthName, addDays, parse, nice, pad, DOW } from './lib.js';
+import { all, get, put, settings } from './store.js';
+import { A, FORMS, page, segs, group, stepper, btn, check, openForm, remove, saver } from './ui.js';
 
-const st = { m: today().slice(0, 7) };
+const st = { v: 'week', m: today().slice(0, 7), w: 0 };
 export const habitsOf = f => all('habit').filter(h => h.freq === f).sort((a, b) => num(a.order) - num(b.order));
 const on = (h, m) => get(`tick-${h}-${m}`)?.on || [];
 export const isOn = (h, date) => on(h, date.slice(0, 7)).includes(+date.slice(8));
 export function streak(h) { let d = today(), n = 0; if (!isOn(h, d)) d = addDays(d, -1); while (isOn(h, d) && n < 3000) { n++; d = addDays(d, -1); } return n; }
 
 export function habits() {
-  const m = st.m, n = daysIn(m), now = today(), D = habitsOf('day'), W = habitsOf('week'), R = habitsOf('month'), wk = Math.ceil(n / 7);
-  const past = m < now.slice(0, 7) ? n : m > now.slice(0, 7) ? 0 : +now.slice(8), wn = d => Math.min(5, Math.ceil(d / 7)) - 1, days = Array.from({ length: n }, (_, i) => i + 1);
-  const total = D.reduce((t, h) => t + on(h.id, m).filter(d => d <= past).length, 0), best = D.map(h => [h, streak(h.id)]).sort((a, b) => b[1] - a[1])[0];
-  const nm = h => `<button type="button" class="bare hn" data-act="editHabit" data-id="${esc(h.id)}">${esc(h.name)}</button>`;
-  const add = f => btn('newHabit', 'Add', { f }, 'soft');
-  return `<header class="head"><h1>Habits</h1><div class="step">${btn('hm', '‹', { n: -1 }, 'sq')}<b>${monthName(m)}</b>${btn('hm', '›', { n: 1 }, 'sq')}</div></header>
-    <p class="say">${D.length && past ? `<b>${pct(total, D.length * past)}%</b> of the boxes are filled so far.${best?.[1] > 1 ? ` The longest run going is ${esc(best[0].name)}, ${best[1]} days.` : ''}` : 'Fill a box for each day you do it.'}</p>
-    <div class="scroll" data-keep="habits" id="hgrid"><table class="hab"><caption class="sr">Daily habits for ${monthName(m)}</caption><thead><tr><th class="name" rowspan="2">Daily habits</th>${[1, 2, 3, 4, 5].slice(0, wk).map((w, i) => `<th colspan="${Math.min(7, n - i * 7)}" class="${i % 2 ? '' : 'odd'}">${i < 4 ? 'Week ' + w : 'Extra'}</th>`).join('')}<th rowspan="2">Done</th><th rowspan="2">Run</th></tr>
-      <tr>${days.map(d => `<th class="${`${m}-${pad(d)}` === now ? 'now' : ''} ${wn(d) % 2 ? '' : 'odd'}">${d}</th>`).join('')}</tr></thead>
-      <tbody>${D.map(h => { const o = on(h.id, m); return `<tr><th class="name" scope="row">${nm(h)}</th>${days.map(d => `<td class="${d > past ? 'later' : ''} ${wn(d) % 2 ? '' : 'odd'}">${check('tick', o.includes(d), `${h.name}, day ${d}`, { h: h.id, m, d })}</td>`).join('')}<td class="p">${pct(o.filter(d => d <= past).length, past)}%</td><td class="p">${streak(h.id)}</td></tr>`; }).join('') || `<tr><td colspan="${n + 3}" class="empty">Add a habit and you’ll get a box for every day.</td></tr>`}</tbody>
-      ${D.length ? `<tfoot><tr><th class="name" scope="row">All habits</th>${days.map(d => { const c = D.filter(h => on(h.id, m).includes(d)).length, p = pct(c, D.length); return `<td data-tip="Day ${d}: ${c} of ${D.length} done"><span class="up"><i style="height:${p}%"></i></span></td>`; }).join('')}<td colspan="2"></td></tr></tfoot>` : ''}</table></div>${btn('newHabit', 'Add a daily habit', { f: 'day' }, 'go')}
-    <div class="spread"><section><div class="row"><h2>Weekly habits</h2>${add('week')}</div><table class="wk"><thead><tr><th>Habit</th>${[1, 2, 3, 4, 5].slice(0, wk).map((w, i) => `<th>${i < 4 ? `<span class="lg">Week </span>${w}` : 'Extra'}</th>`).join('')}</tr></thead><tbody>${W.map(h => `<tr><th scope="row">${nm(h)}</th>${[1, 2, 3, 4, 5].slice(0, wk).map(w => `<td>${check('tick', on(h.id, m).includes(w), `${h.name}, week ${w}`, { h: h.id, m, d: w })}</td>`).join('')}</tr>`).join('') || '<tr><td colspan="6" class="empty">For things you do once a week.</td></tr>'}</tbody></table></section>
-    <section><div class="row"><h2>Monthly reminders</h2>${add('month')}</div><ul class="list">${R.map(h => { const d = on(h.id, m).includes(1); return `<li class="${d ? 'done' : ''}">${check('tick', d, h.name, { h: h.id, m, d: 1 })}<span>${nm(h)}</span><small>${h.day ? `by the ${ord(h.day)}` : ''}</small></li>`; }).join('') || '<li class="empty">Like paying the bills.</li>'}</ul></section></div>`;
+  const now = today(), D = habitsOf('day'), W = habitsOf('week'), R = habitsOf('month');
+  const ws = num(settings().weekStart), first = addDays(now, -((parse(now).getDay() - ws + 7) % 7) + st.w * 7), days = Array.from({ length: 7 }, (_, i) => addDays(first, i));
+  const m = st.v === 'week' ? (days.includes(now) ? now : days[0]).slice(0, 7) : st.m, n = daysIn(m), wk = Math.ceil(n / 7), past = m < now.slice(0, 7) ? n : m > now.slice(0, 7) ? 0 : +now.slice(8);
+  const nm = h => `<button type="button" class="hn" data-act="editHabit" data-id="${esc(h.id)}">${esc(h.name)}</button>`, plus = f => btn('newHabit', 'Add', { f }, 'link');
+  const empty = `<div class="blank"><p>What do you want to do every day?</p>${btn('newHabit', 'Add a habit', { f: 'day' }, 'pill')}</div>`;
+  const wn = d => Math.min(5, Math.ceil(d / 7)), all31 = Array.from({ length: n }, (_, i) => i + 1);
+  const top = page('Habits', { add: ['newHabit', 'Add a daily habit', { f: 'day' }], seg: segs('habTab', [['week', 'Week'], ['month', 'Month']], st.v, 'Habits') });
+  const main = st.v === 'week' ? group('', D.length ? `<div class="pad">${stepper('hw', st.w === 0 ? 'This week' : `${nice(days[0])} to ${nice(days[6])}`)}<table class="hwk"><thead><tr><th><span class="sr">Habit</span></th>${days.map(d => `<th class="${d === now ? 'now' : ''}">${DOW[parse(d).getDay()][0]}<b>${+d.slice(8)}</b></th>`).join('')}</tr></thead><tbody>${D.map(h => `<tr class="nmr"><th colspan="8" scope="row">${nm(h)}<em>${streak(h.id) > 1 ? streak(h.id) + ' day streak' : ''}</em></th></tr><tr><td></td>${days.map(d => `<td class="${d > now ? 'later' : ''}">${check('tick', isOn(h.id, d), `${h.name}, ${nice(d)}`, { h: h.id, m: d.slice(0, 7), d: +d.slice(8) })}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : empty)
+    : group('', D.length ? `<div class="pad">${stepper('hm', monthName(m))}<div class="scroll" data-keep="habits" id="hgrid" tabindex="0" aria-label="Habits this month"><table class="hab"><thead><tr><th class="name"></th>${Array.from({ length: wk }, (_, i) => `<th colspan="${Math.min(7, n - i * 7)}" class="w${i + 1}">${i < 4 ? 'Week ' + (i + 1) : 'Extra'}</th>`).join('')}<th></th></tr><tr><th class="name"><span class="sr">Habit</span></th>${all31.map(d => `<th class="w${wn(d)} ${`${m}-${pad(d)}` === now ? 'now' : ''}">${d}</th>`).join('')}<th>Done</th></tr></thead><tbody>${D.map(h => { const o = on(h.id, m); return `<tr><th class="name" scope="row">${nm(h)}</th>${all31.map(d => `<td class="w${wn(d)}">${check('tick', o.includes(d), `${h.name}, day ${d}`, { h: h.id, m, d })}</td>`).join('')}<td class="p">${pct(o.filter(d => d <= past).length, past)}%</td></tr>`; }).join('')}</tbody></table></div></div>` : empty);
+  return top + main + `<div class="cols"><div>${group('Weekly', W.length ? `<div class="pad"><table class="wk"><thead><tr><th>Week</th>${Array.from({ length: wk }, (_, i) => `<th>${i < 4 ? i + 1 : 'Extra'}</th>`).join('')}</tr></thead><tbody>${W.map(h => `<tr><th scope="row">${nm(h)}</th>${Array.from({ length: wk }, (_, i) => `<td>${check('tick', on(h.id, m).includes(i + 1), `${h.name}, week ${i + 1}`, { h: h.id, m, d: i + 1 })}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '<p class="pad sub">For things you do once a week.</p>', { right: plus('week') })}</div>
+    <div>${group('Every month', `<ul class="rows">${R.map(h => { const d = on(h.id, m).includes(1); return `<li class="${d ? 'done' : ''}">${check('tick', d, h.name, { h: h.id, m, d: 1 })}<span>${nm(h)}</span><em>${h.day ? 'by the ' + ord(h.day) : ''}</em></li>`; }).join('') || '<li class="sub">Like paying the bills.</li>'}</ul>`, { right: plus('month') })}</div></div>`;
 }
 const ord = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
-habits.after = first => { if (first && st.m === today().slice(0, 7)) { const g = document.getElementById('hgrid'), t = g?.querySelector('th.now'); if (t) g.scrollLeft = t.offsetLeft - g.clientWidth * .7; } };
+habits.after = first => { const g = document.getElementById('hgrid'), t = g?.querySelector('th.now'); if (t && (first || st.jump)) g.scrollLeft = t.offsetLeft - g.clientWidth * .7; st.jump = false; };
 A.tick = d => { const id = `tick-${d.h}-${d.m}`, o = on(d.h, d.m), n = +d.d; put({ id, k: 'tick', habit: d.h, ym: d.m, on: o.includes(n) ? o.filter(x => x !== n) : [...o, n].sort((a, b) => a - b) }); };
-A.hm = d => { st.m = shiftMonth(st.m, +d.n); return true; };
+A.habTab = d => { st.v = d.v; st.jump = true; return true; }; A.hm = d => { st.m = shiftMonth(st.m, +d.n); return true; }; A.hw = d => { st.w += +d.n; return true; };
 A.newHabit = d => openForm('habit', { f: d.f }); A.editHabit = d => openForm('habit', { id: d.id });
 FORMS.habit = ({ id, f }) => {
   const h = get(id), fr = h?.freq || f;
   return {
-    title: h ? 'Edit habit' : { day: 'Add a daily habit', week: 'Add a weekly habit', month: 'Add a monthly reminder' }[fr], values: h, fields: [{ key: 'name', label: 'Name', req: 1, wide: 1 }, ...(fr === 'month' ? [{ key: 'day', label: 'Day of the month', type: 'number', min: 1, max: 31 }] : [])],
+    title: h ? 'Edit habit' : { day: 'New habit', week: 'New weekly habit', month: 'New reminder' }[fr], values: h, fields: [{ key: 'name', label: 'Name', req: 1, wide: 1 }, ...(fr === 'month' ? [{ key: 'day', label: 'Day of the month', type: 'number', min: 1, max: 31 }] : [])],
     save: saver('habit', h, { freq: fr, order: h?.order ?? all('habit').length + 10 }), del: h && (() => remove([id, ...all('tick').filter(t => t.habit === id).map(t => t.id)], h.name)),
   };
 };

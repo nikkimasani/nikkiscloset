@@ -1,5 +1,5 @@
 // Actions, dialogs and forms. Buttons carry data-act="name", inputs that save carry data-ch="name".
-import { esc, uid } from './lib.js';
+import { esc, uid, icon } from './lib.js';
 import { store, put, del, get } from './store.js';
 
 export const A = {}, C = {}, FORMS = {}, VIEWS = {};
@@ -20,7 +20,13 @@ export function remove(ids, label) {
   if (del(...old.map(d => d.id))) toast(`Deleted ${label}`, () => put(...old));
 }
 
-export const head = (title, sub = '') => `<header class="head"><h1>${title}</h1>${sub ? `<p>${sub}</p>` : ''}</header>`;
+// A screen: large title, an add button, and an optional switch between its parts.
+export const page = (title, { over = '', add, seg = '' } = {}) => `<header class="head"><div>${over ? `<p>${over}</p>` : ''}<h1>${title}</h1></div>${add ? `<button type="button" class="plus" data-act="${add[0]}"${Object.entries(add[2] || {}).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('')} aria-label="${esc(add[1])}">${icon('plus')}</button>` : ''}</header>${seg}`;
+export const segs = (act, opts, cur, label) => `<div class="seg" role="group" aria-label="${label}">${opts.map(([k, t]) => `<button type="button" aria-pressed="${k === cur}" data-act="${act}" data-v="${esc(k)}">${esc(t)}</button>`).join('')}</div>`;
+// A titled white group of rows, as in a phone's settings.
+export const group = (title, body, { right = '', foot = '', cls = '' } = {}) => `<section class="${cls}">${title ? `<div class="gh"><h2>${title}</h2>${right}</div>` : ''}<div class="card">${body}</div>${foot ? `<p class="foot">${foot}</p>` : ''}</section>`;
+export const addLine = (id, add, label, data = '') => `<li class="write">${icon('plus')}<input id="${id}" type="text" placeholder="${label}" aria-label="${label}" data-add="${add}" ${data} autocomplete="off" enterkeyhint="done"></li>`;
+export const stepper = (act, label, n = 1) => `<div class="step"><button type="button" data-act="${act}" data-n="${-n}" aria-label="Previous">${icon('prev')}</button><b>${label}</b><button type="button" data-act="${act}" data-n="${n}" aria-label="Next">${icon('next')}</button></div>`;
 export const btn = (act, label, data = {}, cls = '') => `<button type="button" class="${cls}" data-act="${act}"${Object.entries(data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('')}>${label}</button>`;
 export const check = (act, on, label, data = {}) => `<button type="button" role="checkbox" aria-checked="${!!on}" aria-label="${esc(label)}" class="box" data-act="${act}"${Object.entries(data).map(([k, v]) => ` data-${k}="${esc(v)}"`).join('')}></button>`;
 export const select = (id, opts, val, label, ch) => `<label class="sel"><span>${label}</span><select id="${id}" data-ch="${ch}">${opts.map(o => { const [v, t] = Array.isArray(o) ? o : [o, o]; return `<option value="${esc(v)}"${String(v) === String(val) ? ' selected' : ''}>${esc(t)}</option>`; }).join('')}</select></label>`;
@@ -32,8 +38,7 @@ export function drawView() {
   const html = VIEWS[ui.view.type]?.(ui.view.id);
   if (!html) return d.close();
   const f = d.contains(document.activeElement) && document.activeElement.id, typed = f && $(f).matches('input[type=text]') ? $(f).value : null;
-  d.innerHTML = `<div class="sheet ${ui.view.type}">${btn('closeView', '×', {}, 'x')}${html}</div>`;
-  d.querySelector('.x').setAttribute('aria-label', 'Close');
+  d.innerHTML = `<div class="sheet ${ui.view.type}"><button type="button" class="x" data-act="closeView" aria-label="Close">${icon('close')}</button>${html}</div>`;
   if (f && $(f)) { $(f).focus(); if (typed !== null) $(f).value = typed; }
 }
 A.closeView = () => $('dlg').close();
@@ -45,8 +50,8 @@ export const src = p => !p ? '' : p.startsWith('a:') ? '/_blob/' + encodeURIComp
 export function openForm(name, args = {}, vals) {
   const F = FORMS[name](args); ui.form = { name, args, photo: vals?.photo ?? F.values?.photo ?? '' };
   const v = { ...F.values, ...vals }, d = $('frm');
-  d.innerHTML = `<form class="sheet" novalidate><h2>${esc(F.title)}</h2>${F.intro ? `<p>${esc(F.intro)}</p>` : ''}<div class="fields">${F.fields.map(f => field(f, v[f.key])).join('')}</div><p class="err" role="alert"></p>
-    <div class="row end">${F.del ? '<button type="button" class="plain danger" id="f-del">Delete</button>' : ''}<button type="button" class="plain" id="f-no">Cancel</button><button class="go">${esc(F.action || 'Save')}</button></div></form>`;
+  d.innerHTML = `<form class="sheet form" novalidate><div class="bar3"><button type="button" class="link" id="f-no">Cancel</button><h2>${esc(F.title)}</h2><button class="link go">${esc(F.action || 'Save')}</button></div>${F.intro ? `<p>${esc(F.intro)}</p>` : ''}<div class="fields card">${F.fields.map(f => field(f, v[f.key])).join('')}</div><p class="err" role="alert"></p>
+    ${F.del ? '<button type="button" class="card del" id="f-del">Delete</button>' : ''}</form>`;
   const form = d.firstElementChild, err = form.querySelector('.err');
   $('f-no').onclick = () => d.close();
   if (F.del) $('f-del').onclick = () => { d.close(); F.del(); };

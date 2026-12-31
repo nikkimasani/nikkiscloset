@@ -1,18 +1,18 @@
-import { store, connect, settings } from './store.js';
+import { store, connect } from './store.js';
 import { A, C, ui, drawView, openForm, openView, formState, toast } from './ui.js';
 import { home } from './home.js';
 import { books } from './books.js';
 import { year } from './year.js';
 import { recipes } from './recipes.js';
 import { habits } from './habits.js';
-import { moneyTab, quickAdd } from './money.js';
-import { INKS } from './lib.js';
+import { moneyTab } from './money.js';
+import { icon } from './lib.js';
 
-const TABS = { home: ['Home', home], books: ['Books', books], year: ['Year', year], recipes: ['Recipes', recipes], habits: ['Habits', habits], money: ['Money', moneyTab] };
+const TABS = { home: ['Today', home], books: ['Books', books], year: ['Calendar', year], recipes: ['Recipes', recipes], habits: ['Habits', habits], money: ['Money', moneyTab] };
 const $ = id => document.getElementById(id), main = $('main');
 let drawn = null, late = false;
 
-$('tabs').innerHTML = Object.entries(TABS).map(([k, [n]]) => `<a href="#${k}">${n}</a>`).join('');
+$('tabs').innerHTML = Object.entries(TABS).map(([k, [n]]) => `<a href="#${k}">${icon(k)}<span>${n}</span></a>`).join('');
 const typing = () => { const a = document.activeElement; return main.contains(a) && a.matches('input:not([type=search]),select') && a.dataset.dirty; };
 
 function render() {
@@ -21,8 +21,7 @@ function render() {
   if (typing()) { late = true; return; }
   late = false;
   const [, view] = TABS[ui.tab], first = drawn !== ui.tab, act = document.activeElement, keep = main.contains(act) && !first ? key(act) : null, sel = keep && act.type === 'search' ? act.selectionStart : null;
-  const scr = {}, quick = {}; if (!first) { main.querySelectorAll('[data-keep]').forEach(e => scr[e.dataset.keep] = e.scrollLeft); main.querySelectorAll('.quick input,.quick select,[data-add]').forEach(e => { if (e.matches('select') || e.value !== e.defaultValue) quick[e.id] = e.value; }); }
-  document.documentElement.style.setProperty('--i', INKS[(settings().ink || new Date().getMonth() + 1) - 1]);
+  const scr = {}, quick = {}; if (!first) { main.querySelectorAll('[data-keep]').forEach(e => scr[e.dataset.keep] = e.scrollLeft); main.querySelectorAll('[data-add]').forEach(e => { if (e.value) quick[e.id] = e.value; }); }
   main.innerHTML = view(); drawn = ui.tab; main.className = 't-' + ui.tab;
   charts();
   for (const id in quick) { const e = $(id); if (e && quick[id]) { const o = e.value; e.value = quick[id]; if (e.value !== quick[id]) e.value = o; } }
@@ -32,7 +31,7 @@ function render() {
   drawView();
   document.querySelectorAll('#tabs a').forEach(a => a.hash === '#' + ui.tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
 }
-const key = e => e.id || JSON.stringify([e.dataset.act, e.dataset.id, e.dataset.h, e.dataset.d, e.dataset.m, e.dataset.n, e.dataset.by, e.dataset.c]);
+const key = e => e.id || JSON.stringify([e.dataset.act, e.dataset.id, e.dataset.h, e.dataset.d, e.dataset.m, e.dataset.n, e.dataset.v, e.dataset.f]);
 function charts() { const c = TABS[ui.tab][1].charts || {}; main.querySelectorAll('[data-chart]').forEach(e => { if (e.clientWidth) e.innerHTML = c[e.dataset.chart](e.clientWidth, e); }); }
 let rw = main.clientWidth; new ResizeObserver(() => { if (main.clientWidth !== rw) { rw = main.clientWidth; charts(); } }).observe(main);
 ui.render = render; store.onchange = render;
@@ -49,7 +48,6 @@ document.addEventListener('keydown', e => {
   if (i.dataset.add) { const v = i.value.trim(); if (!v) return; e.preventDefault(); i.value = ''; const f = { task: 'addTask', mgoal: 'addMgoal', ygoal: 'addYgoal' }[i.dataset.add]; if (C[f](v, i.dataset) === false) i.value = v; }
   else if (i.dataset.ch && i.matches('input')) i.blur();
 });
-document.addEventListener('submit', e => { if (e.target.dataset.form === 'tx') { e.preventDefault(); quickAdd(e.target); } });
 
 // One tooltip for every chart mark and book spine
 const tip = $('tip');

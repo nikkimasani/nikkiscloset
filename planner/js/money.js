@@ -1,12 +1,12 @@
-import { esc, num, sum, pct, today, uid, pad, daysIn, shiftMonth, monthName, addDays, nice, bar, tally, flow, clamp } from './lib.js';
+import { esc, num, sum, pct, today, uid, pad, daysIn, shiftMonth, monthName, addDays, nice, bar, tally, donut, flow, icon, COLORS, clamp } from './lib.js';
 import { all, get, put, del, settings, setSettings } from './store.js';
-import { A, C, FORMS, head, btn, check, select, openForm, remove, saver, toast } from './ui.js';
+import { A, C, FORMS, page, segs, group, stepper, btn, check, select, openForm, remove, saver, toast } from './ui.js';
 
 export const G = [['income', 'Income'], ['expense', 'Expenses'], ['bill', 'Bills'], ['debt', 'Debt'], ['saving', 'Savings']];
 export const money = (v, d = 2) => new Intl.NumberFormat(undefined, { style: 'currency', currency: settings().currency, minimumFractionDigits: d, maximumFractionDigits: d }).format(num(v));
 const startDay = () => clamp(Math.round(num(settings().startDay)) || 1, 1, 28);
 const current = () => { const t = today(); return +t.slice(8) >= startDay() ? t.slice(0, 7) : shiftMonth(t.slice(0, 7), -1); };
-const st = { m: null, q: '', more: false };
+const st = { v: 'now', m: null, q: '' };
 export function budget(ym = current()) {
   const sd = pad(startDay()), from = `${ym}-${sd}`, to = addDays(`${shiftMonth(ym, 1)}-${sd}`, -1);
   const tx = all('tx').filter(t => t.date >= from && t.date <= to), cats = all('cat').sort((a, b) => num(a.order) - num(b.order)), by = {}, spent = {}, plan = {};
@@ -16,39 +16,35 @@ export function budget(ym = current()) {
   const rollDoc = get(`roll-${ym}`) || get(`s-roll-${ym}`), roll = num(rollDoc?.amount), out = spent.expense + spent.bill + spent.debt + spent.saving, pout = plan.expense + plan.bill + plan.debt + plan.saving;
   return { ym, from, to, tx, cats, by, spent, plan, roll, out, pout, left: roll + spent.income - out, pleft: roll + plan.income - pout };
 }
+const COL = { expense: COLORS[0], bill: COLORS[1], saving: COLORS[2], debt: COLORS[3] };
 export function moneyTab() {
   st.m ||= current();
-  const b = budget(st.m), { spent, plan, by, cats, tx, roll } = b, s = settings(), q = st.q.toLowerCase();
-  const table = ([g, name]) => { const cs = cats.filter(c => c.group === g), inc = g === 'income';
-    return `<section class="gt"><div class="row"><h3>${name}</h3><span><b>${money(spent[g])}</b> of ${money(plan[g], 0)}</span></div><ul>${cs.map(c => { const v = num(by[c.id]), p = pct(v, num(c.budget)), over = !inc && g !== 'saving' && v > num(c.budget) + .004; return `<li>${g === 'bill' ? check('payBill', v > 0, `${c.name} paid`, { id: c.id }) : ''}<button type="button" class="bare" data-act="editCat" data-id="${esc(c.id)}"><span>${esc(c.name)}${c.due ? ` <small>due ${c.due}</small>` : ''}</span><span class="${over ? 'over' : ''}">${money(v)}<small> of ${money(c.budget, 0)}${over ? ', over' : ''}</small></span>${bar(p, over ? 'overb' : '')}</button></li>`; }).join('') || '<li class="empty">Nothing here yet.</li>'}</ul>${btn('newCat', `Add to ${name.toLowerCase()}`, { g }, 'soft')}</section>`; };
-  const list = tx.filter(t => !q || ((t.note || '') + ' ' + (get(t.cat)?.name || '')).toLowerCase().includes(q)).sort((a, c) => a.date < c.date ? 1 : a.date > c.date ? -1 : 0), shown = st.more || q ? list : list.slice(0, 8);
-  const top = cats.filter(c => ['expense', 'bill', 'debt'].includes(c.group) && by[c.id] > 0).sort((x, y) => by[y.id] - by[x.id]).slice(0, 10);
-  const rows = [['Income', plan.income, spent.income], ['Expenses', plan.expense, spent.expense], ['Bills', plan.bill, spent.bill], ['Debt', plan.debt, spent.debt], ['Savings', plan.saving, spent.saving]];
-  const inNow = today() >= b.from && today() <= b.to, daysLeft = Math.max(1, Math.round((new Date(b.to) - new Date(today())) / 864e5) + 1);
-  return `<header class="head"><h1>Money</h1><div class="step">${btn('bm', '‹', { n: -1 }, 'sq')}<b>${monthName(st.m)}</b>${btn('bm', '›', { n: 1 }, 'sq')}</div></header>
-    <dl class="sum cards"><div><dt>Came in</dt><dd>${money(spent.income + roll)}</dd></div><div><dt>Spent</dt><dd>−${money(b.out)}</dd></div><div class="tot"><dt>Left to spend</dt><dd>${money(b.left)}</dd></div></dl>
-    <p class="say per">${b.left < 0 ? 'You’ve spent more than came in.' : inNow ? `That’s about ${money(b.left / daysLeft)} a day until ${nice(b.to)}.` : `${nice(b.from)} to ${nice(b.to)}.`}</p>
-    ${txForm(inNow ? today() : b.from)}
-    <div class="spread"><div><section><h2>Biggest spends</h2>${top.length ? tally(top.map(c => [c.name, by[c.id]]), v => money(v, 0)) : '<p class="empty">Your top 10 will line up here.</p>'}</section></div>
-    <section><h2>Plan and actual</h2><table class="cash"><thead><tr><th></th><th>Plan</th><th>Actual</th></tr></thead><tbody><tr><th>Carried over</th><td colspan="2"><input id="roll" type="number" inputmode="decimal" step="any" value="${roll}" aria-label="Money carried over from last month" data-ch="roll"></td></tr>${rows.map(([n, p, a], i) => `<tr><th>${n}</th><td>${i ? '−' : ''}${money(p, 0)}</td><td>${i ? '−' : ''}${money(a, 0)}</td></tr>`).join('')}</tbody><tfoot><tr><th>Left</th><td>${money(b.pleft, 0)}</td><td>${money(b.left, 0)}</td></tr></tfoot></table>${btn('carry', 'Carry over what was left last month', {}, 'soft')}</section></div>
-    <section><h2>Day by day</h2><p class="key">Money in stands above the line. Money out hangs below it.</p><div data-chart="daily"></div></section>
-    <h2>My budget</h2><div class="groups">${G.map(table).join('')}</div>
-    <section><div class="row"><h2>Every entry</h2><label class="find"><span class="sr">Search entries</span><input id="tx-q" type="search" placeholder="Search entries" value="${esc(st.q)}" data-in="txQ"></label></div><ul class="lines txs">${shown.map(txLine).join('') || `<li class="empty">${q ? 'Nothing matches that search.' : 'Write your first one on the line above.'}</li>`}</ul>${list.length > 8 && !q ? btn('txMore', st.more ? 'Show fewer' : `Show all ${list.length}`, {}, 'soft') : ''}</section>
-    <div class="row set">${select('cur', ['USD', 'EUR', 'GBP', 'CAD', 'AUD', 'INR', 'NZD', 'CHF', 'JPY', 'MXN', 'BRL', 'AED', 'SGD', 'ZAR'], s.currency, 'Currency', 'currency')}${select('sd', Array.from({ length: 28 }, (_, i) => i + 1), startDay(), 'My month starts on day', 'startDay')}</div>`;
+  const b = budget(st.m), { spent, plan, by, cats, tx, roll } = b, s = settings(), had = spent.income + roll;
+  const top = page('Money', { add: ['newTx', 'Add money in or out'], seg: segs('monTab', [['now', 'Overview'], ['plan', 'Budget'], ['list', 'Entries']], st.v, 'Money') }) + stepper('bm', monthName(st.m));
+  if (!cats.length) return top + `<div class="card blank"><p>Start with common categories like rent and groceries. Then tap each one to put in your own amount.</p>${btn('starters', 'Set up my budget', {}, 'pill')}</div>`;
+  if (st.v === 'now') {
+    const big = cats.filter(c => ['expense', 'bill', 'debt'].includes(c.group) && by[c.id] > 0).sort((x, y) => by[y.id] - by[x.id]).slice(0, 10), inNow = today() >= b.from && today() <= b.to, days = Math.max(1, Math.round((new Date(b.to) - new Date(today())) / 864e5) + 1);
+    const parts = ['expense', 'bill', 'saving', 'debt'].map(g => ({ label: G.find(x => x[0] === g)[1], value: Math.round(spent[g] * 100) / 100, color: COL[g] }));
+    return top + `<div class="cols"><div>${group('Left to spend', `<div class="pad"><p class="huge">${money(b.left)}</p>${bar(pct(b.out, had), 'green')}<dl class="two"><div><dt>Came in</dt><dd>${money(had)}</dd></div><div><dt>Spent</dt><dd>${money(b.out)}</dd></div></dl></div>`, { cls: 'left', foot: b.left < 0 ? 'You’ve spent more than came in.' : inNow && days === 1 ? 'Today is the last day of this month’s budget.' : inNow ? `About ${money(b.left / days)} a day until ${nice(b.to)}.` : '' })}
+      ${group('Where it goes', `<div class="pad pie">${donut(parts, money(b.out, 0), 'spent', v => money(v, 0))}<ul class="legend">${parts.map(p => `<li><i style="background:${p.color}"></i><span>${p.label}</span><em>${money(p.value, 0)}</em></li>`).join('')}</ul></div>`)}</div>
+      <div>${group('Biggest spends', `<div class="pad">${big.length ? tally(big.map(c => [c.name, by[c.id]]), v => money(v, 0)) : '<p class="sub">Your top 10 will show here.</p>'}</div>`)}</div></div>
+      ${group('Day by day', `<div class="pad"><ul class="legend in"><li><i style="background:${COLORS[2]}"></i><span>In</span></li><li><i style="background:${COLORS[1]}"></i><span>Out</span></li></ul><div data-chart="daily"></div></div>`)}`;
+  }
+  if (st.v === 'plan') {
+    const table = ([g, name]) => group(name, `<ul class="rows">${cats.filter(c => c.group === g).map(c => { const v = num(by[c.id]), over = g !== 'income' && g !== 'saving' && v > num(c.budget) + .004; return `<li>${g === 'bill' ? check('payBill', v > 0, `${c.name} paid`, { id: c.id }) : ''}<button type="button" class="tap cat" data-act="editCat" data-id="${esc(c.id)}"><span>${esc(c.name)}${c.due ? `<small>Due on day ${c.due}</small>` : ''}</span><em class="${over ? 'over' : ''}">${money(v, 0)}<small>of ${money(c.budget, 0)}${over ? ', over' : ''}</small></em>${bar(pct(v, num(c.budget)), over ? 'red' : '')}</button></li>`; }).join('')}<li>${btn('newCat', `${icon('plus')}<span>Add to ${name.toLowerCase()}</span>`, { g }, 'tap addrow')}</li></ul>`, { cls: 'gt', right: `<span class="sub">${money(spent[g], 0)} of ${money(plan[g], 0)}</span>` });
+    return top + `<div class="recs">${G.map(table).join('')}${group('This month', `<ul class="rows"><li><label class="inrow"><span>Carried over</span><input id="roll" type="number" inputmode="decimal" step="any" value="${roll}" data-ch="roll"></label></li><li>${btn('carry', '<span class="blue">Use what was left last month</span>', {}, 'tap')}</li><li><span>Not planned yet</span><em>${money(b.pleft, 0)}</em></li></ul>`)}
+      ${group('Settings', `<div class="pad set">${select('cur', ['USD', 'EUR', 'GBP', 'CAD', 'AUD', 'INR', 'NZD', 'CHF', 'JPY', 'MXN', 'BRL', 'AED', 'SGD', 'ZAR'], s.currency, 'Currency', 'currency')}${select('sd', Array.from({ length: 28 }, (_, i) => i + 1), startDay(), 'My month starts on day', 'startDay')}</div>`)}</div>`;
+  }
+  const q = st.q.toLowerCase(), list = tx.filter(t => !q || ((t.note || '') + ' ' + (get(t.cat)?.name || '')).toLowerCase().includes(q)).sort((x, y) => x.date < y.date ? 1 : x.date > y.date ? -1 : 0), dates = [...new Set(list.map(t => t.date))];
+  return top + `<div class="tools"><label class="find"><span class="sr">Search entries</span><input id="tx-q" type="search" placeholder="Search" value="${esc(st.q)}" data-in="txQ"></label></div>${dates.map(d => group(nice(d), `<ul class="rows">${list.filter(t => t.date === d).map(txRow).join('')}</ul>`, { cls: 'txs' })).join('') || `<div class="card blank"><p>${q ? 'Nothing matches that.' : 'Nothing yet this month.'}</p>${q ? '' : btn('newTx', 'Add spending', {}, 'pill')}</div>`}`;
 }
-export const txLine = t => { const c = get(t.cat); return `<li><button type="button" class="line" data-act="editTx" data-id="${esc(t.id)}"><time>${nice(t.date)}</time><span>${esc(t.note || c?.name || 'No category')}${t.note ? `<small>${esc(c?.name || 'No category')}</small>` : ''}</span><em>${c?.group === 'income' ? '+' : ''}${money(t.amount)}</em></button></li>`; };
-// One line to write on: amount, what for, category, day.
-export function txForm(date) {
-  const cats = all('cat').sort((a, b) => num(a.order) - num(b.order)), first = cats.find(c => c.group === 'expense');
-  if (!cats.length) return `<div class="start"><p>Start with common categories like rent and groceries, then tap each one to put in your own amount.</p>${btn('starters', 'Add starter categories', {}, 'go')}</div>`;
-  return `<form class="quick" data-form="tx"><label><span>Amount</span><input id="q-amt" type="number" inputmode="decimal" step="any" min="0" placeholder="0.00"></label><label class="gr"><span>What for</span><input id="q-note" type="text" placeholder="Write it here" autocomplete="off"></label><label><span>Category</span><select id="q-cat">${G.map(([g, n]) => `<optgroup label="${n}">${cats.filter(c => c.group === g).map(c => `<option value="${esc(c.id)}"${c === first ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</optgroup>`).join('')}</select></label><label><span>Day</span><input id="q-date" type="date" value="${date}"></label><button class="go">Enter</button></form>`;
-}
+const txRow = t => { const c = get(t.cat), i = c?.group === 'income'; return `<li><button type="button" class="tap" data-act="editTx" data-id="${esc(t.id)}"><span>${esc(t.note || c?.name || 'No category')}${t.note ? `<small>${esc(c?.name || 'No category')}</small>` : ''}</span><em class="${i ? 'inc' : 'amt'}">${i ? '+' : ''}${money(t.amount)}</em></button></li>`; };
 moneyTab.charts = { daily: w => {
   const b = budget(st.m), days = []; for (let d = b.from; d <= b.to; d = addDays(d, 1)) days.push(d);
   const inc = {}, out = {}; b.tx.forEach(t => { const o = get(t.cat)?.group === 'income' ? inc : out; o[t.date] = (o[t.date] || 0) + num(t.amount); });
   return flow(w, days.map(d => inc[d] || 0), days.map(d => out[d] || 0), days.map(nice), money);
 } };
-A.bm = d => { st.m = shiftMonth(st.m, +d.n); st.more = false; return true; }; A.txMore = () => { st.more = !st.more; return true; };
+A.bm = d => { st.m = shiftMonth(st.m, +d.n); return true; }; A.monTab = d => { st.v = d.v; return true; };
 A.newCat = d => openForm('cat', { g: d.g }); A.editCat = d => openForm('cat', { id: d.id }); A.newTx = () => { if (!all('cat').length) starters(); openForm('tx'); }; A.starters = () => starters(); A.editTx = d => openForm('tx', { id: d.id });
 A.payBill = d => {
   const b = budget(st.m), c = get(d.id), paid = b.tx.filter(t => t.cat === d.id);
@@ -62,16 +58,8 @@ const starters = () => put(...[['income', 'Salary'], ['income', 'Other income'],
 const setRoll = v => put({ id: get(`s-roll-${st.m}`) ? `s-roll-${st.m}` : `roll-${st.m}`, k: 'roll', ym: st.m, amount: Math.round(num(v) * 100) / 100 });
 A.carry = () => { const v = budget(shiftMonth(st.m, -1)).left; if (setRoll(v)) toast(`Carried over ${money(v)}`); };
 C.roll = setRoll; C.currency = v => setSettings({ currency: v }); C.startDay = v => { st.m = null; setSettings({ startDay: +v }); }; C.txQ = v => { st.q = v; return true; };
-export function quickAdd(form) {
-  const a = form.querySelector('#q-amt'), amount = Math.round(num(a.value) * 100) / 100, cat = form.querySelector('#q-cat').value, date = form.querySelector('#q-date').value;
-  if (!cat) return toast('Add a category under My budget first');
-  if (!(amount > 0)) { toast('Type an amount first'); a.focus(); return; }
-  if (!date) return toast('Choose a date');
-  const id = uid(), note = form.querySelector('#q-note').value.trim(); a.value = ''; form.querySelector('#q-note').value = '';
-  if (put({ id, k: 'tx', cat, date, amount, note })) toast(`Added ${money(amount)} to ${get(cat)?.name}`, () => del(id));
-}
 FORMS.cat = ({ id, g }) => {
   const c = get(id), used = all('tx').filter(t => t.cat === id), group = c?.group || g;
-  return { title: c ? `Edit ${c.name}` : `Add to ${G.find(x => x[0] === group)[1].toLowerCase()}`, values: c || { group }, fields: [{ key: 'name', label: 'Name', req: 1, wide: 1 }, { key: 'budget', label: group === 'income' ? 'Expected each month' : 'Budget each month', type: 'number' }, { key: 'group', label: 'Group', type: 'select', opts: G }, { key: 'due', label: 'Due day, for bills and debt', type: 'number', min: 1, max: 31 }], save: saver('cat', c, { order: c?.order ?? all('cat').length + 20 }), del: c && (() => remove([id, ...used.map(t => t.id)], used.length ? `${c.name} and its ${used.length} entries` : c.name)) };
+  return { title: c ? `Edit ${c.name}` : `New ${G.find(x => x[0] === group)[1].toLowerCase()}`, values: c || { group }, fields: [{ key: 'name', label: 'Name', req: 1, wide: 1 }, { key: 'budget', label: group === 'income' ? 'Expected each month' : 'Budget each month', type: 'number' }, { key: 'group', label: 'Group', type: 'select', opts: G }, { key: 'due', label: 'Due day, for bills and debt', type: 'number', min: 1, max: 31 }], save: saver('cat', c, { order: c?.order ?? all('cat').length + 20 }), del: c && (() => remove([id, ...used.map(t => t.id)], used.length ? `${c.name} and its ${used.length} entries` : c.name)) };
 };
-FORMS.tx = ({ id }) => { const t = get(id), cats = all('cat'); return { title: t ? 'Edit entry' : 'Add money in or out', values: t || { date: today(), cat: (cats.find(c => c.group === 'expense') || cats[0])?.id }, fields: [{ key: 'amount', label: 'Amount', type: 'number', req: 1 }, { key: 'date', label: 'Date', type: 'date', req: 1 }, { key: 'cat', label: 'Category', type: 'select', opts: [...(!t || get(t.cat) ? [] : [[t?.cat || '', 'No category']]), ...cats.map(c => [c.id, c.name])], wide: 1 }, { key: 'note', label: 'Note', wide: 1 }], save: saver('tx', t), del: t && (() => remove(id, 'the entry')) }; };
+FORMS.tx = ({ id }) => { const t = get(id), cats = all('cat'); return { title: t ? 'Edit entry' : 'Money in or out', values: t || { date: today(), cat: (cats.find(c => c.group === 'expense') || cats[0])?.id }, fields: [{ key: 'amount', label: 'Amount', type: 'number', req: 1 }, { key: 'date', label: 'Date', type: 'date', req: 1 }, { key: 'cat', label: 'Category', type: 'select', opts: [...(!t || get(t.cat) ? [] : [[t?.cat || '', 'No category']]), ...cats.map(c => [c.id, c.name])], wide: 1 }, { key: 'note', label: 'Note', wide: 1 }], save: saver('tx', t), del: t && (() => remove(id, 'the entry')) }; };
