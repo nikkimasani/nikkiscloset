@@ -1,5 +1,5 @@
 {
- "version": 1798678292687,
+ "version": 1798701644607,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -51047,18 +51047,20 @@
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-tan-check-tote": [
-   "skin-coloured areas (a person or a body form?)"
+   "skin-coloured areas (a person or a body form?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-woven-straw-tote": [
-   "colour doesn’t look straw",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "colour doesn’t look straw"
   ],
   "starter-straw-sun-hat": [
    "colour doesn’t look straw",
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-top-handle-bag": [
-   "a white or grey body shape (a dress form?)"
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-blush-pink-mini-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
@@ -51078,13 +51080,10 @@
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-silver-chain-belt": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "item is missing or tiny"
   ],
   "starter-beige-wool-scarf": [
    "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-natural-straw-tote": [

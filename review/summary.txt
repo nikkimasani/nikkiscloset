@@ -1,15 +1,15 @@
-21 made this run · 2767 of 3152 in the wardrobe · 24 failed
+0 made this run · 2753 of 3152 in the wardrobe · 30 failed · stopped: today's share of the free Cloudflare allowance is used (8900 of 9000 neurons; the rest is kept for the app) (the next run carries on)
 starter-beige-structured-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
-starter-tan-check-tote: skin-coloured areas (a person or a body form?)
-starter-woven-straw-tote: colour doesn’t look straw; a light piece on a white background (it can’t be cut out cleanly)
+starter-tan-check-tote: skin-coloured areas (a person or a body form?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
+starter-woven-straw-tote: colour doesn’t look straw
 starter-straw-sun-hat: colour doesn’t look straw; a light piece on a white background (it can’t be cut out cleanly)
-starter-blush-pink-top-handle-bag: a white or grey body shape (a dress form?)
+starter-blush-pink-top-handle-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?)
 starter-blush-pink-mini-bag: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-beige-quilted-chain-bag: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-stone-hobo-bag: item runs off the edge; a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-stone-bucket-bag: item is missing or tiny; more than the item in the picture (text, a hanger or a prop?)
-starter-silver-chain-belt: a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?); a light piece on a white background (it can’t be cut out cleanly)
-starter-beige-wool-scarf: skin-coloured areas (a person or a body form?); a light piece on a white background (it can’t be cut out cleanly); a light piece on a form: the form could not be removed automatically
+starter-silver-chain-belt: item is missing or tiny
+starter-beige-wool-scarf: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-natural-straw-tote: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
 starter-camel-wide-brim-hat: skin-coloured areas (a person or a body form?)
 starter-nude-envelope-clutch: skin-coloured areas (a person or a body form?); a light piece on a form: the form could not be removed automatically
@@ -23,3 +23,9 @@ starter-champagne-pouch-clutch: a light piece on a form: the form could not be r
 starter-stone-pouch-clutch: more than the item in the picture (text, a hanger or a prop?); a white patch at the top or bottom edge (a form’s neck or stand?); a white or grey body shape (a dress form?)
 starter-silver-beaded-bag: more than the item in the picture (text, a hanger or a prop?)
 starter-stone-beaded-bag: a white patch at the top or bottom edge (a form’s neck or stand?)
+starter-silver-pouch-clutch: garbled with holes
+starter-ivory-pouch-clutch: ragged, torn edges
+starter-espresso-pouch-clutch: green holes through the body
+starter-ivory-beaded-bag: grey backdrop and green holes
+starter-gold-beaded-bag: green holes through the beads
+starter-espresso-beaded-bag: green holes in the handle fittings and body
