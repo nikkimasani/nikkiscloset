@@ -1,5 +1,5 @@
 {
- "version": 1798592050823,
+ "version": 1798678292687,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -50951,6 +50951,94 @@
     "#987478"
    ],
    "t": 1798591947998
+  },
+  "starter-camel-fedora-hat": {
+   "kind": "photo",
+   "color": {
+    "hex": "#d48844",
+    "name": "Orange"
+   },
+   "colors": [
+    "#d48844",
+    "#9b5624",
+    "#875738",
+    "#481905"
+   ],
+   "t": 1798678098134
+  },
+  "starter-espresso-crescent-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#241c1a",
+    "name": "Black"
+   },
+   "colors": [
+    "#241c1a",
+    "#4b4544"
+   ],
+   "t": 1798678292687
+  },
+  "starter-cream-structured-tote": {
+   "kind": "photo",
+   "color": {
+    "hex": "#f4ead8",
+    "name": "Cream"
+   },
+   "colors": [
+    "#f4ead8",
+    "#c6bba6"
+   ],
+   "t": 1798678139060
+  },
+  "starter-espresso-structured-tote": {
+   "kind": "photo",
+   "color": {
+    "hex": "#382a28",
+    "name": "Black"
+   },
+   "colors": [
+    "#382a28",
+    "#635b59"
+   ],
+   "t": 1798678292687
+  },
+  "starter-black-pouch-clutch": {
+   "kind": "photo",
+   "color": {
+    "hex": "#0a0a0a",
+    "name": "Black"
+   },
+   "colors": [
+    "#0a0a0a"
+   ],
+   "t": 1798678155743
+  },
+  "starter-gold-pouch-clutch": {
+   "kind": "photo",
+   "color": {
+    "hex": "#f9d47b",
+    "name": "Yellow"
+   },
+   "colors": [
+    "#f9d47b",
+    "#fdf3b7",
+    "#c89c56",
+    "#fbc648"
+   ],
+   "t": 1798678292687
+  },
+  "starter-black-beaded-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#070807",
+    "name": "Black"
+   },
+   "colors": [
+    "#070807",
+    "#373738",
+    "#676768"
+   ],
+   "t": 1798678292687
   }
  },
  "failed": {
@@ -50962,36 +51050,41 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
-   "colour doesn’t look straw"
+   "colour doesn’t look straw",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-straw-sun-hat": [
-   "colour doesn’t look straw"
+   "colour doesn’t look straw",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-top-handle-bag": [
-   "item is missing or tiny"
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-blush-pink-mini-bag": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-beige-quilted-chain-bag": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-stone-hobo-bag": [
-   "item is missing or tiny",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-stone-bucket-bag": [
-   "item is missing or tiny"
-  ],
-  "starter-silver-chain-belt": [
-   "more than the item in the picture (text, a hanger or a prop?)",
+   "item runs off the edge",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
+  "starter-stone-bucket-bag": [
+   "item is missing or tiny",
+   "more than the item in the picture (text, a hanger or a prop?)"
+  ],
+  "starter-silver-chain-belt": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
+  ],
   "starter-beige-wool-scarf": [
-   "more than the item in the picture (text, a hanger or a prop?)",
    "skin-coloured areas (a person or a body form?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-natural-straw-tote": [
@@ -51005,64 +51098,59 @@
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-silver-statement-earrings": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
-  ],
-  "starter-rose-gold-cuff-bracelet": [
-   "item is missing or tiny"
-  ],
-  "starter-rose-gold-layered-necklaces": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-silver-chain-bracelet": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
-  ],
   "starter-tan-belt-bag": [
    "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-cream-belt-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)"
-  ],
-  "starter-blush-pink-silk-headband": [
-   "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
   "starter-stone-saddle-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-camel-fedora-hat": [
-   "skin-coloured areas (a person or a body form?)"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-stone-belt-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)"
-  ],
-  "starter-silver-crescent-bag": [
-   "a light piece on a white background (it can’t be cut out cleanly)"
-  ],
-  "starter-espresso-crescent-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-stone-crescent-bag": [
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-chocolate-brown-structured-tote": [
    "more than the item in the picture (text, a hanger or a prop?)"
   ],
-  "starter-chocolate-brown-fedora-hat": [
-   "garbled crown and brim"
+  "starter-stone-structured-tote": [
+   "skin-coloured areas (a person or a body form?)"
   ],
-  "starter-cream-structured-tote": [
-   "grey backdrop around the bag"
+  "starter-champagne-pouch-clutch": [
+   "a light piece on a form: the form could not be removed automatically"
+  ],
+  "starter-stone-pouch-clutch": [
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
+  ],
+  "starter-silver-beaded-bag": [
+   "more than the item in the picture (text, a hanger or a prop?)"
+  ],
+  "starter-stone-beaded-bag": [
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+  ],
+  "starter-silver-pouch-clutch": [
+   "garbled with holes"
+  ],
+  "starter-ivory-pouch-clutch": [
+   "ragged, torn edges"
+  ],
+  "starter-espresso-pouch-clutch": [
+   "green holes through the body"
+  ],
+  "starter-ivory-beaded-bag": [
+   "grey backdrop and green holes"
+  ],
+  "starter-gold-beaded-bag": [
+   "green holes through the beads"
+  ],
+  "starter-espresso-beaded-bag": [
+   "green holes in the handle fittings and body"
   ]
  },
  "blocked": {
@@ -52148,6 +52236,30 @@
   ],
   "starter-olive-saddle-bag": [
    "green patches through the body"
+  ],
+  "starter-silver-statement-earrings": [
+   "grey shadow under the earrings"
+  ],
+  "starter-rose-gold-layered-necklaces": [
+   "white backdrop between the chains"
+  ],
+  "starter-rose-gold-cuff-bracelet": [
+   "garbled outline, no cuff"
+  ],
+  "starter-silver-chain-bracelet": [
+   "cut off flat at the top edge"
+  ],
+  "starter-blush-pink-silk-headband": [
+   "only two dark corners, no headband"
+  ],
+  "starter-cream-belt-bag": [
+   "grey backdrop around the bag"
+  ],
+  "starter-chocolate-brown-fedora-hat": [
+   "garbled crown"
+  ],
+  "starter-silver-crescent-bag": [
+   "grey shadow under the bag"
   ]
  }
 }
