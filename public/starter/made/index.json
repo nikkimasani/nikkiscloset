@@ -1,5 +1,5 @@
 {
- "version": 1798764570421,
+ "version": 1798764620423,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -51040,44 +51040,6 @@
    ],
    "t": 1798678292687
   },
-  "starter-blush-pink-mini-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#f8d9db",
-    "name": "Blush"
-   },
-   "colors": [
-    "#f8d9db",
-    "#281718",
-    "#b68689",
-    "#675758"
-   ],
-   "t": 1798764451222
-  },
-  "starter-stone-structured-tote": {
-   "kind": "photo",
-   "color": {
-    "hex": "#543a29",
-    "name": "Brown"
-   },
-   "colors": [
-    "#543a29",
-    "#25150d"
-   ],
-   "t": 1798764511083
-  },
-  "starter-ivory-beaded-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#b9b8b8",
-    "name": "Silver"
-   },
-   "colors": [
-    "#b9b8b8",
-    "#f3edd7"
-   ],
-   "t": 1798764547339
-  },
   "starter-gold-beaded-bag": {
    "kind": "photo",
    "color": {
@@ -51091,7 +51053,7 @@
     "#a74709",
     "#c67926"
    ],
-   "t": 1798764553880
+   "t": 1798764620423
   }
  },
  "failed": {
@@ -52312,6 +52274,15 @@
   ],
   "starter-silver-crescent-bag": [
    "grey shadow under the bag"
+  ],
+  "starter-blush-pink-mini-bag": [
+   "only a broken outline, no bag body"
+  ],
+  "starter-stone-structured-tote": [
+   "garbled body with large holes"
+  ],
+  "starter-ivory-beaded-bag": [
+   "grey backdrop and green holes, again"
   ]
  }
 }
