@@ -1,5 +1,5 @@
 {
- "version": 1798850918086,
+ "version": 1798850988952,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -51067,46 +51067,7 @@
     "#863c06",
     "#fac886"
    ],
-   "t": 1798789147367
-  },
-  "starter-nude-envelope-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#7a7673",
-    "name": "Grey"
-   },
-   "colors": [
-    "#7a7673",
-    "#b9b7b6",
-    "#e6c8ab",
-    "#b5957d"
-   ],
-   "t": 1798789176739
-  },
-  "starter-stone-belt-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#181617",
-    "name": "Black"
-   },
-   "colors": [
-    "#181617",
-    "#483529",
-    "#575557",
-    "#878687"
-   ],
-   "t": 1798789186683
-  },
-  "starter-stone-hobo-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#e5d9c9",
-    "name": "Cream"
-   },
-   "colors": [
-    "#e5d9c9"
-   ],
-   "t": 1798850844354
+   "t": 1798850988952
   },
   "starter-tan-belt-bag": {
    "kind": "photo",
@@ -51121,32 +51082,7 @@
     "#1a0501",
     "#995735"
    ],
-   "t": 1798850860327
-  },
-  "starter-espresso-pouch-clutch": {
-   "kind": "photo",
-   "color": {
-    "hex": "#46251a",
-    "name": "Brown"
-   },
-   "colors": [
-    "#46251a",
-    "#170701"
-   ],
-   "t": 1798850899687
-  },
-  "starter-silver-beaded-bag": {
-   "kind": "photo",
-   "color": {
-    "hex": "#aaa9aa",
-    "name": "Grey"
-   },
-   "colors": [
-    "#aaa9aa",
-    "#dad9d5",
-    "#7a7976"
-   ],
-   "t": 1798850908620
+   "t": 1798850988952
   }
  },
  "failed": {
@@ -52343,6 +52279,21 @@
   ],
   "starter-ivory-beaded-bag": [
    "grey backdrop and green holes, again"
+  ],
+  "starter-nude-envelope-clutch": [
+   "grey backdrop around the clutch"
+  ],
+  "starter-stone-belt-bag": [
+   "only the outline, no bag body"
+  ],
+  "starter-stone-hobo-bag": [
+   "garbled, torn body"
+  ],
+  "starter-espresso-pouch-clutch": [
+   "garbled, torn body"
+  ],
+  "starter-silver-beaded-bag": [
+   "grey backdrop around the bag"
   ]
  }
 }
