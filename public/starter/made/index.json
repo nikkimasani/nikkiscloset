@@ -1,5 +1,5 @@
 {
- "version": 1798764620423,
+ "version": 1798850988952,
  "pieces": {
   "starter-white-ribbed-tank": {
    "kind": "worn",
@@ -51054,6 +51054,35 @@
     "#c67926"
    ],
    "t": 1798764620423
+  },
+  "starter-camel-wide-brim-hat": {
+   "kind": "photo",
+   "color": {
+    "hex": "#b96725",
+    "name": "Orange"
+   },
+   "colors": [
+    "#b96725",
+    "#e79549",
+    "#863c06",
+    "#fac886"
+   ],
+   "t": 1798850988952
+  },
+  "starter-tan-belt-bag": {
+   "kind": "photo",
+   "color": {
+    "hex": "#b55724",
+    "name": "Rust"
+   },
+   "colors": [
+    "#b55724",
+    "#f49947",
+    "#772808",
+    "#1a0501",
+    "#995735"
+   ],
+   "t": 1798850988952
   }
  },
  "failed": {
@@ -51065,105 +51094,72 @@
    "skin-coloured areas (a person or a body form?)"
   ],
   "starter-woven-straw-tote": [
+   "more than the item in the picture (text, a hanger or a prop?)",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "colour doesn’t look straw"
   ],
   "starter-straw-sun-hat": [
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-blush-pink-top-handle-bag": [
    "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "skin-coloured areas (a person or a body form?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-beige-quilted-chain-bag": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-stone-hobo-bag": [
-   "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
   "starter-stone-bucket-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
+   "item is missing or tiny",
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-silver-chain-belt": [
    "more than the item in the picture (text, a hanger or a prop?)",
-   "a light piece on a white background (it can’t be cut out cleanly)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
   ],
   "starter-beige-wool-scarf": [
-   "skin-coloured areas (a person or a body form?)",
-   "a light piece on a white background (it can’t be cut out cleanly)",
-   "a light piece on a form: the form could not be removed automatically"
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-natural-straw-tote": [
    "skin-coloured areas (a person or a body form?)",
    "a light piece on a form: the form could not be removed automatically"
   ],
-  "starter-camel-wide-brim-hat": [
-   "skin-coloured areas (a person or a body form?)"
-  ],
-  "starter-nude-envelope-clutch": [
-   "skin-coloured areas (a person or a body form?)",
-   "a light piece on a form: the form could not be removed automatically"
-  ],
-  "starter-tan-belt-bag": [
-   "skin-coloured areas (a person or a body form?)"
-  ],
   "starter-stone-saddle-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-stone-belt-bag": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-stone-crescent-bag": [
    "item is missing or tiny",
    "more than the item in the picture (text, a hanger or a prop?)",
+   "skin-coloured areas (a person or a body form?)",
+   "a white patch at the top or bottom edge (a form’s neck or stand?)"
+  ],
+  "starter-stone-crescent-bag": [
    "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ],
   "starter-chocolate-brown-structured-tote": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-champagne-pouch-clutch": [
    "more than the item in the picture (text, a hanger or a prop?)",
+   "a light piece on a white background (it can’t be cut out cleanly)",
    "a light piece on a form: the form could not be removed automatically"
   ],
   "starter-stone-pouch-clutch": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)"
-  ],
-  "starter-silver-beaded-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)"
+   "a white patch at the top or bottom edge (a form’s neck or stand?)",
+   "a white or grey body shape (a dress form?)"
   ],
   "starter-stone-beaded-bag": [
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+   "more than the item in the picture (text, a hanger or a prop?)"
   ],
   "starter-silver-pouch-clutch": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
-  ],
-  "starter-ivory-pouch-clutch": [
    "a light piece on a white background (it can’t be cut out cleanly)"
   ],
-  "starter-espresso-pouch-clutch": [
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
-   "a white or grey body shape (a dress form?)"
+  "starter-ivory-pouch-clutch": [
+   "more than the item in the picture (text, a hanger or a prop?)",
+   "a light piece on a white background (it can’t be cut out cleanly)"
   ],
   "starter-espresso-beaded-bag": [
-   "item is missing or tiny",
-   "more than the item in the picture (text, a hanger or a prop?)",
-   "a white patch at the top or bottom edge (a form’s neck or stand?)",
    "a white or grey body shape (a dress form?)"
   ]
  },
@@ -52283,6 +52279,21 @@
   ],
   "starter-ivory-beaded-bag": [
    "grey backdrop and green holes, again"
+  ],
+  "starter-nude-envelope-clutch": [
+   "grey backdrop around the clutch"
+  ],
+  "starter-stone-belt-bag": [
+   "only the outline, no bag body"
+  ],
+  "starter-stone-hobo-bag": [
+   "garbled, torn body"
+  ],
+  "starter-espresso-pouch-clutch": [
+   "garbled, torn body"
+  ],
+  "starter-silver-beaded-bag": [
+   "grey backdrop around the bag"
   ]
  }
 }
